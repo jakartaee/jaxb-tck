@@ -78,7 +78,7 @@
         <vendor.name>Eclipse Foundation</vendor.name>
 
         <asciidoctorj.maven.plugin.version>3.2.0</asciidoctorj.maven.plugin.version>
-        <asciidoctorj.pdf.version>2.3.27</asciidoctorj.pdf.version>
+        <asciidoctorj.pdf.version>2.3.28</asciidoctorj.pdf.version>
         <jbake.maven.plugin.version>2.7.0</jbake.maven.plugin.version>
         <checkstyle.version>14.5.0</checkstyle.version>
         <!-- status: DRAFT, BETA, etc., or blank for final -->
