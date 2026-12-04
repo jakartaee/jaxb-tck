@@ -29,7 +29,6 @@ from {TechnologyRIURL}
 Before you can run the {TechnologyShortName} TCK tests, you must
 install and set up the following software components:
 
-include::req-software.inc[]
 * Java SE {SEversion}
 * A CI for {TechnologyShortName} {TechnologyVersion}, one example is {TechnologyRI}
 * {TechnologyShortName} TCK version {TechnologyVersion}
@@ -60,6 +59,5 @@ configuration and setup of the {TechnologyShortName} TCK
 link:config.html#GBFVV[Chapter 4, "Setup and Configuration."] +
 The Compatible Implementations for {TechnologyShortName} are listed on
 the Jakarta EE Specifications web site: {SpecificationURL}.
-include::install-server-vi.inc[]
 .  Install the {TechnologyShortName} VI to be tested. +
 Follow the installation instructions for the particular VI under test.

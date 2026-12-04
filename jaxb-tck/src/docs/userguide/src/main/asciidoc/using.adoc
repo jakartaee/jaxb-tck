@@ -30,14 +30,6 @@ respectively.
 
 =======================================================================
 
-ifdef::rebuild[]
-As explained in link:rebuild.html#GCLIZ[Appendix B, "Packaging the
-Test Applications in Servlet-Compliant WAR
-Files With VI-Specific Information,"] the {TechnologyShortName} TCK
-introduces the concept of repackaging the TCK tests.
-endif::rebuild[]
-
-
 [[GBFUZ]][[starting-javatest]]
 
 5.1 Starting JavaTest
@@ -183,4 +175,3 @@ and report directory.
 Use the Web browser of your choice to view the `index.html`
 file in the report directory you specified from the command line.
 
-include::using.inc[]
