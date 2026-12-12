@@ -1,5 +1,5 @@
 #Signature file v4.1
-#Version 4.0_se11
+#Version 4.1.0-SNAPSHOT
 
 CLSS public abstract jakarta.xml.bind.Binder<%0 extends java.lang.Object>
 cons protected init()
@@ -23,6 +23,7 @@ CLSS public jakarta.xml.bind.DataBindingException
 cons public init(java.lang.String,java.lang.Throwable)
 cons public init(java.lang.Throwable)
 supr java.lang.RuntimeException
+hfds serialVersionUID
 
 CLSS public final jakarta.xml.bind.DatatypeConverter
 meth public static boolean parseBoolean(java.lang.String)
@@ -210,6 +211,7 @@ cons public init(java.lang.String,java.lang.String,java.lang.Throwable)
 cons public init(java.lang.String,java.lang.Throwable)
 cons public init(java.lang.Throwable)
 supr jakarta.xml.bind.JAXBException
+hfds serialVersionUID
 
 CLSS public abstract interface jakarta.xml.bind.Marshaller
 fld public final static java.lang.String JAXB_ENCODING = "jaxb.encoding"
@@ -265,6 +267,7 @@ cons public init(java.lang.String,java.lang.String,java.lang.Throwable)
 cons public init(java.lang.String,java.lang.Throwable)
 cons public init(java.lang.Throwable)
 supr jakarta.xml.bind.JAXBException
+hfds serialVersionUID
 
 CLSS public abstract jakarta.xml.bind.SchemaOutputResolver
 cons protected init()
@@ -293,6 +296,7 @@ cons public init(java.lang.String,java.lang.String,java.lang.Throwable)
 cons public init(java.lang.String,java.lang.Throwable)
 cons public init(java.lang.Throwable)
 supr jakarta.xml.bind.JAXBException
+hfds serialVersionUID
 
 CLSS public abstract interface jakarta.xml.bind.Unmarshaller
 innr public abstract static Listener
@@ -362,6 +366,7 @@ cons public init(java.lang.String,java.lang.String,java.lang.Throwable)
 cons public init(java.lang.String,java.lang.Throwable)
 cons public init(java.lang.Throwable)
 supr jakarta.xml.bind.JAXBException
+hfds serialVersionUID
 
 CLSS public abstract interface jakarta.xml.bind.annotation.DomHandler<%0 extends java.lang.Object, %1 extends javax.xml.transform.Result>
 meth public abstract javax.xml.transform.Source marshal({jakarta.xml.bind.annotation.DomHandler%0},jakarta.xml.bind.ValidationEventHandler)
@@ -436,6 +441,7 @@ meth public abstract !hasdefault java.lang.String name()
 meth public abstract !hasdefault java.lang.String namespace()
 
 CLSS public abstract interface !annotation jakarta.xml.bind.annotation.XmlElement
+ anno 0 java.lang.annotation.Repeatable(java.lang.Class<? extends java.lang.annotation.Annotation> value=class jakarta.xml.bind.annotation.XmlElements)
  anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[FIELD, METHOD, PARAMETER])
 innr public final static DEFAULT
@@ -468,6 +474,7 @@ CLSS public final static jakarta.xml.bind.annotation.XmlElementDecl$GLOBAL
 supr java.lang.Object
 
 CLSS public abstract interface !annotation jakarta.xml.bind.annotation.XmlElementRef
+ anno 0 java.lang.annotation.Repeatable(java.lang.Class<? extends java.lang.annotation.Annotation> value=class jakarta.xml.bind.annotation.XmlElementRefs)
  anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[FIELD, METHOD])
 innr public final static DEFAULT
@@ -584,6 +591,7 @@ meth public abstract !hasdefault java.lang.String location()
 meth public abstract !hasdefault java.lang.String namespace()
 
 CLSS public abstract interface !annotation jakarta.xml.bind.annotation.XmlSchemaType
+ anno 0 java.lang.annotation.Repeatable(java.lang.Class<? extends java.lang.annotation.Annotation> value=class jakarta.xml.bind.annotation.XmlSchemaTypes)
  anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[FIELD, METHOD, PACKAGE])
 innr public final static DEFAULT
@@ -660,6 +668,7 @@ meth public abstract {jakarta.xml.bind.annotation.adapters.XmlAdapter%1} unmarsh
 supr java.lang.Object
 
 CLSS public abstract interface !annotation jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter
+ anno 0 java.lang.annotation.Repeatable(java.lang.Class<? extends java.lang.annotation.Annotation> value=class jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapters)
  anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[PACKAGE, FIELD, METHOD, TYPE, PARAMETER])
 innr public final static DEFAULT
@@ -677,6 +686,10 @@ CLSS public abstract interface !annotation jakarta.xml.bind.annotation.adapters.
 intf java.lang.annotation.Annotation
 meth public abstract jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter[] value()
 
+CLSS abstract interface jakarta.xml.bind.annotation.adapters.package-info
+
+CLSS abstract interface jakarta.xml.bind.annotation.package-info
+
 CLSS public abstract jakarta.xml.bind.attachment.AttachmentMarshaller
 cons protected init()
 meth public abstract java.lang.String addMtomAttachment(byte[],int,int,java.lang.String,java.lang.String,java.lang.String)
@@ -691,6 +704,8 @@ meth public abstract byte[] getAttachmentAsByteArray(java.lang.String)
 meth public abstract jakarta.activation.DataHandler getAttachmentAsDataHandler(java.lang.String)
 meth public boolean isXOPPackage()
 supr java.lang.Object
+
+CLSS abstract interface jakarta.xml.bind.attachment.package-info
 
 CLSS public abstract jakarta.xml.bind.helpers.AbstractMarshallerImpl
 cons protected init()
@@ -762,7 +777,7 @@ meth public void setListener(jakarta.xml.bind.Unmarshaller$Listener)
 meth public void setProperty(java.lang.String,java.lang.Object) throws jakarta.xml.bind.PropertyException
 meth public void setSchema(javax.xml.validation.Schema)
 supr java.lang.Object
-hfds eventHandler,reader
+hfds eventHandler,parserFactory,reader
 
 CLSS public jakarta.xml.bind.helpers.DefaultValidationEventHandler
 cons public init()
@@ -827,6 +842,10 @@ meth public void setURL(java.net.URL)
 supr java.lang.Object
 hfds columnNumber,lineNumber,node,object,offset,url
 
+CLSS abstract interface jakarta.xml.bind.helpers.package-info
+
+CLSS abstract interface jakarta.xml.bind.package-info
+
 CLSS public jakarta.xml.bind.util.JAXBResult
 cons public init(jakarta.xml.bind.JAXBContext) throws jakarta.xml.bind.JAXBException
 cons public init(jakarta.xml.bind.Unmarshaller) throws jakarta.xml.bind.JAXBException
@@ -850,6 +869,8 @@ meth public void reset()
 supr java.lang.Object
 hfds events
 
+CLSS abstract interface jakarta.xml.bind.util.package-info
+
 CLSS public abstract interface java.io.Serializable
 
 CLSS public abstract interface java.lang.Comparable<%0 extends java.lang.Object>
@@ -857,8 +878,10 @@ meth public abstract int compareTo({java.lang.Comparable%0})
 
 CLSS public abstract java.lang.Enum<%0 extends java.lang.Enum<{java.lang.Enum%0}>>
 cons protected init(java.lang.String,int)
+innr public final static EnumDesc
 intf java.io.Serializable
 intf java.lang.Comparable<{java.lang.Enum%0}>
+intf java.lang.constant.Constable
 meth protected final java.lang.Object clone() throws java.lang.CloneNotSupportedException
 meth protected final void finalize()
 meth public final boolean equals(java.lang.Object)
@@ -867,6 +890,7 @@ meth public final int hashCode()
 meth public final int ordinal()
 meth public final java.lang.Class<{java.lang.Enum%0}> getDeclaringClass()
 meth public final java.lang.String name()
+meth public final java.util.Optional<java.lang.Enum$EnumDesc<{java.lang.Enum%0}>> describeConstable()
 meth public java.lang.String toString()
 meth public static <%0 extends java.lang.Enum<{%%0}>> {%%0} valueOf(java.lang.Class<{%%0}>,java.lang.String)
 supr java.lang.Object
@@ -947,6 +971,13 @@ CLSS public abstract interface !annotation java.lang.annotation.Inherited
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[ANNOTATION_TYPE])
 intf java.lang.annotation.Annotation
 
+CLSS public abstract interface !annotation java.lang.annotation.Repeatable
+ anno 0 java.lang.annotation.Documented()
+ anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
+ anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[ANNOTATION_TYPE])
+intf java.lang.annotation.Annotation
+meth public abstract java.lang.Class<? extends java.lang.annotation.Annotation> value()
+
 CLSS public abstract interface !annotation java.lang.annotation.Retention
  anno 0 java.lang.annotation.Documented()
  anno 0 java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy value=RUNTIME)
@@ -960,6 +991,9 @@ CLSS public abstract interface !annotation java.lang.annotation.Target
  anno 0 java.lang.annotation.Target(java.lang.annotation.ElementType[] value=[ANNOTATION_TYPE])
 intf java.lang.annotation.Annotation
 meth public abstract java.lang.annotation.ElementType[] value()
+
+CLSS public abstract interface java.lang.constant.Constable
+meth public abstract java.util.Optional<? extends java.lang.constant.ConstantDesc> describeConstable()
 
 CLSS public abstract java.security.BasicPermission
 cons public init(java.lang.String)
@@ -1045,4 +1079,5 @@ meth public abstract void skippedEntity(java.lang.String) throws org.xml.sax.SAX
 meth public abstract void startDocument() throws org.xml.sax.SAXException
 meth public abstract void startElement(java.lang.String,java.lang.String,java.lang.String,org.xml.sax.Attributes) throws org.xml.sax.SAXException
 meth public abstract void startPrefixMapping(java.lang.String,java.lang.String) throws org.xml.sax.SAXException
+meth public void declaration(java.lang.String,java.lang.String,java.lang.String) throws org.xml.sax.SAXException
 

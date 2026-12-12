@@ -1,4 +1,5 @@
 #
+# Copyright (c) 2026 Contributors to the Eclipse Foundation.
 # Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
 #
 # This program and the accompanying materials are made available under the
@@ -26,11 +27,9 @@ SHARED_ENV_MK=$(SHARED_ENV_MK_DIR)/Defs.jaxb.mk
 #############################
 SHARED_VARS_NAMES = \
 	INTERNAL_JCTTOOLS \
-	SIGTEST_DIST \
 	CFREF \
 	CLASSINFO_HOME \
 	JAXB_HOME \
-	SIGTESTDEV_JAR_LOC \
 	BTOOLS_WS_MODEL
 
 $(SHARED_ENV_MK): $(SHARED_ENV_MK_DIR) $(SHARED_VARS_NAMES:%=SHARE_VARIABLES_%)

@@ -21,35 +21,6 @@
 $(TCKDIR)/tests/testsuite.jtd: javatest.ok html.ok
 	$(GENERAL_JAVA) -cp $(JAVATEST_JAR) com.sun.javatest.finder.BinaryTestWriter -finder com.sun.javatest.finder.HTMLTestFinder -dirWalk -end $(TCKDIR)/tests/
 
-
-SIGTEST_UNPACKED_DIR = sigtest_unpacked
-
-unpack_sigtest_jar.ok: $(TCKDIR)/classes $(SHARED_ENV_MK)
-	JAVA_HOME=$(PRECOMPILE_JAVAHOME) $(ANT_HOME)/bin/ant -f ../sigtest.ant.xml dist-classes
-
-#unpack_sigtest_src.ok: precompile-src.ok unpack_sigtest_jar.ok
-	#JAVA_HOME=$(PRECOMPILE_JAVAHOME) $(ANT_HOME)/bin/ant -f ../sigtest.ant.xml dist-src
-
-#UNPACK_SIGTEST = unpack_sigtest_jar.ok unpack_sigtest_src.ok
-UNPACK_SIGTEST = unpack_sigtest_jar.ok
-
-ZIP.files += $(UNPACK_SIGTEST)
-
-#----------------------------------------------------------------------
-
-$(PRECOMPILEDIR)/classes:
-	$(MKDIR) -p $@
-
-unpack_sigtestdev_jar.ok: $(PRECOMPILEDIR)/classes
-	(cd $(PRECOMPILEDIR)/classes ; $(PRECOMPILE_JAR) -xf $(SIGTESTDEV_JAR_LOC)/sigtestdev.jar ; $(RM) META-INF )
-	echo "sigtestdev.jar is unpacked at `date`" > $@
-
-#SIGTEST_SETUP_RUN_SRC=$(TOPDIR)/src/share/jttck/classes/com/sun/jaxb_tck/lib/SigtestSetupRun.java
-#
-#precompile_sigtest_setup_run.ok: $(PRECOMPILEDIR)/classes unpack_sigtestdev_jar.ok $(SIGTEST_SETUP_RUN_SRC) javatest.ok jtlegacy.ok
-#	CLASSPATH=$(PRECOMPILEDIR)/classes:$(TCKDIR)/classes:$(JAVATEST_JAR) $(PRECOMPILE_JAVAC) -d $(PRECOMPILEDIR)/classes $(SIGTEST_SETUP_RUN_SRC)
-#	echo "SigtestSetupRun.java is precompiled at `date`" > $@
-
 #----------------------------------------------------------------------
 
 precompile_testsuite_jtt.ok: $(TCKDIR)

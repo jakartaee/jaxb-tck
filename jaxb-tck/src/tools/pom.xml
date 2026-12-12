@@ -37,7 +37,6 @@
         <module>bundle</module>
         <module>bundle.src</module>
         <module>lib.javatest</module>
-        <module>lib.sigtestdev</module>
         <module>signaturetest</module>
         <module>jckutils</module>
         <module>tgxml</module>

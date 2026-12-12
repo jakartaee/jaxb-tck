@@ -34,8 +34,8 @@
 
     <dependencies>
         <dependency>
-            <groupId>jakarta.xml.bind</groupId>
-            <artifactId>lib.sigtestdev</artifactId>
+            <groupId>jakarta.tck</groupId>
+            <artifactId>sigtest-maven-plugin</artifactId>
         </dependency>
         <dependency>
             <groupId>jakarta.xml.bind</groupId>

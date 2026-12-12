@@ -26,7 +26,7 @@ TOOLS_JAVAC=$(PRECOMPILE_JAVAC)  -Xlint:deprecation -Xlint:unchecked
 # don't try and unzip anything else while unzipping javatest
 .NO_PARALLEL: javatest.ok
 
-javatest.ok: unpack_sigtest_jar.ok
+javatest.ok:
 	cd $(TCKDIR); $(MKDIR) lib; cd lib;  $(CP) $(JAVATEST_JAR_LOC)/javatest.jar .
 	echo "$(RELDIR) built at " `date` > $@
 

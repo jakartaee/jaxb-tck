@@ -102,7 +102,6 @@ PRECOMPILE_JAVAC = $(PRECOMPILE_JAVAHOME)/bin/javac
 PRECOMPILE_JAVA = $(PRECOMPILE_JAVAHOME)/bin/java
 PRECOMPILE_JAR = $(PRECOMPILE_JAVAHOME)/bin/jar
 JAVATEST_JAR_LOC =
-SIGTESTDEV_JAR_LOC =
 #----------------------------------------------------------------------
 #
 # General Utilities
