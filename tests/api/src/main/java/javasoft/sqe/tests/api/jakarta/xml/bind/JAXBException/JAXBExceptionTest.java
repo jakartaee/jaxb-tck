@@ -1,646 +1,466 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBException;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import jakarta.xml.bind.JAXBException;
+import java.io.PrintStream;
+import java.io.ByteArrayOutputStream;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Tag;
+import org.opentest4j.AssertionFailedError;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+import static org.junit.jupiter.api.Assertions.*;
 
--->
+/**
+ * General tests of constructors and methods
+ *
+ * General tests of constructors and methods.
+ *
+ * <p>Tested class: {@code jakarta.xml.bind.JAXBException}
+ *
+ * <p>Migrated from {@code jaxb-tck/tests/api/jakarta_xml/bind/JAXBException/JAXBException.test.xml}.
+ *
+ * <p>Test cases marked as deleted in the JavaTest test XML are kept as commented-out
+ * code: Ctor019, Ctor020.
+ */
+@Tag("runtime")
+@Tag("positive")
+public class JAXBExceptionTest {
 
-<TestGroup ID="JAXBException">
-    <TestGroupDocumentation>
-        <Title><![CDATA[General tests of constructors and methods]]></Title>
-        <Description><![CDATA[General tests of constructors and methods.]]></Description>
-        <TestedPackage>jakarta.xml.bind</TestedPackage>
-        <TestedClass>JAXBException</TestedClass>
-        <Author><![CDATA[Evgueni Rouban]]></Author>
-    </TestGroupDocumentation>
-
-    <TestGroupAttributes>
-       <AttrElem Name="tdFile">JAXBException</AttrElem>
-       <AttrElem Name="scInfo">@(#)JAXBException.test.xml	1.2 05/08/13</AttrElem>
-       <AttrElem Name="testType">MultiTest</AttrElem>
-       <Keyword>runtime</Keyword>
-       <Keyword>positive</Keyword>
-    </TestGroupAttributes>
-
-    <CodeSet>
-        <Import>jakarta.xml.bind.JAXBException</Import>
-        <Import>java.io.PrintStream</Import>
-        <Import>java.io.ByteArrayOutputStream</Import>
-        <SupportCode><![CDATA[
     static final String msg = "test message";
     static final String err = "error code";
     static final Throwable linkedException = new Throwable();
 
-    public static class PrintStackTraceDetector extends Throwable {
-        public boolean printStackTraceCalled;
-        public void printStackTrace(java.io.PrintStream s) {
-            printStackTraceCalled = true;
-            super.printStackTrace(s);
+    // XXX - used only by test cases marked as deleted in the JavaTest test XML
+    // public static class PrintStackTraceDetector extends Throwable {
+    //     public boolean printStackTraceCalled;
+    //     public void printStackTrace(java.io.PrintStream s) {
+    //         printStackTraceCalled = true;
+    //         super.printStackTrace(s);
+    //     }
+    //     public void printStackTrace() {
+    //         printStackTraceCalled = true;
+    //         super.printStackTrace();
+    //     }
+    // };
+
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified detail message.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message)}
+     *
+     * <p>Legacy test case: Ctor001
+     */
+    @Test
+    public void Ctor001() throws Exception {
+        JAXBException je = new JAXBException(msg);
+        if (je.getMessage() != msg) {
+            throw new AssertionFailedError("getMessage() != msg: \"" 
+                               + je.getMessage() + "\", expected is \"" + msg + "\"");
         }
-        public void printStackTrace() {
-            printStackTraceCalled = true;
-            super.printStackTrace();
+
+        return;
+    }
+
+    /**
+     * <p>Assertion: The errorCode will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message)}
+     *
+     * <p>Legacy test case: Ctor002
+     */
+    @Test
+    public void Ctor002() throws Exception {
+        JAXBException je = new JAXBException(msg);
+        if (je.getErrorCode() != null) {
+            throw new AssertionFailedError("getErrorCode() != null: \"" 
+                               + je.getErrorCode() + "\"");
         }
-    };
-]]></SupportCode>
-    </CodeSet>
 
-    <TestCase ID="Ctor001">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified detail message. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message)</MemberSig>
-                <ExpectedResultSideEffect>the message is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg);
-    if (je.getMessage() != msg) {
-        return Status.failed("getMessage() != msg: \"" 
-                           + je.getMessage() + "\", expected is \"" + msg + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: The linkedException will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message)}
+     *
+     * <p>Legacy test case: Ctor003
+     */
+    @Test
+    public void Ctor003() throws Exception {
+        JAXBException je = new JAXBException(msg);
+        if (je.getLinkedException() != null) {
+            throw new AssertionFailedError("getLinkedException() != null: \"" 
+                               + je.getLinkedException() + "\"");
+        }
 
-    <TestCase ID="Ctor002">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The errorCode will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message)</MemberSig>
-                <ExpectedResultSideEffect>errorCode is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[ 
-    JAXBException(msg) sets errorCode to null.
-                 ]]></InlineAssertion>
-                <TestTechnique Value="Boundary"/>
-                <MemberSig>public java.lang.String getErrorCode()</MemberSig>
-                <Precondition>errorCode set to null</Precondition>
-                <ExpectedResultValue>null</ExpectedResultValue>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg);
-    if (je.getErrorCode() != null) {
-        return Status.failed("getErrorCode() != null: \"" 
-                           + je.getErrorCode() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified detail message.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode)}
+     *
+     * <p>Legacy test case: Ctor004
+     */
+    @Test
+    public void Ctor004() throws Exception {
+        JAXBException je = new JAXBException(msg, err);
+        if (je.getMessage() != msg) {
+            throw new AssertionFailedError("getMessage() != msg: \"" 
+                               + je.getMessage() + "\", expected is \"" + msg + "\"");
+        }
 
-    <TestCase ID="Ctor003">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The linkedException will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg);
-    if (je.getLinkedException() != null) {
-        return Status.failed("getLinkedException() != null: \"" 
-                           + je.getLinkedException() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified errorCode.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode)}
+     *
+     * <p>Legacy test case: Ctor005
+     */
+    @Test
+    public void Ctor005() throws Exception {
+        JAXBException je = new JAXBException(msg, err);
+        if (je.getErrorCode() != err) {
+            throw new AssertionFailedError("getErrorCode() != err: \"" 
+                               + je.getErrorCode() + "\", expected is \"" + err + "\"");
+        }
 
-    <TestCase ID="Ctor004">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified detail message. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode)</MemberSig>
-                <ExpectedResultSideEffect>the message is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err);
-    if (je.getMessage() != msg) {
-        return Status.failed("getMessage() != msg: \"" 
-                           + je.getMessage() + "\", expected is \"" + msg + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: The linkedException will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode)}
+     *
+     * <p>Legacy test case: Ctor006
+     */
+    @Test
+    public void Ctor006() throws Exception {
+        JAXBException je = new JAXBException(msg, err);
+        if (je.getLinkedException() != null) {
+            throw new AssertionFailedError("getLinkedException() != null: \"" 
+                               + je.getLinkedException() + "\"");
+        }
 
-    <TestCase ID="Ctor005">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified errorCode. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode)</MemberSig>
-                <ExpectedResultSideEffect>the errorCode is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[ 
-    JAXBException(msg, err) sets errorCode to the specified.
-                 ]]></InlineAssertion>
-                <TestTechnique Value="Boundary"/>
-                <MemberSig>public java.lang.String getErrorCode()</MemberSig>
-                <Precondition>errorCode set to a non-null value</Precondition>
-                <ExpectedResultValue> non-null </ExpectedResultValue>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err);
-    if (je.getErrorCode() != err) {
-        return Status.failed("getErrorCode() != err: \"" 
-                           + je.getErrorCode() + "\", expected is \"" + err + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified detail message.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor007
+     */
+    @Test
+    public void Ctor007() throws Exception {
+        JAXBException je = new JAXBException(msg, err, linkedException);
+        if (je.getMessage() != msg) {
+            throw new AssertionFailedError("getMessage() != msg: \"" 
+                               + je.getMessage() + "\", expected is \"" + msg + "\"");
+        }
 
-    <TestCase ID="Ctor006">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The linkedException will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err);
-    if (je.getLinkedException() != null) {
-        return Status.failed("getLinkedException() != null: \"" 
-                           + je.getLinkedException() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified errorCode.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor008
+     */
+    @Test
+    public void Ctor008() throws Exception {
+        JAXBException je = new JAXBException(msg, err, linkedException);
+        if (je.getErrorCode() != err) {
+            throw new AssertionFailedError("getErrorCode() != err: \"" 
+                               + je.getErrorCode() + "\", expected is \"" + err + "\"");
+        }
 
-    <TestCase ID="Ctor007">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified detail message. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>the message is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err, linkedException);
-    if (je.getMessage() != msg) {
-        return Status.failed("getMessage() != msg: \"" 
-                           + je.getMessage() + "\", expected is \"" + msg + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified linkedException.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor009
+     */
+    @Test
+    public void Ctor009() throws Exception {
+        JAXBException je = new JAXBException(msg, err, linkedException);
+        if (je.getLinkedException() != linkedException) {
+            throw new AssertionFailedError("getLinkedException() != linkedException: \"" 
+                               + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        }
 
-    <TestCase ID="Ctor008">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified errorCode. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>the errorCode is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Get the vendor specific error code.
-                 ]]></InlineAssertion>
-                <MemberSig>public java.lang.String getErrorCode()</MemberSig>
-                <Precondition>errorCode set to a non-null value</Precondition>
-                <ExpectedResultValue>the errorCode is what set</ExpectedResultValue>
-            </TestCaseSpec>
-
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Get the linked exception.
-                 ]]></InlineAssertion>
-                <MemberSig>public java.lang.Throwable getLinkedException()</MemberSig>
-                <Precondition>linkedException set to a non-null value</Precondition>
-                <ExpectedResultValue>the linkedException is what set</ExpectedResultValue>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err, linkedException);
-    if (je.getErrorCode() != err) {
-        return Status.failed("getErrorCode() != err: \"" 
-                           + je.getErrorCode() + "\", expected is \"" + err + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified detail message.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor010
+     */
+    @Test
+    public void Ctor010() throws Exception {
+        JAXBException je = new JAXBException(msg, linkedException);
+        if (je.getMessage() != msg) {
+            throw new AssertionFailedError("getMessage() != msg: \"" 
+                               + je.getMessage() + "\", expected is \"" + msg + "\"");
+        }
 
-    <TestCase ID="Ctor009">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified linkedException. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.String errorCode, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err, linkedException);
-    if (je.getLinkedException() != linkedException) {
-        return Status.failed("getLinkedException() != linkedException: \"" 
-                           + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: The errorCode will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor011
+     */
+    @Test
+    public void Ctor011() throws Exception {
+        JAXBException je = new JAXBException(msg, linkedException);
+        if (je.getErrorCode() != null) {
+            throw new AssertionFailedError("getErrorCode() != null: \"" 
+                               + je.getErrorCode() + "\"");
+        }
 
-    <TestCase ID="Ctor010">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified detail message. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>the message is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, linkedException);
-    if (je.getMessage() != msg) {
-        return Status.failed("getMessage() != msg: \"" 
-                           + je.getMessage() + "\", expected is \"" + msg + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified linkedException.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.String message, java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor012
+     */
+    @Test
+    public void Ctor012() throws Exception {
+        JAXBException je = new JAXBException(msg, linkedException);
+        if (je.getLinkedException() != linkedException) {
+            throw new AssertionFailedError("getLinkedException() != linkedException: \"" 
+                               + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        }
 
-    <TestCase ID="Ctor011">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The errorCode will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>errorCode is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, linkedException);
-    if (je.getErrorCode() != null) {
-        return Status.failed("getErrorCode() != null: \"" 
-                           + je.getErrorCode() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: The detail message will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor013
+     */
+    @Test
+    public void Ctor013() throws Exception {
+        JAXBException je = new JAXBException(linkedException);
+        if (je.getMessage() != null) {
+            throw new AssertionFailedError("getMessage() != null: \"" 
+                               + je.getMessage() + "\"");
+        }
 
-    <TestCase ID="Ctor012">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified linkedException. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.String message, java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, linkedException);
-    if (je.getLinkedException() != linkedException) {
-        return Status.failed("getLinkedException() != linkedException: \"" 
-                           + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: The errorCode will default to null.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor014
+     */
+    @Test
+    public void Ctor014() throws Exception {
+        JAXBException je = new JAXBException(linkedException);
+        if (je.getErrorCode() != null) {
+            throw new AssertionFailedError("getErrorCode() != null: \"" 
+                               + je.getErrorCode() + "\"");
+        }
 
-    <TestCase ID="Ctor013">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The detail message will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>the message is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(linkedException);
-    if (je.getMessage() != null) {
-        return Status.failed("getMessage() != null: \"" 
-                           + je.getMessage() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Construct a JAXBException with the specified linkedException.
+     *
+     * <p>Tested member: {@code public JAXBException(java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor015
+     */
+    @Test
+    public void Ctor015() throws Exception {
+        JAXBException je = new JAXBException(linkedException);
+        if (je.getLinkedException() != linkedException) {
+            throw new AssertionFailedError("getLinkedException() != linkedException: \"" 
+                               + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        }
 
-    <TestCase ID="Ctor014">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-The errorCode will default to null.
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>errorCode is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(linkedException);
-    if (je.getErrorCode() != null) {
-        return Status.failed("getErrorCode() != null: \"" 
-                           + je.getErrorCode() + "\"");
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Returns a short description of this JAXBException.
+     *
+     * <p>Tested member: {@code public java.lang.String toString()}
+     *
+     * <p>Legacy test case: Ctor016
+     */
+    @Test
+    public void Ctor016() throws Exception {
+        JAXBException je = new JAXBException(msg, err, linkedException);
+        String str = je.toString();
 
-    <TestCase ID="Ctor015">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Construct a JAXBException with the specified linkedException. 
-                 ]]></InlineAssertion>
-                <MemberSig>public JAXBException(java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(linkedException);
-    if (je.getLinkedException() != linkedException) {
-        return Status.failed("getLinkedException() != linkedException: \"" 
-                           + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        if (str == null) {
+            throw new AssertionFailedError("je.toString() returns null");
+        }
+
+        if (str.length() <= 0) {
+            throw new AssertionFailedError("je.toString().length() returns " + str.length());
+        }
+
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    /**
+     * <p>Assertion: Add the linked exception.
+     *
+     * <p>Tested member: {@code public void setLinkedException(java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor017
+     */
+    @Test
+    public void Ctor017() throws Exception {
+        JAXBException je = new JAXBException(msg);
 
-    <TestCase ID="Ctor016">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Returns a short description of this JAXBException.
-                 ]]></InlineAssertion>
-                <MemberSig>public java.lang.String toString()</MemberSig>
-                <Precondition>detail message, error code and linked exception are not null</Precondition>
-                <ExpectedResultValue>non-empty string</ExpectedResultValue>
-            </TestCaseSpec>
-            
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg, err, linkedException);
-    String str = je.toString();
+        je.setLinkedException(linkedException);
+        if (je.getLinkedException() == null) {
+            throw new AssertionFailedError("getLinkedException() == null");
+        }
 
-    if (str == null) {
-        return Status.failed("je.toString() returns null");
+        return;
     }
 
-    if (str.length() <= 0) {
-        return Status.failed("je.toString().length() returns " + str.length());
+    /**
+     * <p>Assertion: A null value is permitted and indicates that the linked exception does
+     * not exist or is unknown.
+     *
+     * <p>Tested member: {@code public void setLinkedException(java.lang.Throwable exception)}
+     *
+     * <p>Legacy test case: Ctor018
+     */
+    @Test
+    public void Ctor018() throws Exception {
+        JAXBException je = new JAXBException(linkedException);
+
+        je.setLinkedException(null);
+        if (je.getLinkedException() != null) {
+            throw new AssertionFailedError("getLinkedException() != linkedException: \"" 
+                               + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
+        }
+
+        return;
     }
 
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
+    // XXX - marked as deleted (Deleted="true") in the JavaTest test XML; kept for reference
+    // reason given in the test XML: The straightforward way to implement the functionality being tested is to use "Nested Exception" mechanism. But in this case printStackTrace() of nested exception is never called - so test is invalid
+    // /**
+    //  * <p>Assertion: Prints this JAXBException and its stack trace (including the stack trace of the linkedException if it is
+    //  * non-null) to the PrintStream.
+    //  *
+    //  * <p>Tested member: {@code public void printStackTrace()}
+    //  *
+    //  * <p>Legacy test case: Ctor019
+    //  */
+    // @Test
+    // public void Ctor019() throws Exception {
+    //     PrintStackTraceDetector linkedException = new PrintStackTraceDetector();
+    //     JAXBException je = new JAXBException(linkedException);
+    //
+    //     je.printStackTrace();
+    //     if (!linkedException.printStackTraceCalled) {
+    //         throw new AssertionFailedError("printStackTrace() of the linked exception has not been called");
+    //     }
+    //
+    //     return;
+    // }
 
-    <TestCase ID="Ctor017">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Add the linked exception.
-                 ]]></InlineAssertion>
-                <MemberSig>public void setLinkedException(java.lang.Throwable exception)</MemberSig>
-                <ExpectedResultSideEffect>linkedException is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
+    // XXX - marked as deleted (Deleted="true") in the JavaTest test XML; kept for reference
+    // reason given in the test XML: The straightforward way to implement the functionality being tested is to use "Nested Exception" mechanism. But in this case printStackTrace() of nested exception is never called - so test is invalid
+    // /**
+    //  * <p>Assertion: Prints this JAXBException and its stack trace (including the stack trace of the linkedException if it is
+    //  * non-null) to the PrintStream.
+    //  *
+    //  * <p>Tested member: {@code public void printStackTrace(java.io.PrintStream s)}
+    //  *
+    //  * <p>Legacy test case: Ctor020
+    //  */
+    // @Test
+    // public void Ctor020() throws Exception {
+    //     PrintStackTraceDetector linkedException = new PrintStackTraceDetector();
+    //     JAXBException je = new JAXBException(linkedException);
+    //     ByteArrayOutputStream baos = new ByteArrayOutputStream();
+    //     PrintStream ps = new PrintStream(baos);
+    //
+    //     je.printStackTrace(ps);
+    //     ps.close();
+    //     if (!linkedException.printStackTraceCalled) {
+    //         throw new AssertionFailedError("printStackTrace(PrintStream) of the linked exception has not been called");
+    //     }
+    //
+    //     return;
+    // }
 
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Add the linked exception.
-                 ]]></InlineAssertion>
-                <TestTechnique Value="Boundary"/>
-                <MemberSig>public void setLinkedException(java.lang.Throwable exception)</MemberSig>
-                <Input Name="exception">non-null</Input>
-                <Precondition>linkedException is not set</Precondition>
-                <ExpectedResultSideEffect>the linkedException is what set</ExpectedResultSideEffect>
-            </TestCaseSpec>
+    /**
+     * <p>Assertion: Prints this JAXBException and its stack trace to the PrintStream.
+     *
+     * <p>Tested member: {@code public void printStackTrace(java.io.PrintStream s)}
+     *
+     * <p>Legacy test case: Ctor021
+     */
+    @Test
+    public void Ctor021() throws Exception {
+        JAXBException je = new JAXBException(msg);
+        ByteArrayOutputStream baos = new ByteArrayOutputStream();
+        PrintStream ps = new PrintStream(baos);
 
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg);
+        je.printStackTrace(ps);
+        ps.close();
+        if (baos.size() <= 0) {
+            throw new AssertionFailedError("no bytes were written to the stream");
+        }
 
-    je.setLinkedException(linkedException);
-    if (je.getLinkedException() == null) {
-        return Status.failed("getLinkedException() == null");
+        return;
     }
-
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
-
-    <TestCase ID="Ctor018">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-A null value is permitted and indicates that the linked exception does 
-not exist or is unknown.
-                ]]></InlineAssertion>
-                <MemberSig>public void setLinkedException(java.lang.Throwable exception)</MemberSig>
-                <Precondition>linkedException is set to a non-null value</Precondition>
-                <ExpectedResultSideEffect>linkedException is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Unspecify the linked exception.
-                 ]]></InlineAssertion>
-                <TestTechnique Value="Boundary"/>
-                <MemberSig>public void setLinkedException(java.lang.Throwable exception)</MemberSig>
-                <Input Name="exception">null</Input>
-                <Precondition>linkedException is set to a non-null value</Precondition>
-                <ExpectedResultSideEffect>the linkedException is null</ExpectedResultSideEffect>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(linkedException);
-
-    je.setLinkedException(null);
-    if (je.getLinkedException() != null) {
-        return Status.failed("getLinkedException() != linkedException: \"" 
-                           + je.getLinkedException() + "\", expected is \"" + linkedException + "\"");
-    }
-
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
-
-    <TestCase ID="Ctor019" Deleted="true">
-<!-- 
-	The straightforward way to implement the functionality being 
-	tested is to use "Nested Exception" mechanism.
-	
-	But in this case printStackTrace() of nested exception
-	is never called  - so test is invalid
--->        
-       <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Prints this JAXBException and its stack trace (including the stack trace of the linkedException if it is
-non-null) to the PrintStream.
-                ]]></InlineAssertion>
-                <MemberSig>public void printStackTrace()</MemberSig>
-                <Precondition>linkedException is set to a non-null value</Precondition>
-                <ExpectedResultSideEffect>the linkedException's method printStackTrace() or printStackTrace(PrintStream) is called</ExpectedResultSideEffect>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    PrintStackTraceDetector linkedException = new PrintStackTraceDetector();
-    JAXBException je = new JAXBException(linkedException);
-
-    je.printStackTrace();
-    if (!linkedException.printStackTraceCalled) {
-        return Status.failed("printStackTrace() of the linked exception has not been called");
-    }
-
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
-
-    <TestCase ID="Ctor020" Deleted="true">
-<!-- 
-	The straightforward way to implement the functionality being 
-	tested is to use "Nested Exception" mechanism.
-	
-	But in this case printStackTrace() of nested exception
-	is never called  - so test is invalid
--->
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Prints this JAXBException and its stack trace (including the stack trace of the linkedException if it is
-non-null) to the PrintStream.
-                ]]></InlineAssertion>
-                <MemberSig>public void printStackTrace(java.io.PrintStream s)</MemberSig>
-                <Precondition>linkedException is set to a non-null value</Precondition>
-                <ExpectedResultSideEffect>the linkedException's method printStackTrace(PrintStream) is called</ExpectedResultSideEffect>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    PrintStackTraceDetector linkedException = new PrintStackTraceDetector();
-    JAXBException je = new JAXBException(linkedException);
-    ByteArrayOutputStream baos = new ByteArrayOutputStream();
-    PrintStream ps = new PrintStream(baos);
-
-    je.printStackTrace(ps);
-    ps.close();
-    if (!linkedException.printStackTraceCalled) {
-        return Status.failed("printStackTrace(PrintStream) of the linked exception has not been called");
-    }
-
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
-
-    <TestCase ID="Ctor021">
-        <TestCaseDocumentation>
-            <TestCaseSpec>
-                <InlineAssertion><![CDATA[
-Prints this JAXBException and its stack trace to the PrintStream.
-                ]]></InlineAssertion>
-                <MemberSig>public void printStackTrace(java.io.PrintStream s)</MemberSig>
-                <Precondition>error message is set to a non-null value</Precondition>
-                <ExpectedResultSideEffect>at leat one byte has been written to the PrintWriter's stream</ExpectedResultSideEffect>
-            </TestCaseSpec>
-
-        </TestCaseDocumentation>
-        <TestCaseAttributes/>
-        <TestCode><![CDATA[
-    JAXBException je = new JAXBException(msg);
-    ByteArrayOutputStream baos = new ByteArrayOutputStream();
-    PrintStream ps = new PrintStream(baos);
-
-    je.printStackTrace(ps);
-    ps.close();
-    if (baos.size() <= 0) {
-        return Status.failed("no bytes were written to the stream");
-    }
-
-    return Status.passed("OKAY");
-]]></TestCode>
-    </TestCase>
-
-</TestGroup>
-<!-- Ident: @(#)JAXBException.test.xml	1.2 05/08/13 -->
+}

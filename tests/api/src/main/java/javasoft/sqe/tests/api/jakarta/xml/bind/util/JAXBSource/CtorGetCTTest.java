@@ -1,292 +1,307 @@
-<?xml version='1.0'?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBSource;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import jakarta.xml.bind.util.JAXBSource;
+import jakarta.xml.bind.JAXBContext;
+import jakarta.xml.bind.JAXBException;
+import jakarta.xml.bind.JAXBElement;
+import jakarta.xml.bind.Unmarshaller;
+import jakarta.xml.bind.Marshaller;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Tag;
+import org.opentest4j.AssertionFailedError;
+import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+import static org.junit.jupiter.api.Assertions.*;
 
--->
+/**
+ * JAXBSource tests
+ *
+ * Test descriptions and specifications for JAXBSource tests.
+ *
+ * <p>Migrated from {@code jaxb-tck/tests/api/jakarta_xml/bind/util/JAXBSource/CtorGet.test.xml}.
+ */
+public class CtorGetCTTest extends CTTestSupport {
 
-<TestGroup ID="CtorGet">
-   <TestGroupDocumentation>
-      <Title>JAXBSource tests</Title>
-      <Description>Test descriptions and specifications for JAXBSource tests.</Description>
-   </TestGroupDocumentation>
-   <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)CtorGet.test.xml	1.8 07/06/06</AttrElem>
-      <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-      <AttrElem Name="schemaName">enumeration-1-source.xsd</AttrElem>
-   </TestGroupAttributes>
-   <CodeSet>
-      <Import>jakarta.xml.bind.util.JAXBSource</Import>
-      <Import>jakarta.xml.bind.JAXBContext</Import>
-      <Import>jakarta.xml.bind.JAXBException</Import>
-      <Import>jakarta.xml.bind.JAXBElement</Import>
-      <Import>jakarta.xml.bind.Unmarshaller</Import>
-      <Import>jakarta.xml.bind.Marshaller</Import>
-      <ExternalSupportClass SourceName="ObjectFactory.java"/>
-      <ExternalData SourceName="enumeration-1-source.xsd" Type="iodata"/>
-   </CodeSet>
+    public CtorGetCTTest() {
+        super("enumeration-1-source.xsd");
+    }
 
-   <TestCase ID="CtorGet001">
-      <TestCaseDocumentation>
-         <Title>Constructor test</Title>
-         <Description>
-The test checks that JAXBSource(JAXBContext, Object) with valid arguments throws no
-exceptions.
-         </Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
-         JAXBContext jc = null;
-         Object obj = null;
+    /**
+     * Constructor test
+     *
+     * The test checks that JAXBSource(JAXBContext, Object) with valid arguments throws no
+     * exceptions.
+     *
+     * <p>Legacy test case: CtorGet001
+     */
+    @Test
+    public void CtorGet001() throws Exception {
+        JAXBContext jc = null;
+        Object obj = null;
 
-         obj = unmarshal("enumeration-1-source.xml");
-         try {
-             jc = getJAXBContext();
-         } catch (JAXBException je){
-             return Status.failed("Unable to create JAXBContext");
-         }
-         try {
-             new JAXBSource(jc, obj);
-         } catch (JAXBException je){
-             return Status.failed("new JAXBSource(context, obj) with valid arguments throws JAXBException");
-         }
-         return Status.passed("OKAY");
-      ]]></TestCode>
-   </TestCase>
+        obj = unmarshal("enumeration-1-source.xml");
+        try {
+            jc = getJAXBContext();
+        } catch (JAXBException je){
+            throw new AssertionFailedError("Unable to create JAXBContext");
+        }
+        try {
+            new JAXBSource(jc, obj);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("new JAXBSource(context, obj) with valid arguments throws JAXBException");
+        }
+        return;
 
-   <TestCase ID="CtorGet002">
-      <TestCaseDocumentation>
-         <Title>Constructor test</Title>
-         <Description>
-The test checks that JAXBSource(Marshaller, Object) with valid arguments throws no
-exceptions.
-         </Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
-         JAXBContext jc = null;
-         Marshaller m = null;
-         Object obj = null;
+    }
 
-         obj = unmarshal("enumeration-1-source.xml");
-         try {
-             jc = getJAXBContext();
-              m = jc.createMarshaller();
-         } catch (JAXBException je){
-             return Status.failed("Unable to create valid context or marshaler object");
-         }
-         try {
-             new JAXBSource(m, obj);
-         } catch (JAXBException je){
-             return Status.failed("new JAXBSource(marshaler, obj) with valid arguments throws JAXBException");
-         }
-         return Status.passed("OKAY");
-      ]]></TestCode>
-   </TestCase>
+    /**
+     * Constructor test
+     *
+     * The test checks that JAXBSource(Marshaller, Object) with valid arguments throws no
+     * exceptions.
+     *
+     * <p>Legacy test case: CtorGet002
+     */
+    @Test
+    public void CtorGet002() throws Exception {
+        JAXBContext jc = null;
+        Marshaller m = null;
+        Object obj = null;
 
-   <TestCase ID="CtorGet003">
-      <TestCaseDocumentation>
-         <Title>Constructor test</Title>
-         <Description>
-The test checks that JAXBSource(JAXBContext, Object) with valid arguments throws no
-exceptions. Transformed object is equal to the original.
-         </Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
-         JAXBContext jc = null;
-         Unmarshaller um = null;
-         JAXBSource src = null;
-         Object obj = null;
-         Object objRes = null;
+        obj = unmarshal("enumeration-1-source.xml");
+        try {
+            jc = getJAXBContext();
+             m = jc.createMarshaller();
+        } catch (JAXBException je){
+            throw new AssertionFailedError("Unable to create valid context or marshaler object");
+        }
+        try {
+            new JAXBSource(m, obj);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("new JAXBSource(marshaler, obj) with valid arguments throws JAXBException");
+        }
+        return;
 
-         obj = unmarshal("enumeration-1-source.xml");
-         try {
-             jc = getJAXBContext();
-             um = jc.createUnmarshaller();
-         } catch (JAXBException je){
-             return Status.failed("Unable to create valid context or unmarshaler object");
-         }
-         try {
-             src = new JAXBSource(jc, obj);
-         } catch (JAXBException je){
-             return Status.failed("new JAXBSource(context, obj) with valid arguments throws JAXBException");
-         }
-         try {
-             objRes = um.unmarshal(src);
-         } catch (JAXBException je){
-             return Status.failed("JAXBException: unable to unmarshal from valid JAXBSource");
-         }
-         if (!((JAXBElement<Long>)obj).getValue().equals(((JAXBElement<Long>)objRes).getValue())){
-             return Status.failed("transformation result object is not equivalent to the original");
-         }
-         return Status.passed("OKAY");
-      ]]></TestCode>
-   </TestCase>
+    }
 
-   <TestCase ID="CtorGet004">
-      <TestCaseDocumentation>
-         <Title>Constructor test</Title>
-         <Description>
-The test checks that JAXBSource(Marshaller, Object) with valid arguments throws no
-exceptions. Transformed object is equal to the original.
-         </Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
-         JAXBContext jc = null;
-         Unmarshaller um = null;
-         Marshaller m = null;
-         JAXBSource src = null;
-         Object obj = null;
-         Object objRes = null;
+    /**
+     * Constructor test
+     *
+     * The test checks that JAXBSource(JAXBContext, Object) with valid arguments throws no
+     * exceptions. Transformed object is equal to the original.
+     *
+     * <p>Legacy test case: CtorGet003
+     */
+    @Test
+    public void CtorGet003() throws Exception {
+        JAXBContext jc = null;
+        Unmarshaller um = null;
+        JAXBSource src = null;
+        Object obj = null;
+        Object objRes = null;
 
-         obj = unmarshal("enumeration-1-source.xml");
-         try {
-             jc = getJAXBContext();
-             um = jc.createUnmarshaller();
-              m = jc.createMarshaller();
-         } catch (JAXBException je){
-             return Status.failed("Unable to create valid context or marshaler or unmarshaller object");
-         }
-         try {
-             src = new JAXBSource(m, obj);
-         } catch (JAXBException je){
-             return Status.failed("new JAXBSource(marshaler, obj) with valid arguments throws JAXBException");
-         }
-         try {
-             objRes = um.unmarshal(src);
-         } catch (JAXBException je){
-             return Status.failed("JAXBException: unable to unmarshal from valid JAXBSource");
-         }
-         if (!((JAXBElement<Long>)obj).getValue().equals(((JAXBElement<Long>)objRes).getValue())){
-             return Status.failed("transformation result object is not equivalent to the original");
-         }
-         return Status.passed("OKAY");
+        obj = unmarshal("enumeration-1-source.xml");
+        try {
+            jc = getJAXBContext();
+            um = jc.createUnmarshaller();
+        } catch (JAXBException je){
+            throw new AssertionFailedError("Unable to create valid context or unmarshaler object");
+        }
+        try {
+            src = new JAXBSource(jc, obj);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("new JAXBSource(context, obj) with valid arguments throws JAXBException");
+        }
+        try {
+            objRes = um.unmarshal(src);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("JAXBException: unable to unmarshal from valid JAXBSource");
+        }
+        if (!((JAXBElement<Long>)obj).getValue().equals(((JAXBElement<Long>)objRes).getValue())){
+            throw new AssertionFailedError("transformation result object is not equivalent to the original");
+        }
+        return;
 
-      ]]></TestCode>
-   </TestCase>
+    }
 
-   <TestCase ID="CtorGet005">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
+    /**
+     * Constructor test
+     *
+     * The test checks that JAXBSource(Marshaller, Object) with valid arguments throws no
+     * exceptions. Transformed object is equal to the original.
+     *
+     * <p>Legacy test case: CtorGet004
+     */
+    @Test
+    public void CtorGet004() throws Exception {
+        JAXBContext jc = null;
+        Unmarshaller um = null;
+        Marshaller m = null;
+        JAXBSource src = null;
+        Object obj = null;
+        Object objRes = null;
+
+        obj = unmarshal("enumeration-1-source.xml");
+        try {
+            jc = getJAXBContext();
+            um = jc.createUnmarshaller();
+             m = jc.createMarshaller();
+        } catch (JAXBException je){
+            throw new AssertionFailedError("Unable to create valid context or marshaler or unmarshaller object");
+        }
+        try {
+            src = new JAXBSource(m, obj);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("new JAXBSource(marshaler, obj) with valid arguments throws JAXBException");
+        }
+        try {
+            objRes = um.unmarshal(src);
+        } catch (JAXBException je){
+            throw new AssertionFailedError("JAXBException: unable to unmarshal from valid JAXBSource");
+        }
+        if (!((JAXBElement<Long>)obj).getValue().equals(((JAXBElement<Long>)objRes).getValue())){
+            throw new AssertionFailedError("transformation result object is not equivalent to the original");
+        }
+        return;
+
+
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet005
+     */
+    @Test
+    public void CtorGet005() throws Exception {
         try {
             new JAXBSource((JAXBContext)null, unmarshal("enumeration-1-source.xml"));
         } catch (JAXBException je){
-            return Status.passed("OKAY");
+            return;
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-   <TestCase ID="CtorGet006">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <TestCode SourceLang="java"><![CDATA[
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet006
+     */
+    @Test
+    public void CtorGet006() throws Exception {
         try {
             JAXBContext jc = getJAXBContext();
             try {
                 new JAXBSource(jc, null);
             } catch (JAXBException je){
-                return Status.passed("OKAY");
+                return;
             }
         } catch (JAXBException je){
-            return Status.failed("Unable to create JAXBContext");
+            throw new AssertionFailedError("Unable to create JAXBContext");
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-   <TestCase ID="CtorGet007">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <TestCode SourceLang="java"><![CDATA[
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet007
+     */
+    @Test
+    public void CtorGet007() throws Exception {
         try {
             new JAXBSource((JAXBContext)null, null);
         } catch (JAXBException je){
-            return Status.passed("OKAY");
+            return;
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-   <TestCase ID="CtorGet005a">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <CodeSet>
-         <ExternalData SourceName="enumeration-1-source.xml" Type="iodata"/>
-      </CodeSet>
-      <TestCode SourceLang="java"><![CDATA[
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet005a
+     */
+    @Test
+    public void CtorGet005a() throws Exception {
         try {
             new JAXBSource((Marshaller)null, unmarshal("enumeration-1-source.xml"));
         } catch (JAXBException je){
-            return Status.passed("OKAY");
+            return;
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-   <TestCase ID="CtorGet006a">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <TestCode SourceLang="java"><![CDATA[
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet006a
+     */
+    @Test
+    public void CtorGet006a() throws Exception {
         try {
             Marshaller mrsh = getJAXBContext().createMarshaller();
             try {
                 new JAXBSource(mrsh, null);
             } catch (JAXBException je){
-                return Status.passed("OKAY");
+                return;
             }
         } catch (JAXBException je){
-            return Status.failed("Unable to create valid context or marshaler object");
+            throw new AssertionFailedError("Unable to create valid context or marshaler object");
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-   <TestCase ID="CtorGet007a">
-      <TestCaseDocumentation>
-         <Description>The test passes wrong parameters to constructor</Description>
-      </TestCaseDocumentation>
-      <TestCode SourceLang="java"><![CDATA[
+    }
+
+    /**
+     * The test passes wrong parameters to constructor
+     *
+     * <p>Legacy test case: CtorGet007a
+     */
+    @Test
+    public void CtorGet007a() throws Exception {
         try {
             new JAXBSource((Marshaller)null, null);
         } catch (JAXBException je){
-            return Status.passed("OKAY");
+            return;
         }
-        return Status.failed("expected JAXBException was not thrown");
-      ]]></TestCode>
-   </TestCase>
+        throw new AssertionFailedError("expected JAXBException was not thrown");
 
-</TestGroup>
-<!-- Ident: @(#)CtorGet.test.xml	1.8 07/06/06 -->
+    }
+
+    /**
+     * Validation check for {@code enumeration-1-source.xml}: unmarshals the document with the
+     * test's schema set on the {@code Unmarshaller} and marshals the result with the schema set on
+     * the {@code Marshaller}.
+     *
+     * <p>Replaces the {@code JAXBValidationCheckerTest} runs that the JavaTest build generated for
+     * this document (PLAN-A step 5a).
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_enumeration_1_source() throws Exception {
+        validationCheck("enumeration-1-source.xml");
+    }
+}
