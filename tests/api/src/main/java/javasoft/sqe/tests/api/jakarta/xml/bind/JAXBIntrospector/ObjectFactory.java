@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 2006, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -14,11 +15,11 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.bind.introspector;
+package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector;
 
-import javasoft.sqe.tests.bind.introspector.ChildType;
-import javasoft.sqe.tests.bind.introspector.ObjectFactory;
-import javasoft.sqe.tests.bind.introspector.RootType;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.ChildType;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.ObjectFactory;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.RootType;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -28,7 +29,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
- * generated in the javasoft.sqe.tests.bind.introspector package. 
+ * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector package. 
  * <p>An ObjectFactory allows you to programatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
@@ -45,7 +46,7 @@ public class ObjectFactory {
     private final static QName _Root_QNAME = new QName("jck-jaxb-test/Introspector", "root");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.bind.introspector
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector
      * 
      */
     public ObjectFactory() {

@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 2006, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -14,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.bind.binder;
+package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
 
-import javasoft.sqe.tests.bind.binder.Address;
-import javasoft.sqe.tests.bind.binder.Items;
-import javasoft.sqe.tests.bind.binder.List;
-import javasoft.sqe.tests.bind.binder.PurchaseOrder;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Address;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Items;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.List;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.PurchaseOrder;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -29,7 +30,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each
  * Java content interface and Java element interface
- * generated in the javasoft.sqe.tests.bind.binder package.
+ * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.Binder package.
  * <p>An ObjectFactory allows you to programatically
  * construct new instances of the Java representation
  * for XML content. The Java representation of XML
@@ -46,7 +47,7 @@ public class ObjectFactory {
     private final static QName _PurchaseOrder_QNAME = new QName("jck-jaxb-test/Binder", "purchaseOrder");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.bind.binder
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.Binder
      *
      */
     public ObjectFactory() {

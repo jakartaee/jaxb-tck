@@ -1,58 +1,68 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup PUBLIC "testgenspec.dtd" "testgenspec.dtd" >
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.api.jakarta.xml.bind.DatatypeConverter;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.net.URL;
+import java.util.Calendar;
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.TimeZone;
+import javax.xml.XMLConstants;
+import jakarta.xml.bind.DatatypeConverterInterface;
+import jakarta.xml.bind.JAXBContext;
+import jakarta.xml.bind.JAXBException;
+import jakarta.xml.bind.Unmarshaller;
+import jakarta.xml.bind.DatatypeConverter;
+import javax.xml.namespace.NamespaceContext;
+import javax.xml.namespace.QName;
+import java.io.StringReader;
+import java.io.PrintWriter;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Tag;
+import org.opentest4j.AssertionFailedError;
+import org.junit.jupiter.api.MethodOrderer;
+import org.junit.jupiter.api.Order;
+import org.junit.jupiter.api.TestMethodOrder;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+import static org.junit.jupiter.api.Assertions.*;
 
--->
+/**
+ * Provides DatatypeConverter tests.
+ *
+ * DatatypeConverter tests. Conversion tests are done while unmarshalling
+ * xml data.
+ *
+ * <p>Tested class: {@code jakarta.xml.bind.DatatypeConverter}
+ *
+ * <p>Migrated from {@code jaxb-tck/tests/api/jakarta_xml/bind/DatatypeConverter/DatatypeConverter.test.xml}.
+ */
+@Tag("runtime")
+@Tag("positive")
+@TestMethodOrder(MethodOrderer.OrderAnnotation.class)
+public class DatatypeConverterTest {
 
-<TestGroup ID="DatatypeConverter">
-	<TestGroupDocumentation>
-        <Title>Provides DatatypeConverter tests.</Title>
-        <Description>
-        	DatatypeConverter tests. Conversion tests are done while unmarshalling
-        	xml data.
-        </Description>
-        <TestedPackage>jakarta.xml.bind</TestedPackage>
-        <TestedClass>DatatypeConverter</TestedClass>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)DatatypeConverter.test.xml	1.1 05/08/20</AttrElem>
-      <AttrElem Name="testType">MultiTest</AttrElem>
-      <Keyword>runtime</Keyword>
-      <Keyword>positive</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-		<Import>java.math.BigDecimal</Import>
-		<Import>java.math.BigInteger</Import>
-		<Import>java.net.URL</Import>
-		<Import>java.util.Calendar</Import>
-		<Import>java.util.Collections</Import>
-		<Import>java.util.Iterator</Import>
-		<Import>java.util.TimeZone</Import>		
-		<Import>javax.xml.XMLConstants</Import>
-		<Import>jakarta.xml.bind.DatatypeConverterInterface</Import>
-		<Import>jakarta.xml.bind.JAXBContext</Import>
-		<Import>jakarta.xml.bind.JAXBException</Import>
-		<Import>jakarta.xml.bind.Unmarshaller</Import>
-		<Import>jakarta.xml.bind.DatatypeConverter</Import>
-		<Import>javax.xml.namespace.NamespaceContext</Import>
-		<Import>javax.xml.namespace.QName</Import>
-		<Import>java.io.StringReader</Import>
- 		<SupportCode><![CDATA[
- 	private static NamespaceContext xsdNamespaceContext = new NamespaceContext(){
+    /** Output of the test (was the JavaTest "ref" writer). */
+    private final PrintWriter ref = new PrintWriter(System.out, true);
+
+    private static NamespaceContext xsdNamespaceContext = new NamespaceContext(){
 
         public String getNamespaceURI(String prefix) {
             if("xsd".equals(prefix)){
@@ -71,11 +81,11 @@
         public Iterator getPrefixes(String namespaceURI) {
             return Collections.singleton("xsd").iterator();
         }
-        
+
     }; 
-    
-    
-    public Status test(DatatypeConverterTestDriver.Test test){
+
+
+    public void test(DatatypeConverterTestDriver.Test test){
         String document = 
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?> \n"+
         "<jck:root xmlns:jck=\"jck-jaxb-test/DatatypeConverter\"\n"+ 
@@ -87,412 +97,405 @@
         try {
             context = JAXBContext.newInstance(Root.class);
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Cannot create an instance of JAXBContext: "+e);
+            throw new AssertionFailedError("Cannot create an instance of JAXBContext: "+e, e);
         }
         Unmarshaller unmarshaller; 
         try {
             unmarshaller = context.createUnmarshaller();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Cannot create unmarshaller: "+e);
+            throw new AssertionFailedError("Cannot create unmarshaller: "+e, e);
         }
         DatatypeConverterTestDriver.init(test);
         try {
             unmarshaller.unmarshal(new StringReader(document));
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Error on unmarshalling: "+e);
+            throw new AssertionFailedError("Error on unmarshalling: "+e, e);
         }
-        return DatatypeConverterTestDriver.returnStatus();
+        DatatypeConverterTestDriver.verify();
     }
- 		]]></SupportCode>
- 		<ExternalSupportClass SourceName="DatatypeConverterTestDriver.java"/>
- 		<ExternalSupportClass SourceName="package-info.java" />
- 		<ExternalSupportClass SourceName="Root.java" />
-    </CodeSet>
-    
-    <TestCase ID="parseString001">
-    	<TestCaseDocumentation>
-    		<Title>parseString</Title>
-    		<Description>Tests parseString method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-    		    <InlineAssertion><![CDATA[
-				parseString method test.
- 			 ]]></InlineAssertion>
- 			 	<MemberSig>public static java.lang.String parseString(java.lang.String lexicalXSDString)</MemberSig>
-    		</TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+
+
+    /**
+     * parseString
+     *
+     * Tests parseString method.
+     *
+     * <p>Assertion: parseString method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String parseString(java.lang.String lexicalXSDString)}
+     *
+     * <p>Legacy test case: parseString001
+     */
+    @Test
+    public void parseString001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "string";
                 String parsed = DatatypeConverter.parseString(str);
                 if(!str.equals(parsed)){
-                    return Status.failed("\""+str+"\" --> \""+parsed+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+parsed+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseInteger001">
-    	<TestCaseDocumentation>
-    		<Title>parseInteger</Title>
-    		<Description>Tests parseInteger method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-    		    <InlineAssertion><![CDATA[
-				 parseInteger method test.
- 			 ]]></InlineAssertion>
- 			 	<MemberSig>public static java.math.BigInteger parseInteger(java.lang.String lexicalXSDInteger)</MemberSig>
-    		</TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseInteger
+     *
+     * Tests parseInteger method.
+     *
+     * <p>Assertion: parseInteger method test.
+     *
+     * <p>Tested member: {@code public static java.math.BigInteger parseInteger(java.lang.String lexicalXSDInteger)}
+     *
+     * <p>Legacy test case: parseInteger001
+     */
+    @Test
+    public void parseInteger001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " +238 ";
                 BigInteger bigI = DatatypeConverter.parseInteger(str);
                 if(!bigI.equals(new BigInteger("238"))){
-                    return Status.failed("\""+str+"\" --> \""+bigI+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+bigI+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseInt001">
-    	<TestCaseDocumentation>
-    		<Title>parseInt</Title>
-    		<Description>Tests parseInt001 method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseInt method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static int parseInt(java.lang.String lexicalXSDInt)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseInt
+     *
+     * Tests parseInt001 method.
+     *
+     * <p>Assertion: parseInt method test.
+     *
+     * <p>Tested member: {@code public static int parseInt(java.lang.String lexicalXSDInt)}
+     *
+     * <p>Legacy test case: parseInt001
+     */
+    @Test
+    public void parseInt001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " +238 ";
                 int i = DatatypeConverter.parseInt(str);
                 if(i != 238){
-                    return Status.failed("\""+str+"\" --> \""+i+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+i+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseLong001">
-    	<TestCaseDocumentation>
-    		<Title>parseLong</Title>
-    		<Description>Tests parseLong method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseLong method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static long parseLong(java.lang.String lexicalXSDLong)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseLong
+     *
+     * Tests parseLong method.
+     *
+     * <p>Assertion: parseLong method test.
+     *
+     * <p>Tested member: {@code public static long parseLong(java.lang.String lexicalXSDLong)}
+     *
+     * <p>Legacy test case: parseLong001
+     */
+    @Test
+    public void parseLong001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " +238 ";
                 long l = DatatypeConverter.parseLong(str);
                 if(l != 238L){
-                    return Status.failed("\""+str+"\" --> \""+l+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+l+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseShort001">
-    	<TestCaseDocumentation>
-    		<Title>parseShort</Title>
-    		<Description>Tests parseShort method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseShort method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static short parseShort(java.lang.String lexicalXSDShort)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseShort
+     *
+     * Tests parseShort method.
+     *
+     * <p>Assertion: parseShort method test.
+     *
+     * <p>Tested member: {@code public static short parseShort(java.lang.String lexicalXSDShort)}
+     *
+     * <p>Legacy test case: parseShort001
+     */
+    @Test
+    public void parseShort001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " +32767 ";
                 short s = DatatypeConverter.parseShort(str);
                 if(s != 32767){
-                    return Status.failed("\""+str+"\" --> \""+s+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+s+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseDecimal001">
-    	<TestCaseDocumentation>
-    		<Title>parseDecimal</Title>
-    		<Description>Tests parseDecimal method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseDecimal method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.math.BigDecimal parseDecimal(java.lang.String lexicalXSDDecimal)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseDecimal
+     *
+     * Tests parseDecimal method.
+     *
+     * <p>Assertion: parseDecimal method test.
+     *
+     * <p>Tested member: {@code public static java.math.BigDecimal parseDecimal(java.lang.String lexicalXSDDecimal)}
+     *
+     * <p>Legacy test case: parseDecimal001
+     */
+    @Test
+    public void parseDecimal001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " +12678967.543233 ";
                 BigDecimal bigD = DatatypeConverter.parseDecimal(str);
                 if(!bigD.equals(new BigDecimal("12678967.543233"))){
-                    return Status.failed("\""+str+"\" --> \""+bigD+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+bigD+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseFloat001">
-    	<TestCaseDocumentation>
-    		<Title>parseFloat</Title>
-    		<Description>Tests parseFloat001 method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseFloat method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static float parseFloat(java.lang.String lexicalXSDFloat)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseFloat
+     *
+     * Tests parseFloat001 method.
+     *
+     * <p>Assertion: parseFloat method test.
+     *
+     * <p>Tested member: {@code public static float parseFloat(java.lang.String lexicalXSDFloat)}
+     *
+     * <p>Legacy test case: parseFloat001
+     */
+    @Test
+    public void parseFloat001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 1.278e-2 ";
                 float f = DatatypeConverter.parseFloat(str);
                 if(Math.abs(f-0.01278f)>0.0000001f){
-                    return Status.failed("\""+str+"\" --> \""+f+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+f+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseDouble001">
-    	<TestCaseDocumentation>
-    		<Title>parseDouble</Title>
-    		<Description>Tests parseDouble method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseDouble method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static double parseDouble(java.lang.String lexicalXSDDouble)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseDouble
+     *
+     * Tests parseDouble method.
+     *
+     * <p>Assertion: parseDouble method test.
+     *
+     * <p>Tested member: {@code public static double parseDouble(java.lang.String lexicalXSDDouble)}
+     *
+     * <p>Legacy test case: parseDouble001
+     */
+    @Test
+    public void parseDouble001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 1.278e-2 ";
                 double d = DatatypeConverter.parseDouble(str);
                 if(Math.abs(d-0.01278)>0.0000001f){
-                    return Status.failed("\""+str+"\" --> \""+d+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+d+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseBoolean001">
-    	<TestCaseDocumentation>
-    		<Title>parseBoolean</Title>
-    		<Description>Tests parseBoolean method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseBoolean
+     *
+     * Tests parseBoolean method.
+     *
+     * <p>Assertion: parseBoolean method test.
+     *
+     * <p>Tested member: {@code public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)}
+     *
+     * <p>Legacy test case: parseBoolean001
+     */
+    @Test
+    public void parseBoolean001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " true ";
                 boolean b = DatatypeConverter.parseBoolean(str);
                 if(!b){
-                    return Status.failed("\""+str+"\" --> \""+b+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+b+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseBoolean002">
-    	<TestCaseDocumentation>
-    		<Title>parseBoolean</Title>
-    		<Description>Tests parseBoolean002 method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseBoolean
+     *
+     * Tests parseBoolean002 method.
+     *
+     * <p>Assertion: parseBoolean method test.
+     *
+     * <p>Tested member: {@code public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)}
+     *
+     * <p>Legacy test case: parseBoolean002
+     */
+    @Test
+    public void parseBoolean002() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 1 ";
                 boolean b = DatatypeConverter.parseBoolean(str);
                 if(!b){
-                    return Status.failed("\""+str+"\" --> \""+b+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+b+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseBoolean003">
-    	<TestCaseDocumentation>
-    		<Title>parseBoolean</Title>
-    		<Description>Tests parseBoolean003 method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseBoolean
+     *
+     * Tests parseBoolean003 method.
+     *
+     * <p>Assertion: parseBoolean method test.
+     *
+     * <p>Tested member: {@code public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)}
+     *
+     * <p>Legacy test case: parseBoolean003
+     */
+    @Test
+    public void parseBoolean003() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 0 ";
                 boolean b = DatatypeConverter.parseBoolean(str);
                 if(b){
-                    return Status.failed("\""+str+"\" --> \""+b+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+b+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseBoolean004">
-    	<TestCaseDocumentation>
-    		<Title>parseBoolean</Title>
-    		<Description>Tests parseBoolean method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseBoolean
+     *
+     * Tests parseBoolean method.
+     *
+     * <p>Assertion: parseBoolean method test.
+     *
+     * <p>Tested member: {@code public static boolean parseBoolean(java.lang.String lexicalXSDBoolean)}
+     *
+     * <p>Legacy test case: parseBoolean004
+     */
+    @Test
+    public void parseBoolean004() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " false ";
                 boolean b = DatatypeConverter.parseBoolean(str);
                 if(b){
-                    return Status.failed("\""+str+"\" --> \""+b+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+b+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseByte001">
-    	<TestCaseDocumentation>
-    		<Title>parseByte</Title>
-    		<Description>Tests parseByte method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseByte method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static byte parseByte(java.lang.String lexicalXSDByte)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseByte
+     *
+     * Tests parseByte method.
+     *
+     * <p>Assertion: parseByte method test.
+     *
+     * <p>Tested member: {@code public static byte parseByte(java.lang.String lexicalXSDByte)}
+     *
+     * <p>Legacy test case: parseByte001
+     */
+    @Test
+    public void parseByte001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 126 ";
                 byte b = DatatypeConverter.parseByte(str);
                 if(b != 126){
-                    return Status.failed("\""+str+"\" --> \""+b+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+b+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseQName001">
-    	<TestCaseDocumentation>
-    		<Title>parseQName</Title>
-    		<Description>Tests parseQName method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseQName method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static javax.xml.namespace.QName parseQName(java.lang.String lexicalXSDQName,javax.xml.namespace.NamespaceContext nsc)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseQName
+     *
+     * Tests parseQName method.
+     *
+     * <p>Assertion: parseQName method test.
+     *
+     * <p>Tested member: {@code public static javax.xml.namespace.QName parseQName(java.lang.String lexicalXSDQName,javax.xml.namespace.NamespaceContext nsc)}
+     *
+     * <p>Legacy test case: parseQName001
+     */
+    @Test
+    public void parseQName001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " xsd:element ";
                 QName qname = DatatypeConverter.parseQName(str,xsdNamespaceContext);
                 if(!"element".equals(qname.getLocalPart()) || !"xsd".equals(qname.getPrefix()) || !XMLConstants.W3C_XML_SCHEMA_NS_URI.equals(qname.getNamespaceURI())){
-                    return Status.failed("\""+str+"\" --> \""+qname+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+qname+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseDateTime001">
-    	<TestCaseDocumentation>
-    		<Title>parseDateTime</Title>
-    		<Description>Tests parseDateTime method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseDateTime method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.util.Calendar parseDateTime(java.lang.String lexicalXSDDateTime)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseDateTime
+     *
+     * Tests parseDateTime method.
+     *
+     * <p>Assertion: parseDateTime method test.
+     *
+     * <p>Tested member: {@code public static java.util.Calendar parseDateTime(java.lang.String lexicalXSDDateTime)}
+     *
+     * <p>Legacy test case: parseDateTime001
+     */
+    @Test
+    public void parseDateTime001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "2000-01-20T12:00:00.7+12:00";
-                
+
                 Calendar cal = DatatypeConverter.parseDateTime(str);
                 if(cal.get(Calendar.YEAR) !=2000                   || 
                    cal.get(Calendar.MONTH) != Calendar.JANUARY     ||
@@ -502,34 +505,34 @@
                    cal.get(Calendar.SECOND) != 0                   ||
                    cal.get(Calendar.MILLISECOND) != 700            ||
                    cal.get(Calendar.ZONE_OFFSET) != 12/*hours*/*60/*minutes*/*60/*seconds*/*1000/*milliseconds*/){
-                   
-                    return Status.failed("\""+str+"\" --> \""+cal+"\"");
+
+                    throw new AssertionFailedError("\""+str+"\" --> \""+cal+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseBase64Binary001">
-    	<TestCaseDocumentation>
-    		<Title>parseBase64Binary</Title>
-    		<Description>Tests parseBase64Binary method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseBase64Binary method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static byte[] parseBase64Binary(java.lang.String lexicalXSDBase64Binary)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseBase64Binary
+     *
+     * Tests parseBase64Binary method.
+     *
+     * <p>Assertion: parseBase64Binary method test.
+     *
+     * <p>Tested member: {@code public static byte[] parseBase64Binary(java.lang.String lexicalXSDBase64Binary)}
+     *
+     * <p>Legacy test case: parseBase64Binary001
+     */
+    @Test
+    public void parseBase64Binary001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "51IK0w==";
                 byte[] bytes = new byte[]{-25,82,10,-45};
                 byte[] decoded = DatatypeConverter.parseBase64Binary(str);
-                
+
                 StringBuffer bytesBuffer = new StringBuffer();
                 for(byte b: bytes){
                     bytesBuffer.append(b).append(',');
@@ -541,33 +544,33 @@
                 }
                 decodedBuffer.setLength(decodedBuffer.length()-1);
                 if(bytesBuffer.length() != decodedBuffer.length() || !bytesBuffer.toString().equals(decodedBuffer.toString())){
-                    return Status.failed("\""+str+"\" ("+bytesBuffer+") --> ("+decodedBuffer+")");
+                    throw new AssertionFailedError("\""+str+"\" ("+bytesBuffer+") --> ("+decodedBuffer+")");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseHexBinary001">
-    	<TestCaseDocumentation>
-    		<Title>parseHexBinary</Title>
-    		<Description>Tests parseHexBinary method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseHexBinary method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static byte[] parseHexBinary(java.lang.String lexicalXSDHexBinary)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseHexBinary
+     *
+     * Tests parseHexBinary method.
+     *
+     * <p>Assertion: parseHexBinary method test.
+     *
+     * <p>Tested member: {@code public static byte[] parseHexBinary(java.lang.String lexicalXSDHexBinary)}
+     *
+     * <p>Legacy test case: parseHexBinary001
+     */
+    @Test
+    public void parseHexBinary001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "E7520AD3";
                 byte[] bytes = new byte[]{-25,82,10,-45};
                 byte[] decoded = DatatypeConverter.parseHexBinary(str);
-                
+
                 StringBuffer bytesBuffer = new StringBuffer();
                 for(byte b: bytes){
                     bytesBuffer.append(b).append(',');
@@ -579,495 +582,495 @@
                 }
                 decodedBuffer.setLength(decodedBuffer.length()-1);
                 if(bytesBuffer.length() != decodedBuffer.length() || !bytesBuffer.toString().equals(decodedBuffer.toString())){
-                    return Status.failed("\""+str+"\" ("+bytesBuffer+") --> ("+decodedBuffer+")");
+                    throw new AssertionFailedError("\""+str+"\" ("+bytesBuffer+") --> ("+decodedBuffer+")");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseUnsignedInt001">
-    	<TestCaseDocumentation>
-    		<Title>parseUnsignedInt</Title>
-    		<Description>Tests parseUnsignedInt method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseUnsignedInt method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static long parseUnsignedInt(java.lang.String lexicalXSDUnsignedInt)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseUnsignedInt
+     *
+     * Tests parseUnsignedInt method.
+     *
+     * <p>Assertion: parseUnsignedInt method test.
+     *
+     * <p>Tested member: {@code public static long parseUnsignedInt(java.lang.String lexicalXSDUnsignedInt)}
+     *
+     * <p>Legacy test case: parseUnsignedInt001
+     */
+    @Test
+    public void parseUnsignedInt001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 126 ";
                 long l = DatatypeConverter.parseUnsignedInt(str);
                 if(l != 126){
-                    return Status.failed("\""+str+"\" --> \""+l+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+l+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseUnsignedShort001">
-    	<TestCaseDocumentation>
-    		<Title>parseUnsignedShort</Title>
-    		<Description>Tests parseUnsignedShort method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseUnsignedShort method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static int parseUnsignedShort(java.lang.String lexicalXSDUnsignedShort)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseUnsignedShort
+     *
+     * Tests parseUnsignedShort method.
+     *
+     * <p>Assertion: parseUnsignedShort method test.
+     *
+     * <p>Tested member: {@code public static int parseUnsignedShort(java.lang.String lexicalXSDUnsignedShort)}
+     *
+     * <p>Legacy test case: parseUnsignedShort001
+     */
+    @Test
+    public void parseUnsignedShort001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = " 65534 ";
                 int i = DatatypeConverter.parseUnsignedShort(str);
                 if(i != 65534){
-                    return Status.failed("\""+str+"\" --> \""+i+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+i+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseTime001">
-    	<TestCaseDocumentation>
-    		<Title>parseTime</Title>
-    		<Description>Tests parseTime method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseTime method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.util.Calendar parseTime(java.lang.String lexicalXSDTime)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseTime
+     *
+     * Tests parseTime method.
+     *
+     * <p>Assertion: parseTime method test.
+     *
+     * <p>Tested member: {@code public static java.util.Calendar parseTime(java.lang.String lexicalXSDTime)}
+     *
+     * <p>Legacy test case: parseTime001
+     */
+    @Test
+    public void parseTime001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "03:15:25.05-03:00";
-                
+
                 Calendar cal = DatatypeConverter.parseDate(str);
                 if(cal.get(Calendar.HOUR_OF_DAY) !=3               || 
                    cal.get(Calendar.MINUTE) != 15                  ||
                    cal.get(Calendar.SECOND) != 25                  ||
                    cal.get(Calendar.MILLISECOND) != 50             ||
                    cal.get(Calendar.ZONE_OFFSET) != -3/*hours*/*60/*minutes*/*60/*seconds*/*1000/*milliseconds*/){
-                   
-                    return Status.failed("\""+str+"\" --> \""+cal+"\"");
+
+                    throw new AssertionFailedError("\""+str+"\" --> \""+cal+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseDate001">
-    	<TestCaseDocumentation>
-    		<Title>parseDate</Title>
-    		<Description>Tests parseDate method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseDate method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.util.Calendar parseDate(java.lang.String lexicalXSDDate)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseDate
+     *
+     * Tests parseDate method.
+     *
+     * <p>Assertion: parseDate method test.
+     *
+     * <p>Tested member: {@code public static java.util.Calendar parseDate(java.lang.String lexicalXSDDate)}
+     *
+     * <p>Legacy test case: parseDate001
+     */
+    @Test
+    public void parseDate001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "03:15:25.05-03:00";
-                
+
                 Calendar cal = DatatypeConverter.parseDate(str);
                 if(cal.get(Calendar.HOUR_OF_DAY) !=3               || 
                    cal.get(Calendar.MINUTE) != 15                  ||
                    cal.get(Calendar.SECOND) != 25                  ||
                    cal.get(Calendar.MILLISECOND) != 50             ||
                    cal.get(Calendar.ZONE_OFFSET) != -3/*hours*/*60/*minutes*/*60/*seconds*/*1000/*milliseconds*/){
-                   
-                    return Status.failed("\""+str+"\" --> \""+cal+"\"");
+
+                    throw new AssertionFailedError("\""+str+"\" --> \""+cal+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="parseAnySimpleType001">
-    	<TestCaseDocumentation>
-    		<Title>parseAnySimpleType</Title>
-    		<Description>Tests parseAnySimpleType method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 parseAnySimpleType method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String parseAnySimpleType(java.lang.String lexicalXSDAnySimpleType)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * parseAnySimpleType
+     *
+     * Tests parseAnySimpleType method.
+     *
+     * <p>Assertion: parseAnySimpleType method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String parseAnySimpleType(java.lang.String lexicalXSDAnySimpleType)}
+     *
+     * <p>Legacy test case: parseAnySimpleType001
+     */
+    @Test
+    public void parseAnySimpleType001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "string";
                 String parsed = DatatypeConverter.parseAnySimpleType(str);
                 if(!str.equals(parsed)){
-                    return Status.failed("\""+str+"\" --> \""+parsed+"\"");
+                    throw new AssertionFailedError("\""+str+"\" --> \""+parsed+"\"");
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printString001">
-    	<TestCaseDocumentation>
-    		<Title>printString</Title>
-    		<Description>Tests printString method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printString method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printString(java.lang.String val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printString
+     *
+     * Tests printString method.
+     *
+     * <p>Assertion: printString method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printString(java.lang.String val)}
+     *
+     * <p>Legacy test case: printString001
+     */
+    @Test
+    public void printString001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String str = "string";
                 String expectedResult = str;
                 String printed = DatatypeConverter.printString(str);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+str+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+str+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printInteger001">
-    	<TestCaseDocumentation>
-    		<Title>printInteger</Title>
-    		<Description>Tests printInteger method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printInteger method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printInteger(java.math.BigInteger val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printInteger
+     *
+     * Tests printInteger method.
+     *
+     * <p>Assertion: printInteger method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printInteger(java.math.BigInteger val)}
+     *
+     * <p>Legacy test case: printInteger001
+     */
+    @Test
+    public void printInteger001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 BigInteger bigI = new BigInteger("12382");
                 String expectedResult = bigI.toString();
                 String printed = DatatypeConverter.printInteger(bigI);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+bigI+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+bigI+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printInt001">
-    	<TestCaseDocumentation>
-    		<Title>printInt</Title>
-    		<Description>Tests printInt method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printInt method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printInt(int val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printInt
+     *
+     * Tests printInt method.
+     *
+     * <p>Assertion: printInt method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printInt(int val)}
+     *
+     * <p>Legacy test case: printInt001
+     */
+    @Test
+    public void printInt001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 int i = 123472;
                 String expectedResult = ""+i;
                 String printed = DatatypeConverter.printInt(i);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+i+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+i+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printLong001">
-    	<TestCaseDocumentation>
-    		<Title>printLong</Title>
-    		<Description>Tests printLong method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printLong method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printLong(long val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printLong
+     *
+     * Tests printLong method.
+     *
+     * <p>Assertion: printLong method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printLong(long val)}
+     *
+     * <p>Legacy test case: printLong001
+     */
+    @Test
+    public void printLong001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 long l = 123472;
                 String expectedResult = ""+l;
                 String printed = DatatypeConverter.printLong(l);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+l+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+l+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printShort001">
-    	<TestCaseDocumentation>
-    		<Title>printShort</Title>
-    		<Description>Tests printShort method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printShort method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printShort(short val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printShort
+     *
+     * Tests printShort method.
+     *
+     * <p>Assertion: printShort method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printShort(short val)}
+     *
+     * <p>Legacy test case: printShort001
+     */
+    @Test
+    public void printShort001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 short s = 23000;
                 String expectedResult = ""+s;
                 String printed = DatatypeConverter.printShort(s);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+s+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+s+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printDecimal001">
-    	<TestCaseDocumentation>
-    		<Title>printDecimal</Title>
-    		<Description>Tests printDecimal method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printDecimal method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printDecimal(java.math.BigDecimal val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printDecimal
+     *
+     * Tests printDecimal method.
+     *
+     * <p>Assertion: printDecimal method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printDecimal(java.math.BigDecimal val)}
+     *
+     * <p>Legacy test case: printDecimal001
+     */
+    @Test
+    public void printDecimal001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 BigDecimal bigD = new BigDecimal("12382.234");
                 String expectedResult = bigD.toString();
                 String printed = DatatypeConverter.printDecimal(bigD);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+bigD+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+bigD+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printFloat001">
-    	<TestCaseDocumentation>
-    		<Title>printFloat</Title>
-    		<Description>Tests printFloat method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printFloat method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printFloat(float val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printFloat
+     *
+     * Tests printFloat method.
+     *
+     * <p>Assertion: printFloat method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printFloat(float val)}
+     *
+     * <p>Legacy test case: printFloat001
+     */
+    @Test
+    public void printFloat001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 float f = 123.32442f;
                 String expectedResult = ""+f;
                 String printed = DatatypeConverter.printFloat(f);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+f+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+f+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printDouble001">
-    	<TestCaseDocumentation>
-    		<Title>printDouble</Title>
-    		<Description>Tests printDouble method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printDouble method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printDouble(double val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printDouble
+     *
+     * Tests printDouble method.
+     *
+     * <p>Assertion: printDouble method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printDouble(double val)}
+     *
+     * <p>Legacy test case: printDouble001
+     */
+    @Test
+    public void printDouble001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 double d = 123.32442;
                 String expectedResult = ""+d;
                 String printed = DatatypeConverter.printDouble(d);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+d+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+d+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printBoolean001">
-    	<TestCaseDocumentation>
-    		<Title>printBoolean</Title>
-    		<Description>Tests printBoolean method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printBoolean(boolean val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printBoolean
+     *
+     * Tests printBoolean method.
+     *
+     * <p>Assertion: printBoolean method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printBoolean(boolean val)}
+     *
+     * <p>Legacy test case: printBoolean001
+     */
+    @Test
+    public void printBoolean001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 boolean b = true;
                 String expectedResult = "true";
                 String printed = DatatypeConverter.printBoolean(b);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printBoolean002">
-    	<TestCaseDocumentation>
-    		<Title>printBoolean</Title>
-    		<Description>Tests printBoolean method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printBoolean method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printBoolean(boolean val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printBoolean
+     *
+     * Tests printBoolean method.
+     *
+     * <p>Assertion: printBoolean method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printBoolean(boolean val)}
+     *
+     * <p>Legacy test case: printBoolean002
+     */
+    @Test
+    public void printBoolean002() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 boolean b = false;
                 String expectedResult = "false";
                 String printed = DatatypeConverter.printBoolean(b);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printByte001">
-    	<TestCaseDocumentation>
-    		<Title>printByte</Title>
-    		<Description>Tests printByte method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printByte method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printByte(byte val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printByte
+     *
+     * Tests printByte method.
+     *
+     * <p>Assertion: printByte method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printByte(byte val)}
+     *
+     * <p>Legacy test case: printByte001
+     */
+    @Test
+    public void printByte001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 byte b = 123;
                 String expectedResult = ""+b;
                 String printed = DatatypeConverter.printByte(b);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+b+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printQName001">
-    	<TestCaseDocumentation>
-    		<Title>printQName</Title>
-    		<Description>Tests printQName method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printQName method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printQName(javax.xml.namespace.QName val,javax.xml.namespace.NamespaceContext nsc)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printQName
+     *
+     * Tests printQName method.
+     *
+     * <p>Assertion: printQName method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printQName(javax.xml.namespace.QName val,javax.xml.namespace.NamespaceContext nsc)}
+     *
+     * <p>Legacy test case: printQName001
+     */
+    @Test
+    public void printQName001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 QName qname = new QName(XMLConstants.W3C_XML_SCHEMA_NS_URI,"element");
                 String expectedResult = "xsd:element";
                 String printed = DatatypeConverter.printQName(qname,xsdNamespaceContext);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+qname+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+qname+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printDateTime001">
-    	<TestCaseDocumentation>
-    		<Title>printDateTime</Title>
-    		<Description>Tests printDateTime method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printDateTime method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printDateTime(java.util.Calendar val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printDateTime
+     *
+     * Tests printDateTime method.
+     *
+     * <p>Assertion: printDateTime method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printDateTime(java.util.Calendar val)}
+     *
+     * <p>Legacy test case: printDateTime001
+     */
+    @Test
+    public void printDateTime001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 Calendar cal = Calendar.getInstance(TimeZone.getTimeZone("GMT+12"));
                 cal.set(Calendar.YEAR,2000);
                 cal.set(Calendar.MONTH,Calendar.JANUARY);
@@ -1079,29 +1082,29 @@
                 String expectedResult = "2000-01-20T12:00:00+12:00";
                 String printed = DatatypeConverter.printDateTime(cal);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printBase64Binary001">
-    	<TestCaseDocumentation>
-    		<Title>printBase64Binary</Title>
-    		<Description>Tests printBase64Binary method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printBase64Binary method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printBase64Binary(byte[] val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printBase64Binary
+     *
+     * Tests printBase64Binary method.
+     *
+     * <p>Assertion: printBase64Binary method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printBase64Binary(byte[] val)}
+     *
+     * <p>Legacy test case: printBase64Binary001
+     */
+    @Test
+    public void printBase64Binary001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 byte[] bytes = new byte[]{-25,82,10,-45};
                 String expectedResult = "51IK0w==";
                 String printed = DatatypeConverter.printBase64Binary(bytes);
@@ -1113,29 +1116,29 @@
                     }
                     bytesBuffer.setLength(bytesBuffer.length()-1);
                     bytesBuffer.append(')');
-                    return Status.failed("\""+bytesBuffer+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+bytesBuffer+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printHexBinary001">
-    	<TestCaseDocumentation>
-    		<Title>printHexBinary</Title>
-    		<Description>Tests printHexBinary method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printHexBinary method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printHexBinary(byte[] val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printHexBinary
+     *
+     * Tests printHexBinary method.
+     *
+     * <p>Assertion: printHexBinary method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printHexBinary(byte[] val)}
+     *
+     * <p>Legacy test case: printHexBinary001
+     */
+    @Test
+    public void printHexBinary001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 byte[] bytes = new byte[]{-25,82,10,-45};
                 String expectedResult = "E7520AD3";
                 String printed = DatatypeConverter.printHexBinary(bytes);
@@ -1147,83 +1150,83 @@
                     }
                     bytesBuffer.setLength(bytesBuffer.length()-1);
                     bytesBuffer.append(')');
-                    return Status.failed("\""+bytesBuffer+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+bytesBuffer+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printUnsignedInt001">
-    	<TestCaseDocumentation>
-    		<Title>printUnsignedInt</Title>
-    		<Description>Tests printUnsignedInt method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printUnsignedInt method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printUnsignedInt(long val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printUnsignedInt
+     *
+     * Tests printUnsignedInt method.
+     *
+     * <p>Assertion: printUnsignedInt method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printUnsignedInt(long val)}
+     *
+     * <p>Legacy test case: printUnsignedInt001
+     */
+    @Test
+    public void printUnsignedInt001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 long ui = 123;
                 String expectedResult = ""+ui;
                 String printed = DatatypeConverter.printUnsignedInt(ui);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+ui+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+ui+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printUnsignedShort001">
-    	<TestCaseDocumentation>
-    		<Title>printUnsignedShort</Title>
-    		<Description>Tests printUnsignedShort method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printUnsignedShort method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printUnsignedShort(int val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printUnsignedShort
+     *
+     * Tests printUnsignedShort method.
+     *
+     * <p>Assertion: printUnsignedShort method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printUnsignedShort(int val)}
+     *
+     * <p>Legacy test case: printUnsignedShort001
+     */
+    @Test
+    public void printUnsignedShort001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 int us = 123;
                 String expectedResult = ""+us;
                 String printed = DatatypeConverter.printUnsignedShort(us);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+us+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+us+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printTime001">
-    	<TestCaseDocumentation>
-    		<Title>printTime</Title>
-    		<Description>Tests printTime method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printTime method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printTime(java.util.Calendar val) </MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printTime
+     *
+     * Tests printTime method.
+     *
+     * <p>Assertion: printTime method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printTime(java.util.Calendar val)}
+     *
+     * <p>Legacy test case: printTime001
+     */
+    @Test
+    public void printTime001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 Calendar cal = Calendar.getInstance(TimeZone.getTimeZone("GMT+12"));
                 cal.set(Calendar.YEAR,2000);
                 cal.set(Calendar.MONTH,Calendar.JANUARY);
@@ -1235,29 +1238,29 @@
                 String expectedResult = "12:00:00+12:00";
                 String printed = DatatypeConverter.printTime(cal);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printDate001">
-    	<TestCaseDocumentation>
-    		<Title>printDate</Title>
-    		<Description>Tests printDate method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printDate method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printDate(java.util.Calendar val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printDate
+     *
+     * Tests printDate method.
+     *
+     * <p>Assertion: printDate method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printDate(java.util.Calendar val)}
+     *
+     * <p>Legacy test case: printDate001
+     */
+    @Test
+    public void printDate001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 Calendar cal = Calendar.getInstance(TimeZone.getTimeZone("GMT+12"));
                 cal.set(Calendar.YEAR,2000);
                 cal.set(Calendar.MONTH,Calendar.JANUARY);
@@ -1269,57 +1272,58 @@
                 String expectedResult = "2000-01-20+12:00";
                 String printed = DatatypeConverter.printDate(cal);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+cal+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="printAnySimpleType001">
-    	<TestCaseDocumentation>
-    		<Title>printAnySimpleType</Title>
-    		<Description>Tests printAnySimpleType method.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 printAnySimpleType method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static java.lang.String printAnySimpleType(java.lang.String val)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	return test(new DatatypeConverterTestDriver.Test(ref){
-            public Status test() {
+    }
+
+    /**
+     * printAnySimpleType
+     *
+     * Tests printAnySimpleType method.
+     *
+     * <p>Assertion: printAnySimpleType method test.
+     *
+     * <p>Tested member: {@code public static java.lang.String printAnySimpleType(java.lang.String val)}
+     *
+     * <p>Legacy test case: printAnySimpleType001
+     */
+    @Test
+    public void printAnySimpleType001() throws Exception {
+        test(new DatatypeConverterTestDriver.Test(){
+            public void test() {
                 String anySimpleType = "string";
                 String expectedResult = anySimpleType;
                 String printed = DatatypeConverter.printAnySimpleType(anySimpleType);
                 if(!expectedResult.equals(printed)){
-                    return Status.failed("\""+anySimpleType+"\" --> \""+printed+"\"  expected: "+expectedResult);
+                    throw new AssertionFailedError("\""+anySimpleType+"\" --> \""+printed+"\"  expected: "+expectedResult);
                 }
-                return Status.passed("Ok");
+                return;
             }
         });
-    	]]></TestCode>
-    </TestCase>
 
-    <TestCase ID="setDatatypeConverter001">
-    	<TestCaseDocumentation>
-    		<Title>setDatatypeConverter</Title>
-    		<Description>Tests setDatatypeConverter method. Multiple invockations of setDatatypeConverter.
-    		No exception is thrown.
-    		</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 setDatatypeConverter method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static void setDatatypeConverter(DatatypeConverterInterface converter)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	DatatypeConverterInterface aConverter = new DatatypeConverterInterface(){
+    }
+
+    // must run last: installs a dummy DatatypeConverter for the rest of the JVM; every parse*/print* case after it would fail
+    /**
+     * setDatatypeConverter
+     *
+     * Tests setDatatypeConverter method. Multiple invockations of setDatatypeConverter.
+     *             No exception is thrown.
+     *
+     * <p>Assertion: setDatatypeConverter method test.
+     *
+     * <p>Tested member: {@code public static void setDatatypeConverter(DatatypeConverterInterface converter)}
+     *
+     * <p>Legacy test case: setDatatypeConverter001
+     */
+    @Test
+    @Order(Integer.MAX_VALUE)
+    public void setDatatypeConverter001() throws Exception {
+        DatatypeConverterInterface aConverter = new DatatypeConverterInterface(){
             public String parseString(String lexicalXSDString) {
                 return null;
             }
@@ -1476,36 +1480,34 @@
             DatatypeConverter.setDatatypeConverter(aConverter);
             DatatypeConverter.setDatatypeConverter(aConverter);
         }catch(Throwable t){
-            t.printStackTrace(ref);
-            return Status.failed("Datatype converter has thrown "+t);
+            throw new AssertionFailedError("Datatype converter has thrown "+t, t);
         }
-        return Status.passed("Ok");
-    	]]></TestCode>
-    </TestCase>
+        return;
 
-    <TestCase ID="setDatatypeConverter002">
-    	<TestCaseDocumentation>
-    		<Title>setDatatypeConverter</Title>
-    		<Description>Tests setDatatypeConverter method. IllegalArgumentException is thrown
-    		when parameter is null.</Description>
-    		<Author>Alexey Vishentsev</Author>
-    		<TestCaseSpec>
-                <InlineAssertion><![CDATA[
-                 setDatatypeConverter method test.
-             ]]></InlineAssertion>
-                <MemberSig>public static void setDatatypeConverter(DatatypeConverterInterface converter)</MemberSig>
-            </TestCaseSpec>
-    	</TestCaseDocumentation>
-    	<TestCode><![CDATA[
-    	try{
+    }
+
+    /**
+     * setDatatypeConverter
+     *
+     * Tests setDatatypeConverter method. IllegalArgumentException is thrown
+     *             when parameter is null.
+     *
+     * <p>Assertion: setDatatypeConverter method test.
+     *
+     * <p>Tested member: {@code public static void setDatatypeConverter(DatatypeConverterInterface converter)}
+     *
+     * <p>Legacy test case: setDatatypeConverter002
+     */
+    @Test
+    public void setDatatypeConverter002() throws Exception {
+        try{
             DatatypeConverter.setDatatypeConverter(null);
         }catch(IllegalArgumentException x){
-            return Status.passed("Ok");
+            return;
         }catch(Throwable t){
-            t.printStackTrace(ref);
-            return Status.failed("setDatatypeConverter with null parameter should throw IllegalArgumentException, but what thrown is "+t);
+            throw new AssertionFailedError("setDatatypeConverter with null parameter should throw IllegalArgumentException, but what thrown is "+t, t);
         }
-        return Status.failed("setDatatypeConverter with null parameter should throw IllegalArgumentException.");
-    	]]></TestCode>
-    </TestCase>
-</TestGroup>
+        throw new AssertionFailedError("setDatatypeConverter with null parameter should throw IllegalArgumentException.");
+
+    }
+}

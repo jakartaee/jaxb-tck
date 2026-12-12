@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 2006, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -14,11 +15,11 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.bind.binder;
+package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
 
-import javasoft.sqe.tests.bind.binder.Address;
-import javasoft.sqe.tests.bind.binder.Items;
-import javasoft.sqe.tests.bind.binder.PurchaseOrder;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Address;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Items;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.PurchaseOrder;
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlType;

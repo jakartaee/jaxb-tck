@@ -88,8 +88,6 @@ SELECT_TESTSUITEFILES = \
 
 # second level subdirectories of tests/
 DIRS = \
-api/jakarta_xml \
-api/signaturetest \
 schema2java/nisttest/float \
 schema2java/nisttest/double \
 schema2java/nisttest/nonPositiveInteger \

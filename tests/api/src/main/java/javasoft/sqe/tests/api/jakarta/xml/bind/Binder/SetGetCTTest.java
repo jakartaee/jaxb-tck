@@ -1,47 +1,53 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup PUBLIC "testgenspec.dtd" "testgenspec.dtd" >
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import java.util.Map;
+import java.util.LinkedHashMap;
+import jakarta.xml.bind.Binder;
+import jakarta.xml.bind.JAXBContext;
+import jakarta.xml.bind.JAXBException;
+import org.w3c.dom.Node;
+import jakarta.xml.bind.ValidationEventHandler;
+import jakarta.xml.bind.util.ValidationEventCollector;
+import jakarta.xml.bind.PropertyException;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Tag;
+import org.opentest4j.AssertionFailedError;
+import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+import static org.junit.jupiter.api.Assertions.*;
 
--->
+/**
+ * Binder setXXX getXXX tests.
+ *
+ * Test descriptions and specifications for Binder setXXX getXXX tests.
+ *
+ * <p>Migrated from {@code jaxb-tck/tests/api/jakarta_xml/bind/Binder/SetGet.test.xml}.
+ */
+public class SetGetCTTest extends CTTestSupport {
 
-<TestGroup ID="SetGet_">
-	<TestGroupDocumentation>
-		<Title>Binder setXXX getXXX tests.</Title>
-		<Description>
-			Test descriptions and specifications for Binder setXXX getXXX tests.
-		</Description>
-	</TestGroupDocumentation>
-	<TestGroupAttributes>
-		<AttrElem Name="scInfo">@(#)SetGet.test.xml	1.6 07/04/16</AttrElem>
-		<AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <AttrElem Name="schemaName">Binder.xsd</AttrElem>
-	</TestGroupAttributes>
-	<CodeSet>
-		<Import>java.util.Map</Import>
-		<Import>java.util.LinkedHashMap</Import>
-		<Import>jakarta.xml.bind.Binder</Import>
-		<Import>jakarta.xml.bind.JAXBContext</Import>
-		<Import>jakarta.xml.bind.JAXBException</Import>
-		<Import>org.w3c.dom.Node</Import>
-		<Import>jakarta.xml.bind.ValidationEventHandler</Import>
-		<Import>jakarta.xml.bind.util.ValidationEventCollector</Import>
-		<Import>jakarta.xml.bind.PropertyException</Import>
-    	<SupportCode SourceLang="java"><![CDATA[
-	public static final String[] SUPPORTED_PROPERTY_NAMES = new String[]{
+    public SetGetCTTest() {
+        super("Binder.xsd");
+    }
+
+    public static final String[] SUPPORTED_PROPERTY_NAMES = new String[]{
             "jaxb.encoding",
             "jaxb.formatted.output",
             "jaxb.schemaLocation",
@@ -58,155 +64,145 @@
         };
 
     public Binder<Node> getBinder() throws JAXBException{
-		JAXBContext jaxbContext = getJAXBContext();
-		return jaxbContext.createBinder();
-	}
-		]]></SupportCode>
-	    <ExternalSupportClass SourceName="MyValidationEventHandler.java"/>
-        <ExternalSupportClass SourceName="Address.java"/>
-        <ExternalSupportClass SourceName="Items.java"/>
-        <ExternalSupportClass SourceName="PurchaseOrder.java"/>
-        <ExternalSupportClass SourceName="ObjectFactory.java"/>
-        <ExternalSupportClass SourceName="package-info.java"/>
-        <ExternalData SourceName="Binder.xsd" Type="iodata"/>
+        JAXBContext jaxbContext = getJAXBContext();
+        return jaxbContext.createBinder();
+    }
 
-	</CodeSet>
-	<TestCase ID="SetGet001">
-		<TestCaseDocumentation>
-			<Title>getEventHandler() - default</Title>
-			<Description>
-				The test checks the presence of eventHandler by default. EventHandler property of javax.xml.Binder is not null.
-			</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode SourceLang="java"><![CDATA[
-		Binder<Node> binder;
+
+    /**
+     * getEventHandler() - default
+     *
+     * The test checks the presence of eventHandler by default. EventHandler property of javax.xml.Binder is not null.
+     *
+     * <p>Legacy test case: SetGet001
+     */
+    @Test
+    public void SetGet001() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
         try {
             if(binder.getEventHandler() == null){
-                return Status.failed("Binder.getEventHandler() returns null");
+                throw new AssertionFailedError("Binder.getEventHandler() returns null");
             }
-            return Status.passed("Binder.getEventHandler() returns default event handler - Ok");
+            return;
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Binder.getEventHandler has thrown an exception: "+e);
+            throw new AssertionFailedError("Binder.getEventHandler has thrown an exception: "+e, e);
         }
-		]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet002">
-		<TestCaseDocumentation>
-			<Title>setEventHandler(ValidationEventHandler)</Title>
-			<Description>The test sets validation event handler to binder and checks that
-				event handler property is not null.
-			</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		
-		<TestCode SourceLang="java"><![CDATA[
-		Binder<Node> binder;
+
+    }
+
+    /**
+     * setEventHandler(ValidationEventHandler)
+     *
+     * The test sets validation event handler to binder and checks that
+     *                 event handler property is not null.
+     *
+     * <p>Legacy test case: SetGet002
+     */
+    @Test
+    public void SetGet002() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
         ValidationEventHandler validationEventHandler = new ValidationEventCollector();
         try {
             binder.setEventHandler(validationEventHandler);
             ref.println("Binder.setEventHandler(new ValidationEventCollector()) - ok");
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Binder.setEventHandler() has thrown an exception "+e);
+            throw new AssertionFailedError("Binder.setEventHandler() has thrown an exception "+e, e);
         }
         try {
             if(binder.getEventHandler() == null){
-                return Status.failed("Binder.getEventHandler() returns null after validation event handler has been set");
+                throw new AssertionFailedError("Binder.getEventHandler() returns null after validation event handler has been set");
             }
-            return Status.passed("Binder.getEventHandler() returns non-null value - ok");
+            return;
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Binder.getEventHandler() has thrown an exception: "+e);
-        }]]>	
-		</TestCode>
-	</TestCase>
-	<TestCase ID="SetGet003">
-		<TestCaseDocumentation>
-			<Title>setEventHandler with null parameter</Title>
-			<Description>
-				The test calls setEventHandler(null) to force binder to revert
-				back to default event handler. getEventHandler() returns non-null value.
-			</Description>
-		</TestCaseDocumentation>
-		<TestCode SourceLang="java"><![CDATA[
-		Binder<Node> binder;
+            throw new AssertionFailedError("Binder.getEventHandler() has thrown an exception: "+e, e);
+        }   
+
+    }
+
+    /**
+     * setEventHandler with null parameter
+     *
+     * The test calls setEventHandler(null) to force binder to revert
+     * back to default event handler. getEventHandler() returns non-null value.
+     *
+     * <p>Legacy test case: SetGet003
+     */
+    @Test
+    public void SetGet003() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
         try {
             binder.setEventHandler(null);
             ref.println("Binder.setEventHandler(null) - ok");
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Binder.setEventHandler(null) has thrown an exception "+e);
+            throw new AssertionFailedError("Binder.setEventHandler(null) has thrown an exception "+e, e);
         }
         try{
             if(binder.getEventHandler() == null){
-                return Status.failed("Binder.getEventHandler() returns null after validation event handler has been unset");
+                throw new AssertionFailedError("Binder.getEventHandler() returns null after validation event handler has been unset");
             }
-            return Status.passed("Binder.getEventHandler() returns non-null value - ok");
+            return;
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Binder.getEventHandler() has thrown an exception: "+e);
+            throw new AssertionFailedError("Binder.getEventHandler() has thrown an exception: "+e, e);
         }
-		]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet004">
-		<TestCaseDocumentation>
-			<Title>getProperty(null) throws IllegalArgumentException</Title>
-			<Description>getProperty(String name) throws IllegalArgumentException - If the name parameter is null</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode><![CDATA[
-		Binder<Node> binder;
+
+    }
+
+    /**
+     * getProperty(null) throws IllegalArgumentException
+     *
+     * getProperty(String name) throws IllegalArgumentException - If the name parameter is null
+     *
+     * <p>Legacy test case: SetGet004
+     */
+    @Test
+    public void SetGet004() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
         try{
             binder.getProperty(null);
-            return Status.failed("Binder.getProperty(null) should throw IllegalArgumentException");
+            throw new AssertionFailedError("Binder.getProperty(null) should throw IllegalArgumentException");
         }catch(PropertyException pe){
-            return Status.failed("Binder.getProperty(null) has thrown PropertyException but should throw IllegalArgumentException");
+            throw new AssertionFailedError("Binder.getProperty(null) has thrown PropertyException but should throw IllegalArgumentException");
         }catch(IllegalArgumentException ie){
             //ok
-            return Status.passed("Binder.getProperty(null) has thrown an IllegalArgumentException - ok");
-        }]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet005">
-		<TestCaseDocumentation>
-			<Title>getProperty(String name) - standard Jakarta XML Binding defined unmarshal/marshal properties</Title>
-			<Description>The test calls getProperty for standard Jakarta XML Binding defined unmarshal/marshal properties.
-				No exception should be thrown.
-			</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode SourceLang="java"><![CDATA[
-		Binder<Node> binder;
+            return;
+        }
+    }
+
+    /**
+     * getProperty(String name) - standard Jakarta XML Binding defined unmarshal/marshal properties
+     *
+     * The test calls getProperty for standard Jakarta XML Binding defined unmarshal/marshal properties.
+     *                 No exception should be thrown.
+     *
+     * <p>Legacy test case: SetGet005
+     */
+    @Test
+    public void SetGet005() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
 
         LinkedHashMap<String,PropertyException> unsupportedRequiredProperties = new LinkedHashMap<String,PropertyException>();
@@ -225,82 +221,84 @@
             for(Map.Entry<String,PropertyException> e:unsupportedRequiredProperties.entrySet()){
                 String property = e.getKey();
                 ref.println(property);
-                e.getValue().printStackTrace(ref);
+                e.getValue().printStackTrace();
                 buffer.append(property).append(',');
             }
             buffer.setLength(buffer.length()-1);
             buffer.append(']');
-            return Status.failed("Unexpected PropertyException on getting following properties: "+buffer);
+            throw new AssertionFailedError("Unexpected PropertyException on getting following properties: "+buffer);
         }
-        return Status.passed("Ok");
-		]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet006">
-		<TestCaseDocumentation>
-			<Title>getProperty(String name) - unsupported property.</Title>
-			<Description>getProperty(String name) throws PropertyException if property name is undefined.</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode><![CDATA[
-		Binder<Node> binder;
-        try {
-            binder = getBinder();
-        } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
-        }
-        try {
-            binder.getProperty(NOT_SUPPORTED_PROPERTY);
-            return Status.failed("PropertyException is not thrown from Binder.getProperty(\""+NOT_SUPPORTED_PROPERTY+"\")");
-        } catch (PropertyException e) {
-            //ok
-            return Status.passed("Bunder.getProperty(\""+NOT_SUPPORTED_PROPERTY+"\") has thrown PropertyException - ok");
-        }]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet007">
-		<TestCaseDocumentation>
-			<Title>setProperty(String name,Object value) - name is null</Title>
-			<Description>
-			setProperty(String name,Object value) throws
-			IllegalArgumentException if the name parameter is null
-			</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode SourceLang="java"><![CDATA[
+        return;
+
+    }
+
+    /**
+     * getProperty(String name) - unsupported property.
+     *
+     * getProperty(String name) throws PropertyException if property name is undefined.
+     *
+     * <p>Legacy test case: SetGet006
+     */
+    @Test
+    public void SetGet006() throws Exception {
         Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
+        }
+        try {
+            binder.getProperty(NOT_SUPPORTED_PROPERTY);
+            throw new AssertionFailedError("PropertyException is not thrown from Binder.getProperty(\""+NOT_SUPPORTED_PROPERTY+"\")");
+        } catch (PropertyException e) {
+            //ok
+            return;
+        }
+    }
+
+    /**
+     * setProperty(String name,Object value) - name is null
+     *
+     * setProperty(String name,Object value) throws
+     * IllegalArgumentException if the name parameter is null
+     *
+     * <p>Legacy test case: SetGet007
+     */
+    @Test
+    public void SetGet007() throws Exception {
+        Binder<Node> binder;
+        try {
+            binder = getBinder();
+        } catch (JAXBException e) {
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
 
         try{
             binder.setProperty(null,"-");
-            return Status.failed("Binder.setProperty(null,someValue) should throw IllegalArgumentException");
+            throw new AssertionFailedError("Binder.setProperty(null,someValue) should throw IllegalArgumentException");
         }catch(PropertyException pe){
-            return Status.failed("Binder.setProperty(null,someValue) has thrown PropertyException but should throw IllegalArgumentException");
+            throw new AssertionFailedError("Binder.setProperty(null,someValue) has thrown PropertyException but should throw IllegalArgumentException");
         }catch(IllegalArgumentException ie){
             //ok
-            return Status.passed("Binder.setProperty(null,someValue) has thrown an IllegalArgumentException - ok");
-        }]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet008">
-		<TestCaseDocumentation>
-			<Title>setProperty(String name,Object value) - standard Jakarta XML Binding-defined properties</Title>
-			<Description>
-				The test calls setProperty for standard Jakarta XML Binding defined unmarshal/marshal properties.
-				No exception should be thrown.
-			</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode SourceLang="java"><![CDATA[
-		Binder<Node> binder;
+            return;
+        }
+    }
+
+    /**
+     * setProperty(String name,Object value) - standard Jakarta XML Binding-defined properties
+     *
+     * The test calls setProperty for standard Jakarta XML Binding defined unmarshal/marshal properties.
+     * No exception should be thrown.
+     *
+     * <p>Legacy test case: SetGet008
+     */
+    @Test
+    public void SetGet008() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
 
         LinkedHashMap<Integer,PropertyException> indexToException = new LinkedHashMap<Integer,PropertyException>();
@@ -321,65 +319,65 @@
                 String property = SUPPORTED_PROPERTY_NAMES[index];
                 Object value = SAMPLE_SUPPORTED_PROPERTY_VALUES[index];
                 ref.println(property);
-                e.getValue().printStackTrace(ref);
+                e.getValue().printStackTrace();
                 buffer.append(property).append('=').append(SAMPLE_SUPPORTED_PROPERTY_VALUES[index]).append(',');
             }
             buffer.setLength(buffer.length()-1);
             buffer.append(']');
-            return Status.failed("Unexpected PropertyException on setting following properties: "+buffer);
+            throw new AssertionFailedError("Unexpected PropertyException on setting following properties: "+buffer);
         }
-        return Status.passed("Ok");
-		]]></TestCode>
-	</TestCase>
-	<TestCase ID="SetGet009">
-		<TestCaseDocumentation>
-			<Title>setProperty(String name,Object value) - unsupported property</Title>
-			<Description>setProperty(String name,Object value) throws PropertyException if
-			property name is undefined</Description>
-			<Author>Alexey Vishentsev</Author>
-		</TestCaseDocumentation>
-		<TestCode><![CDATA[
-		Binder<Node> binder;
+        return;
+
+    }
+
+    /**
+     * setProperty(String name,Object value) - unsupported property
+     *
+     * setProperty(String name,Object value) throws PropertyException if
+     *             property name is undefined
+     *
+     * <p>Legacy test case: SetGet009
+     */
+    @Test
+    public void SetGet009() throws Exception {
+        Binder<Node> binder;
         try {
             binder = getBinder();
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
 
         try {
             binder.setProperty(NOT_SUPPORTED_PROPERTY,"-");
-            return Status.failed("PropertyException is not thrown from Binder.setProperty(\""+NOT_SUPPORTED_PROPERTY+"\",\"-\")");
+            throw new AssertionFailedError("PropertyException is not thrown from Binder.setProperty(\""+NOT_SUPPORTED_PROPERTY+"\",\"-\")");
         } catch (PropertyException e) {
-            return Status.passed("Bunder.setProperty(\""+NOT_SUPPORTED_PROPERTY+"\",\"-\") has thrown PropertyException - ok");
+            return;
         }
-		]]></TestCode>
-	</TestCase>
 
-	<TestCase ID="SetGet_Schema001">
-		<TestCaseDocumentation>
-			<Description>
-            getSchema: Gets the last Schema object (including null) set by the setSchema(Schema) method.
-            setSchema: Specifies whether marshal, unmarshal and update methods performs validation on their XML content.
-            </Description>
-		</TestCaseDocumentation>
-		<TestCode><![CDATA[
+    }
+
+    /**
+     * getSchema: Gets the last Schema object (including null) set by the setSchema(Schema) method.
+     * setSchema: Specifies whether marshal, unmarshal and update methods performs validation on their XML content.
+     *
+     * <p>Legacy test case: SetGet_Schema001
+     */
+    @Test
+    public void SetGet_Schema001() throws Exception {
         try {
             Binder<Node> binder = getBinder();
             if( binder.getSchema() != null )
-                return Status.failed( "Binder.getSchema() initial value isn't null" );
+                throw new AssertionFailedError("Binder.getSchema() initial value isn't null");
             binder.setSchema( schema );
             if( !schema.equals( binder.getSchema() ) )
-                return Status.failed( "Binder.getSchema() isn't equal to a schema that set right before" );
+                throw new AssertionFailedError("Binder.getSchema() isn't equal to a schema that set right before");
             binder.setSchema( null );
             if( binder.getSchema() != null )
-                return Status.failed( "Binder.getSchema() isn't null after 'binder.setSchema( null )'" );
-            return Status.passed("OK");
+                throw new AssertionFailedError("Binder.getSchema() isn't null after 'binder.setSchema( null )'");
+            return;
         } catch (JAXBException e) {
-            e.printStackTrace(ref);
-            return Status.failed("Unable to create valid context or binder");
+            throw new AssertionFailedError("Unable to create valid context or binder", e);
         }
-		]]></TestCode>
-	</TestCase>	
-</TestGroup>
-<!-- Ident: @(#)SetGet.test.xml	1.6 07/04/16 -->
+
+    }
+}
