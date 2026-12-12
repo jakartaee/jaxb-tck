@@ -93,12 +93,17 @@
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
                 <artifactId>jakarta.xml.bind-api</artifactId>
-                <version>4.0.5</version>
+                <version>4.1.0-M2</version>
+            </dependency>
+            <dependency>
+                <groupId>jakarta.activation</groupId>
+                <artifactId>jakarta.activation-api</artifactId>
+                <version>2.2.0-M3</version>
             </dependency>
             <dependency>
                 <groupId>org.glassfish.jaxb</groupId>
                 <artifactId>jaxb-bom</artifactId>
-                <version>4.0.9</version>
+                <version>4.0.10</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -106,6 +111,11 @@
                 <groupId>org.apache.ant</groupId>
                 <artifactId>ant</artifactId>
                 <version>1.10.18</version>
+            </dependency>
+            <dependency>
+                <groupId>jakarta.tck</groupId>
+                <artifactId>sigtest-maven-plugin</artifactId>
+                <version>2.7</version>
             </dependency>
 
             <dependency>
@@ -122,11 +132,6 @@
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
                 <artifactId>lib.javatest</artifactId>
-                <version>${project.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>jakarta.xml.bind</groupId>
-                <artifactId>lib.sigtestdev</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
@@ -264,6 +269,21 @@
                     <version>3.8.0</version>
                 </plugin>
                 <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>exec-maven-plugin</artifactId>
+                    <version>3.8.0</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-antrun-plugin</artifactId>
+                    <version>3.2.0</version>
+                </plugin>
+                <plugin>
+                    <groupId>jakarta.tck</groupId>
+                    <artifactId>sigtest-maven-plugin</artifactId>
+                    <version>2.7</version>
+                </plugin>
+                <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-checkstyle-plugin</artifactId>
                     <version>3.6.0</version>
@@ -379,6 +399,120 @@
                                             </module>
                                         </module>
                                     </checkstyleRules>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+
+        <profile>
+            <!--
+            ~ This profile can be used to (re)generate signatures of Jakarta XML Binding API.
+            ~ Note that they differ based on JDK used to build them
+            -->
+            <id>signature-generation</id>
+            <activation>
+                <property>
+                    <name>signature</name>
+                </property>
+            </activation>
+            <properties>
+                <!--Default assumed JDK version, can be overridden via -Djdk.major.version=X -->
+                <jdk.major.version>${maven.compiler.release}</jdk.major.version>
+            </properties>
+            <dependencies>
+                <!-- API classes are picked up by sigtest-maven-plugin from the project classpath -->
+                <dependency>
+                    <groupId>jakarta.xml.bind</groupId>
+                    <artifactId>jakarta.xml.bind-api</artifactId>
+                    <scope>provided</scope>
+                </dependency>
+                <dependency>
+                    <groupId>jakarta.activation</groupId>
+                    <artifactId>jakarta.activation-api</artifactId>
+                    <scope>provided</scope>
+                </dependency>
+            </dependencies>
+            <build>
+                <plugins>
+                    <!-- Extract JDK modules into output directory for use by signature plugin -->
+                    <plugin>
+                        <groupId>org.codehaus.mojo</groupId>
+                        <artifactId>exec-maven-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>extractModules</id>
+                                <phase>generate-sources</phase>
+                                <inherited>false</inherited>
+                                <goals>
+                                    <goal>exec</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                        <configuration>
+                            <executable>jimage</executable>
+                            <arguments>
+                                <argument>extract</argument>
+                                <argument>--dir=${project.build.directory}/jimage</argument>
+                                <argument>${java.home}/lib/modules</argument>
+                            </arguments>
+                        </configuration>
+                    </plugin>
+
+                    <!-- Run signature plugin to generate signature file -->
+                    <plugin>
+                        <groupId>jakarta.tck</groupId>
+                        <artifactId>sigtest-maven-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>createSigFile</id>
+                                <phase>generate-resources</phase>
+                                <inherited>false</inherited>
+                                <goals>
+                                    <goal>generate</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                        <configuration>
+                            <!-- Only a single directory is supported; the API jar is added via the provided dependency -->
+                            <classes>${project.build.directory}/jimage/java.base</classes>
+                            <packages>
+                                jakarta.xml.bind,
+                                jakarta.xml.bind.annotation,
+                                jakarta.xml.bind.annotation.adapters,
+                                jakarta.xml.bind.attachment,
+                                jakarta.xml.bind.helpers,
+                                jakarta.xml.bind.util
+                            </packages>
+                            <version>${project.version}</version>
+                            <attach>false</attach>
+                            <sigfile>${project.build.directory}/jakarta.xml.bind.sig_${jdk.major.version}</sigfile>
+                            <ignoreAllJdkClasses>true</ignoreAllJdkClasses>
+                        </configuration>
+                    </plugin>
+
+                    <!-- Copy signature file to tck resources with major java version -->
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-antrun-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>copySigFile</id>
+                                <phase>process-resources</phase>
+                                <inherited>false</inherited>
+                                <goals>
+                                    <goal>run</goal>
+                                </goals>
+                                <configuration>
+                                    <target>
+                                        <copy tofile="${project.basedir}/../tests/api/signaturetest/sig/jakarta.xml.bind.sig">
+                                            <fileset
+                                                    dir="${project.build.directory}"
+                                                    includes="jakarta.xml.bind.sig_${jdk.major.version}" />
+                                        </copy>
+                                    </target>
                                 </configuration>
                             </execution>
                         </executions>

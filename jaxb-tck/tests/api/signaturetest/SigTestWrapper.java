@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 2003, 2021 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -18,6 +19,7 @@ package javasoft.sqe.tests.api.signaturetest;
 
 import com.sun.javatest.Test;
 import com.sun.javatest.Status;
+import com.sun.tdk.signaturetest.SignatureTest;
 
 import java.io.PrintWriter;
 import java.util.ArrayList;
@@ -56,6 +58,8 @@ public class SigTestWrapper implements Test {
           "java.lang.Throwable",
           "java.lang.Thread",
           "java.lang.Enum",
+          "java.lang.constant.Constable",
+          "jdk.internal.*",
           "org.xml.sax"
     };
 
@@ -114,8 +118,9 @@ public class SigTestWrapper implements Test {
 
     private Status runSignatureTest(String args[], PrintWriter err,
                                     PrintWriter out) {
-        com.sun.tdk.signaturetest.Test test = new com.sun.tdk.signaturetest.Test();
-        return test.run(args, err, out);
+        SignatureTest test = new SignatureTest();
+        test.run(args, err, out);
+        return Status.parse(test.toString().substring(7));
     }
 
     public static void main(String [] args) {

@@ -41,11 +41,6 @@ JAXB_HOME =
 #JAXB_20_RI_HOME=
 
 
-
-#SIGTEST_WORKSPACE=../../jck-sigtest13
-#JAXB_SIGTEST_WS=../../jaxb-sigtest
-SIGTEST_DIST = 
-
 #----------------------------------------------------------------------
 #
 # GENERAL_JAVAxxx are used to run Java programs like JavaTest, Jasm, Jcod, etc
