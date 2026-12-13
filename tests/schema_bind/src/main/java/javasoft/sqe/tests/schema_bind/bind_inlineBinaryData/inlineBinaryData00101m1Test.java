@@ -1,48 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.schema_bind.bind_inlineBinaryData;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Customization with schemaBindings. (valid schema with bindinfo)
+ *
+ * Checks using &lt;inlineBinaryData&gt; Declaration.
+ *
+ * <p>Migrated from {@code tests/schema_bind/bind_inlineBinaryData/inlineBinaryData00101m1.test.xml}.
+ */
+@Tag("positive")
+@Tag("bindinfo")
+public class inlineBinaryData00101m1Test extends XjcTestSupport {
 
--->
+    public inlineBinaryData00101m1Test() {
+        super("javasoft.sqe.tests.inlinebinarydata00101m1", "inlineBinaryData00101m1.xsd");
+    }
 
-<TestGroup ID="inlineBinaryData00101m1">
-    <TestGroupDocumentation>
-        <Title><![CDATA[
-            Customization with schemaBindings. (valid schema with bindinfo)
-        ]]></Title>
-        <Description><![CDATA[
-            Checks using <inlineBinaryData> Declaration.
-        ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)inlineBinaryData00101m1.test.xml	1.3 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <Keyword>bindinfo</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <ExternalSupportClass SourceName="inlineBinaryData00101m1.xsd"/>
-        <ExternalData Type="iodata" SourceName="inlineBinaryData00101m1.sig"/>
-    </CodeSet>
-    <TestCase ID="inlineBinaryData00101m1">
-        <TestCaseDocumentation>
-            <Title><![CDATA[Checks that schema can be loaded. (valid schema)]]></Title>
-            <Author>Alexey Shurygin</Author>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-</TestGroup>
+    /**
+     * Checks that schema can be loaded. (valid schema)
+     *
+     * <p>Legacy test case: inlineBinaryData00101m1
+     */
+    @Test
+    public void inlineBinaryData00101m1() throws Exception {
+        checkSignature("inlineBinaryData00101m1.sig");
+    }
+}
