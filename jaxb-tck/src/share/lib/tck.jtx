@@ -19,11 +19,6 @@ schema2java/nisttest/string/enumeration/NISTSchema-string-enumeration-3.html    
 #API exclude list
 # #CTTests suffix is added by emitter, to filter out the tests they should be included into exclude list without the suffix
 
-#Schema to Java exclude list (Customized Mapping)
-schema_bind/bind_factoryMethod/factoryMethod00101m1.html#factoryMethod00101m1                                 6732214    ri_bug
-schema_bind/bind_factoryMethod/factoryMethod00101m1.html#factoryMethod00101m1_p                               6732214    ri_bug
-schema_bind/bind_factoryMethod/factoryMethod00101m1.html#factoryMethod00101m1_n                               6732214    ri_bug 
-
 #Section copied from JCK 6.0 exclude list
 
 schema2java/structures/SType/ST_facets/ST_facets00601/ST_facets00601_.html                6558757  test_bug

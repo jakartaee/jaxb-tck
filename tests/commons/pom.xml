@@ -35,6 +35,18 @@
     </description>
 
     <dependencies>
+        <!-- signature test tool, used as a library; without Maven and its dependencies -->
+        <dependency>
+            <groupId>jakarta.tck</groupId>
+            <artifactId>sigtest-maven-plugin</artifactId>
+            <version>${sigtest.version}</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>*</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
         <!-- provided by the implementation under test -->
         <dependency>
             <groupId>jakarta.xml.bind</groupId>

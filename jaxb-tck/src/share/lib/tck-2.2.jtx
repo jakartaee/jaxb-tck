@@ -16,9 +16,6 @@
 #
 
 #CR 6670410 JAXB TCK content compare tests (26 + 7) fail due to internal error of jbx comparator
-schema_bind/bind_class/name/name00101m_Bind.html#name00101m1_Bind_p 6670410 framework_bug
-schema_bind/bind_class/name/name00107m1.html#name00107m1_p 6670410 framework_bug
-schema_bind/bind_schemaBindings/map/map00101m1.html#map00101m1_p 6670410 framework_bug
 xml_schema/msData/additional/jaxb/addB012.html#addB012.v 6670410 framework_bug
 xml_schema/msData/additional/jaxb/addB067.html#addB067.v 6670410 framework_bug
 xml_schema/msData/additional/jaxb/isDefault072.html#isDefault072.v 6670410 framework_bug

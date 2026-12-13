@@ -1,77 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.schema_bind.bind_class.name;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * class declaration to customize the binding of a schema component to
+ * an element class, value class or interface/implementation class (valid schema with bindinfo)
+ *
+ * Test verifies class customization: Global Element to Class
+ * A class declaration is allowed in the annotation element of the global
+ * element declaration.
+ * The name of the generated Java Element class is className.
+ *
+ * <p>Migrated from {@code tests/schema_bind/bind_class/name/name00107m1.test.xml}.
+ */
+@Tag("positive")
+@Tag("bindinfo")
+public class name00107m1Test extends XjcTestSupport {
 
--->
+    public name00107m1Test() {
+        super("javasoft.sqe.tests.name.name00107m1", "name00107m1.xsd", "name00107m1.xsd");
+    }
 
-<TestGroup ID="name00107m1">
-    <TestGroupDocumentation>
-        <Title><![CDATA[
-   class declaration to customize the binding of a schema component to
-   an element class, value class or interface/implementation class (valid schema with bindinfo)
-        ]]></Title>
-        <Description><![CDATA[
-	Test verifies class customization: Global Element to Class
-   	A class declaration is allowed in the annotation element of the global
-	element declaration. 
-	The name of the generated Java Element class is className.
-   		]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)name00107m1.test.xml	1.3 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <Keyword>bindinfo</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <ExternalSupportClass SourceName="name00107m1.xsd"/>
-        <ExternalData Type="iodata" SourceName="name00107m1.sig"/>
-    </CodeSet>
-    <TestCase ID="name00107m1">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-    <TestCase ID="name00107m1_p">
-        <TestCaseDocumentation>
-            <Title><![CDATA[
-                General check of binding schema components to java representation. (valid document)
-            ]]></Title>
-            <Author>Leonid Kuskov</Author>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00107m1_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00107m1-name00107m1_p.jbx"/>
-        </CodeSet>
-    </TestCase>
-    <TestCase ID="name00107m1_n">
-        <TestCaseDocumentation>
-            <Title><![CDATA[
-                General check of binding schema components to java representation. (invalid document)
-            ]]></Title>
-            <Author>Leonid Kuskov</Author>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="validity">0</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00107m1_n.xml"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * <p>Legacy test case: name00107m1
+     */
+    @Test
+    public void name00107m1() throws Exception {
+        checkSignature("name00107m1.sig");
+    }
+
+    /**
+     * General check of binding schema components to java representation. (valid document)
+     *
+     * <p>Legacy test case: name00107m1_p
+     */
+    @Test
+    public void name00107m1_p() throws Exception {
+        validDocument("name00107m1_p.xml", "name00107m1-name00107m1_p.jbx");
+    }
+
+    /**
+     * Validation check of name00107m1_p.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_name00107m1_p() throws Exception {
+        validationCheck("name00107m1_p.xml");
+    }
+
+    /**
+     * General check of binding schema components to java representation. (invalid document)
+     *
+     * <p>Legacy test case: name00107m1_n
+     */
+    @Test
+    public void name00107m1_n() throws Exception {
+        invalidDocument("name00107m1_n.xml");
+    }
+}

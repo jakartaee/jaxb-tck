@@ -105,7 +105,6 @@ schema2java/nisttest/short \
 schema2java/structures/SType \
 schema2java/structures/AttrDecl \
 schema2java/structures/ElemDecl \
-schema_bind \
 xml_schema/sunData xml_schema/nistData xml_schema/msData
 
 

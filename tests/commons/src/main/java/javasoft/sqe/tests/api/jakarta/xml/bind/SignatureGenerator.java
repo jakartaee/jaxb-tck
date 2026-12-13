@@ -1,0 +1,237 @@
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * https://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
+
+package javasoft.sqe.tests.api.jakarta.xml.bind;
+
+import com.sun.tdk.signaturetest.Setup;
+
+import java.io.File;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.io.StringWriter;
+import java.lang.reflect.Modifier;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeSet;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
+import javax.tools.JavaCompiler;
+import javax.tools.ToolProvider;
+
+import org.junit.jupiter.api.Tag;
+
+/**
+ * Generates the signature files of the schema tests while the TCK is built.
+ *
+ * <p>Goes through the compiled test classes and takes the schema and the package of the generated
+ * classes from each test. Compiles the schema with the schema compiler of the reference
+ * implementation, and records the API of the result in a signature file in the package of the test. It
+ * has the name of the schema, without {@code .bind.xsd} or {@code .xsd}. Tests with one of the tags
+ * {@code negative} and {@code excluded} are skipped, and a schema without generated classes gets no
+ * signature file. Any other problem is an error.
+ *
+ * <p>Not used by the tests. All options are required, in any order:
+ * <dl>
+ * <dt>{@code --testclasses=<dir>}<dd>the compiled test classes and the schemas (only read)
+ * <dt>{@code --sigdest=<dir>}<dd>where the signature files are written
+ * <dt>{@code --work=<dir>}<dd>the output of the schema compiler; it is kept to see what a signature file was made from
+ * <dt>{@code --release=<n>}<dd>the JDK release whose classes are recorded, independent of the JDK that runs the build
+ * </dl>
+ */
+public final class SignatureGenerator {
+
+    private static final Set<String> SKIPPED_TAGS = Set.of("negative", "excluded");
+
+    private static final List<String> OPTIONS = List.of("--testclasses", "--sigdest", "--work", "--release");
+    private static final String USAGE =
+            "Usage: SignatureGenerator --testclasses=<dir> --sigdest=<dir> --work=<dir> --release=<n>";
+
+    private final Path testClasses;
+    private final Path sigDest;
+    private final Path work;
+    private final String release;
+
+    private SignatureGenerator(Map<String, String> options) {
+        testClasses = Path.of(options.get("--testclasses")).toAbsolutePath();
+        if (!Files.isDirectory(testClasses)) {
+            throw new IllegalArgumentException("--testclasses is not a directory: " + testClasses);
+        }
+        release = release(options.get("--release"));
+        sigDest = outputDirectory("--sigdest", options);
+        work = outputDirectory("--work", options);
+    }
+
+    /** Accepts the releases that the JDK running the build supports. */
+    private static String release(String value) {
+        JavaCompiler javac = ToolProvider.getSystemJavaCompiler();
+        if (javac == null) {
+            throw new IllegalArgumentException("A JDK is needed: there is no system Java compiler");
+        }
+        if (!value.matches("[1-9][0-9]*")) {
+            throw new IllegalArgumentException("--release is not a number: " + value);
+        }
+        try {
+            javac.getTask(null, null, null, List.of("--release", value), null, null);      // only checks the options
+        } catch (IllegalArgumentException e) {
+            throw new IllegalArgumentException("--release is not supported by JDK " + Runtime.version().feature()
+                    + ": " + value, e);
+        }
+        return value;
+    }
+
+    private static Path outputDirectory(String name, Map<String, String> options) {
+        Path dir = Path.of(options.get(name)).toAbsolutePath();
+        try {
+            Files.createDirectories(dir);
+        } catch (IOException e) {
+            throw new IllegalArgumentException(name + " can't be created: " + dir + " (" + e + ")", e);
+        }
+        if (!Files.isWritable(dir)) {
+            throw new IllegalArgumentException(name + " is not writable: " + dir);
+        }
+        return dir;
+    }
+
+    /** Parses options of the form {@code --name=value}; each one has to be there exactly once. */
+    private static Map<String, String> parse(String[] args) {
+        Map<String, String> options = new HashMap<>();
+        for (String arg : args) {
+            int i = arg.indexOf('=');
+            String name = i < 0 ? arg : arg.substring(0, i);
+            if (!OPTIONS.contains(name)) {
+                throw new IllegalArgumentException("Unknown option: " + arg);
+            }
+            if (i < 0 || arg.substring(i + 1).isBlank()) {
+                throw new IllegalArgumentException("No value for the option " + name);
+            }
+            if (options.put(name, arg.substring(i + 1)) != null) {
+                throw new IllegalArgumentException("Repeated option: " + name);
+            }
+        }
+        for (String name : OPTIONS) {
+            if (!options.containsKey(name)) {
+                throw new IllegalArgumentException("Missing option: " + name);
+            }
+        }
+        return options;
+    }
+
+    public static void main(String[] args) throws Exception {
+        SignatureGenerator generator;
+        try {
+            generator = new SignatureGenerator(parse(args));
+        } catch (IllegalArgumentException e) {
+            System.err.println(e.getMessage());
+            System.err.println(USAGE);
+            System.exit(1);
+            return;
+        }
+        System.out.println("Test classes:    " + generator.testClasses);
+        System.out.println("Signature files: " + generator.sigDest);
+        System.out.println("Work directory:  " + generator.work);
+        System.out.println("JDK release:     " + generator.release);
+        int count = 0;
+        for (Class<? extends XjcTestSupport> test : generator.findTests()) {
+            if (generator.generate(test)) {
+                count++;
+            }
+        }
+        if (count == 0) {
+            throw new IllegalStateException("No signature file was generated for the tests in " + generator.testClasses);
+        }
+        System.out.println("Generated " + count + " signature files");
+    }
+
+    private List<Class<? extends XjcTestSupport>> findTests() throws IOException, ClassNotFoundException {
+        List<String> names;
+        try (Stream<Path> files = Files.walk(testClasses)) {
+            names = files.map(f -> testClasses.relativize(f).toString())
+                    .filter(f -> f.endsWith(".class") && !f.endsWith("-info.class"))
+                    .map(f -> f.substring(0, f.length() - ".class".length()).replace(File.separatorChar, '.'))
+                    .sorted().collect(Collectors.toList());
+        }
+        List<Class<? extends XjcTestSupport>> tests = new ArrayList<>();
+        for (String name : names) {
+            Class<?> type = Class.forName(name, false, SignatureGenerator.class.getClassLoader());
+            boolean skipped = Arrays.stream(type.getAnnotationsByType(Tag.class))
+                    .anyMatch(tag -> SKIPPED_TAGS.contains(tag.value()));
+            if (XjcTestSupport.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped) {
+                tests.add(type.asSubclass(XjcTestSupport.class));
+            }
+        }
+        return tests;
+    }
+
+    /** Returns {@code false} if there is nothing to record. */
+    private boolean generate(Class<? extends XjcTestSupport> type) throws Exception {
+        XjcTestSupport test = type.getDeclaredConstructor().newInstance();
+        String packagePath = type.getPackageName().replace('.', '/');
+        Path schema = testClasses.resolve(packagePath).resolve(test.schemaName);
+        Path dir = work.resolve(type.getName());
+        if (Files.exists(dir)) {
+            SchemaCompilation.delete(dir);
+        }
+        Files.createDirectories(dir);
+        try (SchemaCompilation c = new SchemaCompilation(schema, test.packageName, dir)) {
+            if (c.generated && c.sources.isEmpty()) {
+                return false;
+            }
+            if (!c.compiled) {
+                throw new IllegalStateException(type.getName() + ": cannot compile " + schema + "\n" + c.output);
+            }
+            Set<String> packages = packages(dir);
+            if (!packages.equals(Set.of(test.packageName))) {
+                throw new IllegalStateException(type.getName() + ": the classes generated from " + schema
+                        + " are in " + packages + ", expected " + test.packageName);
+            }
+            String name = test.schemaName.replaceFirst("(\\.bind)?\\.xsd$", "") + ".sig";
+            Path target = Files.createDirectories(sigDest.resolve(packagePath));
+            record(target.resolve(name), test.packageName, dir);
+            return true;
+        }
+    }
+
+    private static Set<String> packages(Path dir) throws IOException {
+        try (Stream<Path> files = Files.walk(dir)) {
+            return files.filter(f -> f.toString().endsWith(".class"))
+                    .map(f -> dir.relativize(f.getParent()).toString().replace(File.separatorChar, '.'))
+                    .collect(Collectors.toCollection(TreeSet::new));
+        }
+    }
+
+    private void record(Path signatureFile, String packageName, Path dir) {
+        StringWriter log = new StringWriter();
+        PrintWriter writer = new PrintWriter(log, true);
+        Setup setup = new Setup();
+        setup.run(new String[] {
+            "-FileName", signatureFile.toString(),
+            "-PackageWithoutSubpackages", packageName,
+            "-Classpath", dir + File.pathSeparator + System.getProperty("java.class.path"),
+            "-BootCp", release,
+            "-Exclude", packageName + ".ObjectFactory", packageName + ".package-info"
+        }, writer, writer);
+        if (!setup.isPassed()) {
+            throw new IllegalStateException("Cannot write " + signatureFile + "\n" + log);
+        }
+    }
+}
