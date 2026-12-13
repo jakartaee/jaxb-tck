@@ -34,15 +34,6 @@ TESTEMITTER_PLUGIN = com.sun.tgxml.tools.testgen.processors.emitter.XMLSchemaTes
 
 #----------------------------------------------------------------------
 #
-# J2XTestEmitter plugin
-#
-J2X_TESTEMITTER_PLUGIN = com.sun.tgxml.tools.testgen.processors.emitter.J2XTestEmitter
-J2X_TESTEMITTER_PLUGIN_2 = com.sun.tgxml.tools.testgen.processors.emitter.J2XRuntimeEmitter
-J2X_TESTEMITTER_PLUGIN_3 = com.sun.tgxml.tools.testgen.processors.emitter.J2XTestWTBEmitter
-J2X_TESTEMITTER_PLUGIN_4 = com.sun.tgxml.tools.testgen.processors.emitter.J2XEmitterBase
-
-#----------------------------------------------------------------------
-#
 # libfilter plugin
 #
 LIBFILTER_PLUGIN = com.sun.tgxml.tools.filter.plugins.RuntimeFilter

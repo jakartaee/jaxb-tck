@@ -1,59 +1,68 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElements;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlElements
+ *
+ * Test of XmlElements annotation.
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/property_fields/XmlElements/src05.test.xml}.
+ */
+@Tag("runtime")
+@Tag("positive")
+public class src05Test extends J2XTestSupport {
 
--->
+    public src05Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElements.src05.Customer",
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElements.src05.Invoice",
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElements.src05.CustomerData"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlElements/src05/src05.java"
+            });
+    }
 
-<TestGroup ID="src05">
-    <TestGroupDocumentation>
-        <Title>XmlElements</Title>
-        <Description>
+    /**
+     * Positive test. Assertion from API doc, XmlElements:
+     * If @XmlIDREF is also specified on the JavaBean property, then each @XmlElement.type() must
+     * contain a JavaBean property annotated with @XmlID.
+     *
+     * <p>Legacy test case: testCase0001
+     */
+    @Test
+    public void testCase0001() {
+        generateSchema();
+        compileAndValidate("pos05_1.xml", true);
+    }
 
-Test of XmlElements annotation. 
-
-      </Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)src05.test.xml	1.2 04/03/06 17:58:46</AttrElem>
-        <AttrElem Name="testType">J2XTest</AttrElem>
-        <Keyword>runtime</Keyword>
-        <Keyword>positive</Keyword>
-        <Keyword>java_to_schema</Keyword>
-        <Keyword>jaxb</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.j2x</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="src05.java"/>
-    </CodeSet>
-    <TestCase ID="testCase0001">
-        <TestCaseDocumentation>
-            <Description>
-          Positive test. Assertion from API doc, XmlElements:
-          If @XmlIDREF is also specified on the JavaBean property, then each @XmlElement.type() must
-          contain a JavaBean property annotated with @XmlID.
-        </Description>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="pos_neg">positive</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData SourceName="pos05_1.xml" Type="iodata"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * Same as {@link #testCase0001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("pos05_1.xml", true);
+    }
+}

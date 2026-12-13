@@ -1,130 +1,160 @@
-<?xml version='1.0'?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlAccessorType
+ *
+ * Test of XmlAccessorType annotation checks inheritance of class XmlAccessType from parent class
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit2.test.xml}.
+ */
+@Tag("runtime")
+@Tag("positive")
+public class srcInherit2Test extends J2XTestSupport {
 
--->
+    public srcInherit2Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit2.Parent",
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit2.Child"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit2/srcInherit2.java"
+            });
+    }
 
-<TestGroup ID="srcInherit2">
-   <TestGroupDocumentation>
-      <Title>XmlAccessorType</Title>
-      <Description>Test of XmlAccessorType annotation checks inheritance of class XmlAccessType from parent class</Description>
-   </TestGroupDocumentation>
-   <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)srcInherit2.test.xml	1.7 08/04/04</AttrElem>
-       <AttrElem Name="testType">J2XTest</AttrElem>
-       <Keyword>runtime</Keyword>
-       <Keyword>positive</Keyword>
-       <Keyword>java_to_schema</Keyword>
-       <Keyword>jaxb</Keyword>
-   </TestGroupAttributes>
-   <CodeSet>
-      <Dependency>
-          <Lib>jaxb.j2x</Lib>
-      </Dependency>
-      <ExternalSupportClass SourceName="srcInherit2.java"/>
-   </CodeSet>
-   <!-- Inherited XmlAccessType is AccessType.FIELD, xml files from tests on AccessType.Field are used here. -->
-   <!-- test case -->
-   <TestCase ID="testCase0001">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion: <i>JAXB:SPEC:J2S:1045</i><br>
-          Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.<br>
-          <b>@XmlAccessorType(AccessType.FIELD)</b><br><br>
-          The annotation  XmlAccessorType  on a package applies to all classes in the package.<br>
-          The following inheritance semantics apply:<br>
-          If there is a XmlAccessorType on a class, then it is used.<br>
-          Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.<br>
-          Otherwise, the XmlAccessorType  on a package is inherited.<br> 
-          Note: Positive test. Xml consists of all required fileds without extra fields or properties.
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">positive</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="posField1.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-   <!-- test case -->
-   <TestCase ID="testCase0002">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion: <i>JAXB:SPEC:J2S:1045</i><br>
-          Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.<br>
-          <b>@XmlAccessorType(AccessType.FIELD)</b><br><br>
-          The annotation  XmlAccessorType  on a package applies to all classes in the package.<br>
-          The following inheritance semantics apply:<br>
-          If there is a XmlAccessorType on a class, then it is used.<br>
-          Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.<br>
-          Otherwise, the XmlAccessorType  on a package is inherited.<br> 
-          Note: Negative test. Required field is absent in xml file.
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">negative</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="negField1.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-   <!-- test case -->
-   <TestCase ID="testCase0003">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion: <i>JAXB:SPEC:J2S:1045</i><br>
-          Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.<br>
-          <b>@XmlAccessorType(AccessType.FIELD)</b><br><br>
-          The annotation  XmlAccessorType  on a package applies to all classes in the package.<br>
-          The following inheritance semantics apply:<br>
-          If there is a XmlAccessorType on a class, then it is used.<br>
-          Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.<br>
-          Otherwise, the XmlAccessorType  on a package is inherited.<br> 
-          Note: Negative test. Xml file contains extraneous property.
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">negative</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="negField2.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-   <!-- test case -->
-   <TestCase ID="testCase0004">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion: <i>JAXB:SPEC:J2S:1045</i><br>
-          Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.<br>
-          <b>@XmlAccessorType(AccessType.FIELD)</b><br><br>
-          The annotation  XmlAccessorType  on a package applies to all classes in the package.<br>
-          The following inheritance semantics apply:<br>
-          If there is a XmlAccessorType on a class, then it is used.<br>
-          Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.<br>
-          Otherwise, the XmlAccessorType  on a package is inherited.<br> 
-          Note: Negative test. Xml file contains extraneous field (transient field in java file)
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">negative</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="negField3.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-</TestGroup>
+    /**
+     * Jakarta XML Binding specification assertion: &lt;i&gt;JAXB:SPEC:J2S:1045&lt;/i&gt;&lt;br&gt;
+     * Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorType(AccessType.FIELD)&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+     * The annotation  XmlAccessorType  on a package applies to all classes in the package.&lt;br&gt;
+     * The following inheritance semantics apply:&lt;br&gt;
+     * If there is a XmlAccessorType on a class, then it is used.&lt;br&gt;
+     * Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.&lt;br&gt;
+     * Otherwise, the XmlAccessorType  on a package is inherited.&lt;br&gt;
+     * Note: Positive test. Xml consists of all required fileds without extra fields or properties.
+     *
+     * <p>Legacy test case: testCase0001
+     */
+    @Test
+    public void testCase0001() {
+        generateSchema();
+        compileAndValidate("posField1.xml", true);
+    }
 
+    /**
+     * Same as {@link #testCase0001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("posField1.xml", true);
+    }
+
+    /**
+     * Jakarta XML Binding specification assertion: &lt;i&gt;JAXB:SPEC:J2S:1045&lt;/i&gt;&lt;br&gt;
+     * Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorType(AccessType.FIELD)&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+     * The annotation  XmlAccessorType  on a package applies to all classes in the package.&lt;br&gt;
+     * The following inheritance semantics apply:&lt;br&gt;
+     * If there is a XmlAccessorType on a class, then it is used.&lt;br&gt;
+     * Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.&lt;br&gt;
+     * Otherwise, the XmlAccessorType  on a package is inherited.&lt;br&gt;
+     * Note: Negative test. Required field is absent in xml file.
+     *
+     * <p>Legacy test case: testCase0002
+     */
+    @Test
+    public void testCase0002() {
+        generateSchema();
+        compileAndValidate("negField1.xml", false);
+    }
+
+    /**
+     * Same as {@link #testCase0002}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0002_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("negField1.xml", false);
+    }
+
+    /**
+     * Jakarta XML Binding specification assertion: &lt;i&gt;JAXB:SPEC:J2S:1045&lt;/i&gt;&lt;br&gt;
+     * Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorType(AccessType.FIELD)&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+     * The annotation  XmlAccessorType  on a package applies to all classes in the package.&lt;br&gt;
+     * The following inheritance semantics apply:&lt;br&gt;
+     * If there is a XmlAccessorType on a class, then it is used.&lt;br&gt;
+     * Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.&lt;br&gt;
+     * Otherwise, the XmlAccessorType  on a package is inherited.&lt;br&gt;
+     * Note: Negative test. Xml file contains extraneous property.
+     *
+     * <p>Legacy test case: testCase0003
+     */
+    @Test
+    public void testCase0003() {
+        generateSchema();
+        compileAndValidate("negField2.xml", false);
+    }
+
+    /**
+     * Same as {@link #testCase0003}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0003_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("negField2.xml", false);
+    }
+
+    /**
+     * Jakarta XML Binding specification assertion: &lt;i&gt;JAXB:SPEC:J2S:1045&lt;/i&gt;&lt;br&gt;
+     * Mapping: @XmlAccessorType annotation allows control over default serialization of fields and properties.&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorType(AccessType.FIELD)&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+     * The annotation  XmlAccessorType  on a package applies to all classes in the package.&lt;br&gt;
+     * The following inheritance semantics apply:&lt;br&gt;
+     * If there is a XmlAccessorType on a class, then it is used.&lt;br&gt;
+     * Otherwise, if a XmlAccessorType exists on one of its super classes, then it is inherited.&lt;br&gt;
+     * Otherwise, the XmlAccessorType  on a package is inherited.&lt;br&gt;
+     * Note: Negative test. Xml file contains extraneous field (transient field in java file)
+     *
+     * <p>Legacy test case: testCase0004
+     */
+    @Test
+    public void testCase0004() {
+        generateSchema();
+        compileAndValidate("negField3.xml", false);
+    }
+
+    /**
+     * Same as {@link #testCase0004}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0004_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("negField3.xml", false);
+    }
+}

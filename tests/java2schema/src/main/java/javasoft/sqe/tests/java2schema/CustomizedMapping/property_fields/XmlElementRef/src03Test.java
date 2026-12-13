@@ -1,50 +1,67 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlElementRef
+ *
+ * Test of XmlElementRef annotation.
+ * Negative test. Assertion from API doc, XmlElementRef:
+ * If the collection item type (for collection property) or property type (for
+ * single valued property) is not jakarta.xml.bind.JAXBElement,
+ * then the type referenced by the property or field must be annotated with
+ * @XmlRootElement.
+ * (Class is not marked with @XmlRootElement)
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/property_fields/XmlElementRef/src03.test.xml}.
+ */
+@Tag("negative")
+@Tag("runtime")
+public class src03Test extends J2XTestSupport {
 
--->
+    public src03Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef.src03.src",
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef.src03.Person"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlElementRef/src03/src03.java"
+            });
+    }
 
-<TestGroup ID="src03">
-    <TestGroupDocumentation>
-        <Title>XmlElementRef</Title>
-        <Description>
-        Test of XmlElementRef annotation. 
-        Negative test. Assertion from API doc, XmlElementRef:
-        If the collection item type (for collection property) or property type (for
-        single valued property) is not jakarta.xml.bind.JAXBElement,
-        then the type referenced by the property or field must be annotated with
-        @XmlRootElement.
-        (Class is not marked with @XmlRootElement)
-      </Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)src03.test.xml	1.4 08/04/04</AttrElem>
-        <AttrElem Name="testType">J2XTest</AttrElem>
-        <Keyword>negative</Keyword>
-        <Keyword>java_to_schema</Keyword>
-        <Keyword>runtime</Keyword>
-        <Keyword>jaxb</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.j2x</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="src03.java"/>
-    </CodeSet>
-    <TestCase ID="stub">
-    </TestCase>
-</TestGroup>
+    /**
+     * <p>Legacy test case: stub
+     */
+    @Test
+    public void stub() {
+        assertGenerationFails();
+    }
+
+    /**
+     * Same as {@link #stub}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void stub_schemagen() throws Exception {
+        assertSchemagenFails();
+    }
+}

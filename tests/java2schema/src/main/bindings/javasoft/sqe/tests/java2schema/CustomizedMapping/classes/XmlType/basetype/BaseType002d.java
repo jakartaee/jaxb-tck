@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 2005, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -21,8 +22,8 @@ import jakarta.xml.bind.annotation.*;
 /**
  * Mapping: Class to Complex Type Definition
  * if the class contains a mapped property or field
- * annotated with @XmlValue, Ç«£@XmlValueÇ«•, then the schema 
- * type to which mapped property or fieldÇ«÷s type is mapped.
+ * annotated with @XmlValue, ‚Äú@XmlValue‚Äù, then the schema 
+ * type to which mapped property or field‚Äôs type is mapped.
  */
 @XmlType(propOrder={ "d001","f001", "l001"}) 
 public class BaseType002d {

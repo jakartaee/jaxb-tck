@@ -1,89 +1,103 @@
-<?xml version='1.0'?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorOrder;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlAccessorOrder
+ *
+ * Jakarta XML Binding specification assertion &lt;i&gt;JAXB:SPEC:J2S:00049&lt;/i&gt;&lt;br&gt;
+ * &lt;b&gt;@XmlAccessorOrder&lt;/b&gt; annotation allows control over the default ordering of properties&lt;br&gt;
+ * and fields that are mapped to XML elements.&lt;br&gt;&lt;br&gt;
+ * If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),&lt;br&gt;
+ * then the default ordering of fields/prop erti es is lexicographic order as determined by&lt;br&gt;
+ * java.lang.String.CompareTo((String anotherString).
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/packages/XmlAccessorOrder/XmlAccessorOrder001.test.xml}.
+ */
+@Tag("positive")
+@Tag("runtime")
+public class XmlAccessorOrder001Test extends J2XTestSupport {
 
--->
+    public XmlAccessorOrder001Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorOrder001.XmlAccessorOrder001"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorOrder001/package-info.java",
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorOrder001/XmlAccessorOrder001.java"
+            });
+    }
 
-<TestGroup ID="XmlAccessorOrder001">
-   <TestGroupDocumentation>
-      <Title>XmlAccessorOrder</Title>
-      <Description><![CDATA[
-          Jakarta XML Binding specification assertion <i>JAXB:SPEC:J2S:00049</i><br>
-          <b>@XmlAccessorOrder</b> annotation allows control over the default ordering of properties<br> 
-          and fields that are mapped to XML elements.<br><br>
-          If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),<br>
-          then the default ordering of fields/prop erti es is lexicographic order as determined by<br>
-          java.lang.String.CompareTo((String anotherString).
-      ]]></Description>
-   </TestGroupDocumentation>
-   <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)XmlAccessorOrder001.test.xml	1.8 08/04/04</AttrElem>
-       <AttrElem Name="testType">J2XTest</AttrElem>
-       <Keyword>positive</Keyword>
-       <Keyword>runtime</Keyword> 
-       <Keyword>java_to_schema</Keyword>
-       <Keyword>jaxb</Keyword>
-   </TestGroupAttributes>
-   <CodeSet>
-      <Dependency>
-          <Lib>jaxb.j2x</Lib>
-      </Dependency>
-      <ExternalSupportClass SourceName="XmlAccessorOrder001/package-info.java"/>
-      <ExternalSupportClass SourceName="XmlAccessorOrder001.java"/>
-   </CodeSet>
-   <!-- test case -->
-   <TestCase ID="testCase0001">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion <i>JAXB:SPEC:J2S:00049</i><br>
-          <b>@XmlAccessorOrder</b> annotation allows control over the default ordering of properties<br> 
-          and fields that are mapped to XML elements.<br><br>
-          If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),<br>
-          then the default ordering of fields/properties is lexicographic order as determined by<br>
-          java.lang.String.CompareTo((String anotherString).<br>
-          Positive test: Xml elements are in alphabetical order.
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">positive</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="XmlAccessorOrder001.p.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-   <!-- test case -->
-   <TestCase ID="testCase0002">
-      <TestCaseDocumentation>
-        <Description><![CDATA[
-          Jakarta XML Binding specification assertion <i>JAXB:SPEC:J2S:00049</i><br>
-          <b>@XmlAccessorOrder</b> annotation allows control over the default ordering of properties<br> 
-          and fields that are mapped to XML elements.<br><br>
-          If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),<br>
-          then the default ordering of fields/properties is lexicographic order as determined by<br>
-          java.lang.String.CompareTo((String anotherString).<br>
-          Negative test: Xml elements are not in alphabetical order.
-        ]]></Description>
-      </TestCaseDocumentation>
-      <TestCaseAttributes>
-         <AttrElem Name="pos_neg">negative</AttrElem>
-      </TestCaseAttributes>
-      <CodeSet>
-         <ExternalData SourceName="XmlAccessorOrder001.n.xml" Type="iodata"/>
-      </CodeSet>
-   </TestCase>
-</TestGroup>
+    /**
+     * Jakarta XML Binding specification assertion &lt;i&gt;JAXB:SPEC:J2S:00049&lt;/i&gt;&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorOrder&lt;/b&gt; annotation allows control over the default ordering of properties&lt;br&gt;
+     * and fields that are mapped to XML elements.&lt;br&gt;&lt;br&gt;
+     * If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),&lt;br&gt;
+     * then the default ordering of fields/properties is lexicographic order as determined by&lt;br&gt;
+     * java.lang.String.CompareTo((String anotherString).&lt;br&gt;
+     * Positive test: Xml elements are in alphabetical order.
+     *
+     * <p>Legacy test case: testCase0001
+     */
+    @Test
+    public void testCase0001() {
+        generateSchema();
+        compileAndValidate("XmlAccessorOrder001.p.xml", true);
+    }
 
+    /**
+     * Same as {@link #testCase0001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("XmlAccessorOrder001.p.xml", true);
+    }
+
+    /**
+     * Jakarta XML Binding specification assertion &lt;i&gt;JAXB:SPEC:J2S:00049&lt;/i&gt;&lt;br&gt;
+     * &lt;b&gt;@XmlAccessorOrder&lt;/b&gt; annotation allows control over the default ordering of properties&lt;br&gt;
+     * and fields that are mapped to XML elements.&lt;br&gt;&lt;br&gt;
+     * If the value of @XmlAccessorOrder.value() is XmlAccessOrder.(ALHPHABETICAL),&lt;br&gt;
+     * then the default ordering of fields/properties is lexicographic order as determined by&lt;br&gt;
+     * java.lang.String.CompareTo((String anotherString).&lt;br&gt;
+     * Negative test: Xml elements are not in alphabetical order.
+     *
+     * <p>Legacy test case: testCase0002
+     */
+    @Test
+    public void testCase0002() {
+        generateSchema();
+        compileAndValidate("XmlAccessorOrder001.n.xml", false);
+    }
+
+    /**
+     * Same as {@link #testCase0002}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0002_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("XmlAccessorOrder001.n.xml", false);
+    }
+}

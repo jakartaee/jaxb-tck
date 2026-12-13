@@ -1,83 +1,94 @@
-<?xml version='1.0'?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.namespace;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlSchema
+ *
+ * Test on XmlSchema annotation.
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/packages/XmlSchema/namespace/Namespace001.test.xml}.
+ */
+@Tag("positive")
+@Tag("runtime")
+public class Namespace001Test extends J2XTestSupport {
 
--->
+    public Namespace001Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.namespace001.Namespace001"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlSchema/namespace001/Namespace001.java",
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlSchema/namespace001/package-info.java"
+            });
+    }
 
-<TestGroup ID="Namespace001">
-  <TestGroupDocumentation>
-    <Title>XmlSchema</Title>
-    <Description>Test on XmlSchema annotation.</Description>
-  </TestGroupDocumentation>
-  <TestGroupAttributes>
-    <AttrElem Name="scInfo">@(#)Namespace001.test.xml	1.4 08/04/04</AttrElem>
-    <AttrElem Name="testType">J2XTest</AttrElem>
-    <Keyword>positive</Keyword>
-    <Keyword>runtime</Keyword> 
-    <Keyword>java_to_schema</Keyword>
-    <Keyword>jaxb</Keyword>
-  </TestGroupAttributes>
-  <CodeSet>
-    <Dependency>
-        <Lib>jaxb.j2x</Lib>
-    </Dependency>
-    <ExternalSupportClass SourceName="Namespace001.java"/>
-    <ExternalSupportClass SourceName="package-info.java"/>
-  </CodeSet>
-  
-  <!-- test case -->
-  <TestCase ID="Positive001">
-    <TestCaseDocumentation>
-      <Description><![CDATA[
-      Positive test. 
-      Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00040
-      Mapping: Package to XML target namespace
-      targetNamespace ::= if @XmlSchema.namespace() is "", then absent;
-                          otherwise  @XmlSchema.namespace()
-                            ]]></Description>
-      <Author>Leonid Kuskov</Author>
-    </TestCaseDocumentation>
-    <TestCaseAttributes>
-      <AttrElem Name="pos_neg">positive</AttrElem>
-    </TestCaseAttributes>
-    <CodeSet>
-      <ExternalData SourceName="Namespace001.p.xml" Type="iodata"/>
-    </CodeSet>
-  </TestCase>
+    /**
+     * Positive test.
+     * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00040
+     * Mapping: Package to XML target namespace
+     * targetNamespace ::= if @XmlSchema.namespace() is "", then absent;
+     *                     otherwise  @XmlSchema.namespace()
+     *
+     * <p>Legacy test case: Positive001
+     */
+    @Test
+    public void Positive001() {
+        generateSchema();
+        compileAndValidate("Namespace001.p.xml", true);
+    }
 
-  <!-- test case -->
-  <TestCase ID="Negative001">
-    <TestCaseDocumentation>
-      <Description><![CDATA[
-      Negative test. 
-      Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00040
-      Mapping: Package to XML target namespace
-      targetNamespace ::= if @XmlSchema.namespace() is "", then absent;
-                          otherwise  @XmlSchema.namespace()
-                            ]]></Description>
-      <Author>Leonid Kuskov</Author>
-    </TestCaseDocumentation>
-    <TestCaseAttributes>
-      <AttrElem Name="pos_neg">negative</AttrElem>
-    </TestCaseAttributes>
-    <CodeSet>
-      <ExternalData SourceName="Namespace001.n.xml" Type="iodata"/>
-    </CodeSet>
-  </TestCase>
-</TestGroup>
+    /**
+     * Same as {@link #Positive001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void Positive001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("Namespace001.p.xml", true);
+    }
 
-<!-- Ident: @(#)Namespace001.test.xml	1.4 08/04/04 -->
+    /**
+     * Negative test.
+     * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00040
+     * Mapping: Package to XML target namespace
+     * targetNamespace ::= if @XmlSchema.namespace() is "", then absent;
+     *                     otherwise  @XmlSchema.namespace()
+     *
+     * <p>Legacy test case: Negative001
+     */
+    @Test
+    public void Negative001() {
+        generateSchema();
+        compileAndValidate("Namespace001.n.xml", false);
+    }
+
+    /**
+     * Same as {@link #Negative001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void Negative001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("Namespace001.n.xml", false);
+    }
+}

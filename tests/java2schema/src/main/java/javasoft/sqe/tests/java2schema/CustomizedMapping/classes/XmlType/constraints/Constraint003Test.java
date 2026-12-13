@@ -1,61 +1,68 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.constraints;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlElement
+ *
+ * Test of @XmlType annotations that is used to map a Java class to a schema type.
+ * The schema type is computed from its annotation element values.
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/classes/XmlType/constraints/Constraint003.test.xml}.
+ */
+@Tag("negative")
+@Tag("runtime")
+public class Constraint003Test extends J2XTestSupport {
 
--->
+    public Constraint003Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.constraints.Constraint003",
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.constraints.Constraint003$Inner003"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/constraints/package-info.java",
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/constraints/Constraint003.java"
+            });
+    }
 
-<TestGroup ID="Constraint003">
-    <TestGroupDocumentation>
-        <Title>XmlElement</Title>
-        <Description>
+    /**
+     *  Negative test. Assertion from Jakarta XML Binding Specification - @XmlType
+     *  If the class, subClass, extends another class, baseClass (other than
+     * java.lang.Object), then the subClass must not contain a mapped property
+     * or field annotated with @XmlValue annotation.
+     *
+     * <p>Legacy test case: testCase0001
+     */
+    @Test
+    public void testCase0001() {
+        assertGenerationFails();
+    }
 
-Test of @XmlType annotations that is used to map a Java class to a schema type. 
-The schema type is computed from its annotation element values.
-
-      </Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)Constraint003.test.xml	1.3 08/04/04</AttrElem>
-        <AttrElem Name="testType">J2XTest</AttrElem>
-        <Keyword>negative</Keyword>
-        <Keyword>java_to_schema</Keyword>
-        <Keyword>runtime</Keyword>
-        <Keyword>jaxb</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.j2x</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="package-info.java"/>
-        <ExternalSupportClass SourceName="Constraint003.java"/>
-    </CodeSet>
-    <TestCase ID="testCase0001">
-        <TestCaseDocumentation>
-            <Description>
-         Negative test. Assertion from Jakarta XML Binding Specification - @XmlType 
-         If the class, subClass, extends another class, baseClass (other than
-        java.lang.Object), then the subClass must not contain a mapped property
-        or field annotated with @XmlValue annotation.
-        </Description>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="pos_neg">negative</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * Same as {@link #testCase0001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0001_schemagen() throws Exception {
+        assertSchemagenFails();
+    }
+}
