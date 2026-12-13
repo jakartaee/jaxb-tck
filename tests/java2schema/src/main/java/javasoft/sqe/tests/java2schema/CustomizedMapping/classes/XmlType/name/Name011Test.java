@@ -1,79 +1,94 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.name;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * XmlElement
+ *
+ * Test of @XmlType annotations that is used to map a Java class to a schema type.
+ * The schema type is computed from its annotation element values.
+ *
+ * <p>Migrated from {@code tests/java2schema/CustomizedMapping/classes/XmlType/name/Name011.test.xml}.
+ */
+@Tag("positive")
+@Tag("runtime")
+public class Name011Test extends J2XTestSupport {
 
--->
+    public Name011Test() {
+        super(new String[] {
+                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.name.Name011.Name011s"
+            }, new String[] {
+                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/name/Name011/Name011s.java"
+            });
+    }
 
-<TestGroup ID="Name011">
-    <TestGroupDocumentation>
-        <Title>XmlElement</Title>
-        <Description>
+    /**
+     * Positive test. Assertion from Jakarta XML Binding Specification - @XmlType {name}:
+     * Mapping: Class to Simple Type Definition
+     * If the class contains a single mapped property that is
+     * annotated with @XmlValue then class must be mapped as specified:
+     * @XmlType.name() can be used to customize an XML name.
+     *
+     * <p>Legacy test case: testCase0001
+     */
+    @Test
+    public void testCase0001() {
+        generateSchema();
+        compileAndValidate("Name011.p.xml", true);
+    }
 
-Test of @XmlType annotations that is used to map a Java class to a schema type. 
-The schema type is computed from its annotation element values.
+    /**
+     * Same as {@link #testCase0001}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0001_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("Name011.p.xml", true);
+    }
 
-      </Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)Name011.test.xml	1.2 08/04/04</AttrElem>
-        <AttrElem Name="testType">J2XTest</AttrElem>
-        <Keyword>positive</Keyword>
-        <Keyword>java_to_schema</Keyword>
-        <Keyword>runtime</Keyword>
-        <Keyword>jaxb</Keyword>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.j2x</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="Name011s.java"/>
-    </CodeSet>
-    <TestCase ID="testCase0001">
-        <TestCaseDocumentation>
-            <Description>
-         Positive test. Assertion from Jakarta XML Binding Specification - @XmlType {name}:
-         Mapping: Class to Simple Type Definition
-         If the class contains a single mapped property that is 
-         annotated with @XmlValue then class must be mapped as specified:
-         @XmlType.name() can be used to customize an XML name.
-         </Description>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="pos_neg">positive</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData SourceName="Name011.p.xml" Type="iodata"/>
-        </CodeSet>
-    </TestCase>
-    <TestCase ID="testCase0002">
-        <TestCaseDocumentation>
-            <Description>
-          Negative test. Assertion from Jakarta XML Binding Specification - @XmlType {name}:
-         Mapping: Class to Simple Type Definition
-         If the class contains a single mapped property that is 
-         annotated with @XmlValue then class must be mapped as specified:
-         @XmlType.name() can be used to customize an XML name.
-        </Description>
-        </TestCaseDocumentation>
-        <TestCaseAttributes>
-            <AttrElem Name="pos_neg">negative</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData SourceName="Name011.n.xml" Type="iodata"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     *  Negative test. Assertion from Jakarta XML Binding Specification - @XmlType {name}:
+     * Mapping: Class to Simple Type Definition
+     * If the class contains a single mapped property that is
+     * annotated with @XmlValue then class must be mapped as specified:
+     * @XmlType.name() can be used to customize an XML name.
+     *
+     * <p>Legacy test case: testCase0002
+     */
+    @Test
+    public void testCase0002() {
+        generateSchema();
+        compileAndValidate("Name011.n.xml", false);
+    }
+
+    /**
+     * Same as {@link #testCase0002}, with the schema generator tool of the implementation.
+     */
+    @Test
+    @Tag("optional-schemagen")
+    public void testCase0002_schemagen() throws Exception {
+        runSchemagen();
+        compileAndValidate("Name011.n.xml", false);
+    }
+}
