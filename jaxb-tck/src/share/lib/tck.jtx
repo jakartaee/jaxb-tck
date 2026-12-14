@@ -14,7 +14,6 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-schema2java/nisttest/string/enumeration/NISTSchema-string-enumeration-3.html                                  6280804   test_bug
 
 #API exclude list
 # #CTTests suffix is added by emitter, to filter out the tests they should be included into exclude list without the suffix
@@ -87,9 +86,6 @@ xml_schema/msData/annotations/jaxb/annotB025.html#annotB025        7308633 test_
 xml_schema/msData/schema/jaxb/schB4.html#schB4        7308633 test_bug
 xml_schema/msData/schema/jaxb/schE5.html#schE5        7308633 test_bug
 
-schema2java/structures/AttrDecl/AD_name/AD_name00115/AD_name00115.html#AD_name00115        7308669 test_bug
-schema2java/structures/AttrDecl/AD_name/AD_name00115/AD_name00115.html#AD_name00115_p        7308669 test_bug
-schema2java/structures/AttrDecl/AD_name/AD_name00115        7308669 test_bug
 xml_schema/sunData/AttrDecl/AD_name/AD_name00115/jaxb/AD_name00115.xsd.html#AD_name00115_p.xml        7308669 test_bug
 xml_schema/sunData/AttrDecl/AD_name/AD_name00115/jaxb/ad_name00115.html#AD_name00115_p        7308669 test_bug
 xml_schema/sunData/AttrDecl/AD_name/AD_name00115/jaxb/ad_name00115.html#ad_name00115        7308669 test_bug

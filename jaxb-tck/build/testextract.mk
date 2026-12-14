@@ -88,23 +88,6 @@ SELECT_TESTSUITEFILES = \
 
 # second level subdirectories of tests/
 DIRS = \
-schema2java/nisttest/float \
-schema2java/nisttest/double \
-schema2java/nisttest/nonPositiveInteger \
-schema2java/nisttest/negativeInteger \
-schema2java/nisttest/boolean \
-schema2java/nisttest/positiveInteger \
-schema2java/nisttest/string \
-schema2java/nisttest/anyURI \
-schema2java/nisttest/base64Binary \
-schema2java/nisttest/int \
-schema2java/nisttest/NCName \
-schema2java/nisttest/byte \
-schema2java/nisttest/unsignedByte \
-schema2java/nisttest/short \
-schema2java/structures/SType \
-schema2java/structures/AttrDecl \
-schema2java/structures/ElemDecl \
 xml_schema/sunData xml_schema/nistData xml_schema/msData
 
 

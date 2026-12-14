@@ -1,147 +1,146 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.unsignedbyte.maxinclusive.maxinclusive_4;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import jakarta.xml.bind.*;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+import org.opentest4j.AssertionFailedError;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 
--->
+/**
+ * maxInclusive4 Validate Tree Content tests
+ *
+ * The tests for checking the on-demand validator of trees got by unmarshalling
+ * of a maxInclusive-4.xsd based XML document and created dynamically via ObjectFactory.
+ * The schema defines a unsignedByte restricted SimpleType with maxInclusive value 111.
+ *
+ * <p>Migrated from {@code tests/schema2java/nisttest/unsignedByte/maxInclusive/maxInclusive4_Validate.test.xml}.
+ */
+@Tag("positive")
+public class maxInclusive4_ValidateCTTest extends GeneratedCodeTestSupport {
 
-<TestGroup ID="maxInclusive4_Validate">
-    <TestGroupDocumentation>
-        <Title><![CDATA[maxInclusive4 Validate Tree Content tests ]]></Title>
-        <Description><![CDATA[
-      The tests for checking the on-demand validator of trees got by unmarshalling
-      of a maxInclusive-4.xsd based XML document and created dynamically via ObjectFactory. 
-      The schema defines a unsignedByte restricted SimpleType with maxInclusive value 111.
-      ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)maxInclusive4_Validate.test.xml	1.6 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Import>jakarta.xml.bind.*</Import>
-        <Import>jakarta.xml.bind.TypeConstraintException</Import>
-        <SupportCode> 
-    final short[] validValues = {(short)111, (short)0, (short)50};
-    
-    final short[] invalidValues = {(short)-255, (short)-1, (short)112, (short)400};
-    
-    JAXBElement&lt;Short&gt; elemObj;
-
-    Status testInvalid() {
-        for (int i = 0; i &lt; invalidValues.length; ++i){
-            
-                elemObj.setValue(invalidValues[i]);
-                Status status = validate(elemObj);
-                if (status.isPassed()) {
-                    return Status.failed("" + invalidValues[i] + " is unexpectedly valid");
-                }
-            
-        }
-        return Status.passed("OK");
+    public maxInclusive4_ValidateCTTest() {
+        super("javasoft.sqe.tests.unsignedbyte.maxinclusive.maxinclusive_4", "maxInclusive-4.xsd", "maxInclusive-4.xsd");
     }
 
-    Status testValid() {
-        for (int i = 0; i &lt; validValues.length; ++i){
+
+    final short[] validValues = {(short)111, (short)0, (short)50};
+
+    final short[] invalidValues = {(short)-255, (short)-1, (short)112, (short)400};
+
+    JAXBElement<Short> elemObj;
+
+    void testInvalid() {
+        for (int i = 0; i < invalidValues.length; ++i){
+
+                elemObj.setValue(invalidValues[i]);
+                boolean valid = isValid(elemObj);
+                if (valid) {
+                    throw new AssertionFailedError("" + invalidValues[i] + " is unexpectedly valid");
+                }
+
+        }
+    }
+
+    void testValid() {
+        for (int i = 0; i < validValues.length; ++i){
             elemObj.setValue(validValues[i]);
-            Status status = validate(elemObj);
-            if (!status.isPassed()){
-                return Status.failed("" + validValues[i] + " is unexpectedly invalid");
+            boolean valid = isValid(elemObj);
+            if (!valid){
+                throw new AssertionFailedError("" + validValues[i] + " is unexpectedly invalid");
             }
         }
-        return Status.passed("OKAY");
     }
-      </SupportCode>
-        <ExternalSupportClass SourceName="maxInclusive-4.xsd"/>
-        <ExternalData Type="iodata" SourceName="maxInclusive4_Validate.sig"/>
-    </CodeSet>
-    <TestCase ID="Validate001">
-        <TestCaseDocumentation>
-            <Title><![CDATA[NIST XML unsignedByte maxInclusive-4.xsd, validate unmarshalled then legally changed content tree]]></Title>
-            <Description><![CDATA[
-The test unmarshalls maxInclusive-4-1.xml document which specifies
-valid value 0 for the unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4
-element, sets the values: 111, 0, 50 and expects validation to pass.
-         ]]></Description>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="maxInclusive-4-1.xml"/>
-            <ExternalData Type="iodata" SourceName="maxinclusive4_validate-maxInclusive-4-1.jbx"/>
-        </CodeSet>
-        <TestCode SourceLang="java"><![CDATA[
 
+    /**
+     * NIST XML unsignedByte maxInclusive-4.xsd, validate unmarshalled then legally changed content tree
+     *
+     * The test unmarshalls maxInclusive-4-1.xml document which specifies
+     * valid value 0 for the unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4
+     * element, sets the values: 111, 0, 50 and expects validation to pass.
+     *
+     * <p>Legacy test case: Validate001
+     */
+    @Test
+    public void Validate001() throws Exception {
         String xmlDocName = "maxInclusive-4-1.xml";
         elemObj = (JAXBElement<Short>)unmarshal(xmlDocName);
-        return testValid();
+        testValid();
+    }
 
-      ]]></TestCode>
-    </TestCase>
-    <TestCase ID="Validate002">
-        <TestCaseDocumentation>
-            <Title><![CDATA[NIST XML unsignedByte maxInclusive-4.xsd, validate unmarshalled then illegally changed content tree]]></Title>
-            <Description><![CDATA[
-The test unmarshalls maxInclusive-4-1.xml document which specifies
-valid value 0 for the unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4
-element, sets the values: -255, -1, 112, 400 and expects validation to fail.
-         ]]></Description>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="maxInclusive-4-1.xml"/>
-            <ExternalData Type="iodata" SourceName="maxinclusive4_validate-maxInclusive-4-1.jbx"/>
-        </CodeSet>
-        <TestCode SourceLang="java"><![CDATA[
-
+    /**
+     * NIST XML unsignedByte maxInclusive-4.xsd, validate unmarshalled then illegally changed content tree
+     *
+     * The test unmarshalls maxInclusive-4-1.xml document which specifies
+     * valid value 0 for the unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4
+     * element, sets the values: -255, -1, 112, 400 and expects validation to fail.
+     *
+     * <p>Legacy test case: Validate002
+     */
+    @Test
+    public void Validate002() throws Exception {
         String xmlDocName = "maxInclusive-4-1.xml";
         elemObj = (JAXBElement<Short>)unmarshal(xmlDocName);
-        return testInvalid();
+        testInvalid();
+    }
 
-      ]]></TestCode>
-    </TestCase>
-    <TestCase ID="Validate003">
-        <TestCaseDocumentation>
-            <Title><![CDATA[NIST XML unsignedByte maxInclusive-4.xsd validate dynamically created then legally changed content tree ]]></Title>
-            <Description><![CDATA[
-The test creates an instance of unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4 type,
-sets the values: 111, 0, 50 and expects validation to pass.
-         ]]></Description>
-        </TestCaseDocumentation>
-        <TestCode SourceLang="java"><![CDATA[
-        
-        
+    /**
+     * NIST XML unsignedByte maxInclusive-4.xsd validate dynamically created then legally changed content tree
+     *
+     * The test creates an instance of unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4 type,
+     * sets the values: 111, 0, 50 and expects validation to pass.
+     *
+     * <p>Legacy test case: Validate003
+     */
+    @Test
+    public void Validate003() throws Exception {
+
+
             elemObj = (JAXBElement<Short>)(new ObjectFactory()).createNISTSchemaUnsignedByteMaxInclusive4((short)1);
-        
-        return testValid();
 
-      ]]></TestCode>
-    </TestCase>
-    <TestCase ID="Validate004">
-        <TestCaseDocumentation>
-            <Title><![CDATA[NIST XML unsignedByte maxInclusive-4.xsd validate dynamically created then illegally changed content tree ]]></Title>
-            <Description><![CDATA[
-The test creates an instance of unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4 type,
-sets the values: -255, -1, 112, 400 and expects validation to fail.
-         ]]></Description>
-        </TestCaseDocumentation>
-        <TestCode SourceLang="java"><![CDATA[
+        testValid();
+    }
 
-        
+    /**
+     * NIST XML unsignedByte maxInclusive-4.xsd validate dynamically created then illegally changed content tree
+     *
+     * The test creates an instance of unsignedByte restricted SimpleType NISTSchema-unsignedByte-maxInclusive-4 type,
+     * sets the values: -255, -1, 112, 400 and expects validation to fail.
+     *
+     * <p>Legacy test case: Validate004
+     */
+    @Test
+    public void Validate004() throws Exception {
+
             elemObj = (JAXBElement<Short>)(new ObjectFactory()).createNISTSchemaUnsignedByteMaxInclusive4((short)1);
-        
-        return testInvalid();
 
-      ]]></TestCode>
-    </TestCase>
-</TestGroup>
+        testInvalid();
+    }
+
+    /**
+     * Validation check of maxInclusive-4-1.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_maxInclusive_4_1() throws Exception {
+        validationCheck("maxInclusive-4-1.xml");
+    }
+}

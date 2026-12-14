@@ -47,7 +47,8 @@ import org.junit.jupiter.api.Tag;
  * classes from each test. Compiles the schema with the schema compiler of the reference
  * implementation, and records the API of the result in a signature file in the package of the test. It
  * has the name of the schema, without {@code .bind.xsd} or {@code .xsd}. Tests with one of the tags
- * {@code negative} and {@code excluded} are skipped, and a schema without generated classes gets no
+ * {@code negative} and {@code excluded} and tests that extend {@link GeneratedCodeTestSupport} (they don't
+ * check a signature) are skipped, and a schema without generated classes gets no
  * signature file. Any other problem is an error.
  *
  * <p>Not used by the tests. All options are required, in any order:
@@ -175,7 +176,8 @@ public final class SignatureGenerator {
             Class<?> type = Class.forName(name, false, SignatureGenerator.class.getClassLoader());
             boolean skipped = Arrays.stream(type.getAnnotationsByType(Tag.class))
                     .anyMatch(tag -> SKIPPED_TAGS.contains(tag.value()));
-            if (XjcTestSupport.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped) {
+            if (XjcTestSupport.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped
+                    && !GeneratedCodeTestSupport.class.isAssignableFrom(type)) {
                 tests.add(type.asSubclass(XjcTestSupport.class));
             }
         }
@@ -219,6 +221,13 @@ public final class SignatureGenerator {
         }
     }
 
+    /** Tests can be in the package of the generated classes, and must not be recorded with them. */
+    private String classpathWithoutTests() {
+        return Arrays.stream(System.getProperty("java.class.path").split(File.pathSeparator))
+                .filter(entry -> !Path.of(entry).toAbsolutePath().normalize().equals(testClasses.normalize()))
+                .collect(Collectors.joining(File.pathSeparator));
+    }
+
     private void record(Path signatureFile, String packageName, Path dir) {
         StringWriter log = new StringWriter();
         PrintWriter writer = new PrintWriter(log, true);
@@ -226,7 +235,7 @@ public final class SignatureGenerator {
         setup.run(new String[] {
             "-FileName", signatureFile.toString(),
             "-PackageWithoutSubpackages", packageName,
-            "-Classpath", dir + File.pathSeparator + System.getProperty("java.class.path"),
+            "-Classpath", dir + File.pathSeparator + classpathWithoutTests(),
             "-BootCp", release,
             "-Exclude", packageName + ".ObjectFactory", packageName + ".package-info"
         }, writer, writer);

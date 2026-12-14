@@ -1,60 +1,61 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.elemdecl.name.name008.name00804.name00804;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+import org.opentest4j.AssertionFailedError;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Element names contain lower case and upper case letters and non-letter characters. (content tree test)
+ *
+ * Declare an element with a sequence of integer elements. Name them as follows:
+ *         "aaaa",  "bbbB",  "ccCc",  "ddDD",  "eEee",
+ *         "fFfF",  "pPPp",  "gGGG",  "Hhhh",  "IiiI",  "JjJj",
+ *         "KkKK",  "LLll",  "MMmM",  "NNNn",  "OOOO",
+ *         "bbb0",  "cc0c",  "dd00",  "e0ee",  "f0f0",  "p00p",  "g000",
+ *         "bbb_",  "cc_c",  "dd__",  "e_ee",  "f_f_",  "p__p",  "g___",
+ *         "H111",  "I11I",  "J1J1",  "K1KK",  "LL11",  "MM1M",  "NNN1",
+ *         "H---",  "I--I",  "J-J-",  "K-KK",  "LL--",  "MM-M",  "NNN-".
+ *
+ *         The document name00804_p.xml sets all the elements.
+ *
+ * <p>Migrated from {@code tests/schema2java/structures/ElemDecl/name/name008/name00804/name00804_CTTests.test.xml}.
+ */
+@Tag("positive")
+public class name00804_CTTest extends GeneratedCodeTestSupport {
 
--->
+    public name00804_CTTest() {
+        super("javasoft.sqe.tests.elemdecl.name.name008.name00804.name00804", "name00804.xsd", "name00804.xsd");
+    }
 
-<TestGroup ID="name00804_">
-    <TestGroupDocumentation>
-        <Title><![CDATA[Element names contain lower case and upper case letters and non-letter characters. (content tree test)]]></Title>
-        <Description><![CDATA[Declare an element with a sequence of integer elements. Name them as follows:
-        "aaaa",  "bbbB",  "ccCc",  "ddDD",  "eEee",  
-        "fFfF",  "pPPp",  "gGGG",  "Hhhh",  "IiiI",  "JjJj", 
-        "KkKK",  "LLll",  "MMmM",  "NNNn",  "OOOO", 
-        "bbb0",  "cc0c",  "dd00",  "e0ee",  "f0f0",  "p00p",  "g000", 
-        "bbb_",  "cc_c",  "dd__",  "e_ee",  "f_f_",  "p__p",  "g___", 
-        "H111",  "I11I",  "J1J1",  "K1KK",  "LL11",  "MM1M",  "NNN1", 
-        "H---",  "I--I",  "J-J-",  "K-KK",  "LL--",  "MM-M",  "NNN-". 
-
-        The document name00804_p.xml sets all the elements.
-        ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)name00804_CTTests.test.xml	1.4 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-    </TestGroupAttributes>
-    <CodeSet>
-        <ExternalSupportClass SourceName="name00804.xsd"/>
-        <ExternalData Type="iodata" SourceName="name00804_.sig"/>
-    </CodeSet>
-    <TestCase ID="Get001">
-        <TestCaseDocumentation>
-            <Title><![CDATA[General check of the get method.]]></Title>
-            <Description><![CDATA[
-                The test unmarshals name00804_p.xml and expects the returned object
-                to contain elements to be set to values specified in the document.
-            ]]></Description>
-            <Author>Evgueni Rouban</Author>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00804_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00804_-name00804_p.jbx"/>
-        </CodeSet>
-        <TestCode><![CDATA[
+    /**
+     * General check of the get method.
+     *
+     * The test unmarshals name00804_p.xml and expects the returned object
+     * to contain elements to be set to values specified in the document.
+     *
+     * <p>Legacy test case: Get001
+     */
+    @Test
+    public void Get001() throws Exception {
         Root root = (Root)unmarshal("name00804_p.xml");
         String failure = "";
 
@@ -192,27 +193,23 @@
         }
 
         if (failure.length() == 0) {
-            return Status.passed("OK");
+            return;
         }
 
-        return Status.failed(failure.substring(2));
-        ]]></TestCode>
-    </TestCase>
-    <TestCase ID="Set001">
-        <TestCaseDocumentation>
-            <Title><![CDATA[General check of the set method.]]></Title>
-            <Description><![CDATA[
-                The test unmarshals name00804_p.xml, sets its elements to 
-                some values and expects the returned object
-                to contain elements to be set to those values.
-            ]]></Description>
-            <Author>Evgueni Rouban</Author>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00804_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00804_-name00804_p.jbx"/>
-        </CodeSet>
-        <TestCode><![CDATA[
+        throw new AssertionFailedError(failure.substring(2));
+    }
+
+    /**
+     * General check of the set method.
+     *
+     * The test unmarshals name00804_p.xml, sets its elements to
+     * some values and expects the returned object
+     * to contain elements to be set to those values.
+     *
+     * <p>Legacy test case: Set001
+     */
+    @Test
+    public void Set001() throws Exception {
         Root root = (Root)unmarshal("name00804_p.xml");
         String failure = "";
 
@@ -395,10 +392,18 @@
         }
 
         if (failure.length() == 0) {
-            return Status.passed("OK");
+            return;
         }
 
-        return Status.failed(failure.substring(2));
-        ]]></TestCode>
-    </TestCase>
-</TestGroup>
+        throw new AssertionFailedError(failure.substring(2));
+    }
+
+    /**
+     * Validation check of name00804_p.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_name00804_p() throws Exception {
+        validationCheck("name00804_p.xml");
+    }
+}

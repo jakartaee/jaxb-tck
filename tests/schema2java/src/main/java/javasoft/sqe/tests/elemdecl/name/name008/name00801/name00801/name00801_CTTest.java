@@ -1,57 +1,58 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.elemdecl.name.name008.name00801.name00801;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+import org.opentest4j.AssertionFailedError;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Element names contain several punctuation characters. (content tree test)
+ *
+ * Declare an element with a sequence of elements of type int. Name the elements
+ *         using 7 punctuation characters:
+ *         hyphen ('-', &#92;u002D, HYPHEN-MINUS), period ('.', &#92;u002E, FULL STOP),
+ *         underscore ('_', &#92;u005F, LOW LINE),
+ *         dot ('.', &#92;u00B7, MIDDLE DOT), &#92;u0387, GREEK ANO TELEIA,
+ *         &#92;u06DD, ARABIC END OF AYAH and &#92;u06DE, ARABIC START OF RUB EL HIZB.
+ *         The document name00801_p.xml sets the elements to 0, 1, 2, ..., 6 respectively.
+ *
+ * <p>Migrated from {@code tests/schema2java/structures/ElemDecl/name/name008/name00801/name00801_CTTests.test.xml}.
+ */
+@Tag("positive")
+public class name00801_CTTest extends GeneratedCodeTestSupport {
 
--->
+    public name00801_CTTest() {
+        super("javasoft.sqe.tests.elemdecl.name.name008.name00801.name00801", "name00801.xsd", "name00801.xsd");
+    }
 
-<TestGroup ID="name00801_">
-    <TestGroupDocumentation>
-        <Title><![CDATA[Element names contain several punctuation characters. (content tree test)]]></Title>
-        <Description><![CDATA[Declare an element with a sequence of elements of type int. Name the elements
-        using 7 punctuation characters: 
-        hyphen ('-', \u002D, HYPHEN-MINUS), period ('.', \u002E, FULL STOP),
-        underscore ('_', \u005F, LOW LINE),
-        dot ('.', \u00B7, MIDDLE DOT), \u0387, GREEK ANO TELEIA,
-        \u06DD, ARABIC END OF AYAH and \u06DE, ARABIC START OF RUB EL HIZB.
-        The document name00801_p.xml sets the elements to 0, 1, 2, ..., 6 respectively.
-        ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)name00801_CTTests.test.xml	1.4 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-    </TestGroupAttributes>
-    <CodeSet>
-        <ExternalSupportClass SourceName="name00801.xsd"/>
-        <ExternalData Type="iodata" SourceName="name00801_.sig"/>
-    </CodeSet>
-    <TestCase ID="Get001">
-        <TestCaseDocumentation>
-            <Title><![CDATA[General check of the get method.]]></Title>
-            <Description><![CDATA[
-                The test unmarshals name00801_p.xml and expects the returned object
-                to contain elements to be set to 0, 1, 2, ..., 6 respectively.
-            ]]></Description>
-            <Author>Evgueni Rouban</Author>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00801_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00801_-name00801_p.jbx"/>
-        </CodeSet>
-        <TestCode><![CDATA[
+    /**
+     * General check of the get method.
+     *
+     * The test unmarshals name00801_p.xml and expects the returned object
+     * to contain elements to be set to 0, 1, 2, ..., 6 respectively.
+     *
+     * <p>Legacy test case: Get001
+     */
+    @Test
+    public void Get001() throws Exception {
         Root root = (Root)unmarshal("name00801_p.xml");
         String failure = "";
 
@@ -78,27 +79,23 @@
         }
 
         if (failure.length() == 0) {
-            return Status.passed("OK");
+            return;
         }
 
-        return Status.failed(failure.substring(2));
-        ]]></TestCode>
-    </TestCase>
-    <TestCase ID="Set001">
-        <TestCaseDocumentation>
-            <Title><![CDATA[General check of the set method.]]></Title>
-            <Description><![CDATA[
-                The test unmarshals name00801_p.xml, set its elements to 
-                values 11, 22, ..., 77 and expects the returned object
-                to contain elements to be set to 11, 22, ..., 77 respectively.
-            ]]></Description>
-            <Author>Evgueni Rouban</Author>
-        </TestCaseDocumentation>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="name00801_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00801_-name00801_p.jbx"/>
-        </CodeSet>
-        <TestCode><![CDATA[
+        throw new AssertionFailedError(failure.substring(2));
+    }
+
+    /**
+     * General check of the set method.
+     *
+     * The test unmarshals name00801_p.xml, set its elements to
+     * values 11, 22, ..., 77 and expects the returned object
+     * to contain elements to be set to 11, 22, ..., 77 respectively.
+     *
+     * <p>Legacy test case: Set001
+     */
+    @Test
+    public void Set001() throws Exception {
         Root root = (Root)unmarshal("name00801_p.xml");
         String failure = "";
 
@@ -133,10 +130,18 @@
         }
 
         if (failure.length() == 0) {
-            return Status.passed("OK");
+            return;
         }
 
-        return Status.failed(failure.substring(2));
-        ]]></TestCode>
-    </TestCase>
-</TestGroup>
+        throw new AssertionFailedError(failure.substring(2));
+    }
+
+    /**
+     * Validation check of name00801_p.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_name00801_p() throws Exception {
+        validationCheck("name00801_p.xml");
+    }
+}
