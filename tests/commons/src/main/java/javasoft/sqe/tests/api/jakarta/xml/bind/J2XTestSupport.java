@@ -17,6 +17,8 @@
 
 package javasoft.sqe.tests.api.jakarta.xml.bind;
 
+import com.sun.jaxb_tck.lib.SchemaGenTool;
+
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.SchemaOutputResolver;
 
@@ -64,6 +66,9 @@ public abstract class J2XTestSupport {
      * System property with the command that runs the schema generator. The TCK appends
      * {@code -d <output directory> <java files>}; the command must exit with 0 on success
      * and with another value on failure. The value is split at white space.
+     *
+     * <p>Alternatively, the property with the suffix {@code .class} names a class that implements
+     * {@link SchemaGenTool} and runs the schema generator in this JVM. Exactly one of the two must be set.
      */
     public static final String SCHEMAGEN_PROPERTY = "jakarta.xml.bind.tck.schemagen";
 
@@ -127,15 +132,7 @@ public abstract class J2XTestSupport {
     }
 
     private int executeSchemagen() throws IOException, InterruptedException {
-        String tool = System.getProperty(SCHEMAGEN_PROPERTY, "").trim();
-        if (tool.isEmpty()) {
-            throw new IllegalStateException("The system property " + SCHEMAGEN_PROPERTY
-                    + " must contain the command that runs the schema generator. An implementation"
-                    + " without one excludes the tests tagged \"optional-schemagen\".");
-        }
-        List<String> command = new ArrayList<>(Arrays.asList(tool.split("\\s+")));
-        command.add("-d");
-        command.add(outDir.toString());
+        List<String> sources = new ArrayList<>();
         for (String name : sourceNames) {
             Path file = sourceDir.resolve(name);
             Files.createDirectories(file.getParent());
@@ -145,16 +142,17 @@ public abstract class J2XTestSupport {
                 }
                 Files.copy(in, file);
             }
-            command.add(file.toString());
+            sources.add(file.toString());
         }
-        ref.println("Running " + command);
-        Process process = new ProcessBuilder(command).redirectErrorStream(true).start();
-        process.getOutputStream().close();
-        String output = new String(process.getInputStream().readAllBytes());
-        int rc = process.waitFor();
-        ref.println(output);
-        ref.println("Exit code " + rc);
-        return rc;
+        List<String> args = new ArrayList<>(List.of("-d", outDir.toString()));
+        args.addAll(sources);
+        ToolLauncher.Result schemagen = ToolLauncher.run(SCHEMAGEN_PROPERTY,
+                " An implementation without a schema generator excludes the tests tagged \"optional-schemagen\".",
+                args, (tool, out, err) -> ((SchemaGenTool) tool).generate(sources.toArray(new String[0]),
+                        outDir.toFile(), out, err));
+        ref.println(schemagen.output);
+        ref.println("Exit code " + schemagen.rc);
+        return schemagen.rc;
     }
 
     /**

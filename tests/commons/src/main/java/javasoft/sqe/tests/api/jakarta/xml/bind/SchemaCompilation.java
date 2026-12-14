@@ -75,7 +75,7 @@ class SchemaCompilation implements AutoCloseable {
         if (temporary) {
             dir.toFile().deleteOnExit();      // if a compiler can't be started; otherwise see close()
         }
-        ToolLauncher.Result xjc = ToolLauncher.run(XJC_PROPERTY,
+        ToolLauncher.Result xjc = ToolLauncher.run(XJC_PROPERTY, "",
                 List.of("-p", packageName, "-d", dir.toString(), schema.toString()),
                 (tool, out, err) -> ((SchemaCompilerTool) tool).compile(new String[] {schema.toString()},
                         packageName, dir.toFile(), out, err));

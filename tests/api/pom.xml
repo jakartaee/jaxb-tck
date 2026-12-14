@@ -85,4 +85,54 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <profile>
+            <!--
+                Regenerates the signature file of the API, which SignatureTest checks: mvn -Dsignature process-classes
+                The file is written to src/main/resources, to be compared and committed. It records the JDK classes of
+                the given release, so it doesn't depend on the JDK that runs the build.
+            -->
+            <id>signature-generation</id>
+            <activation>
+                <property>
+                    <name>signature</name>
+                </property>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>jakarta.tck</groupId>
+                        <artifactId>sigtest-maven-plugin</artifactId>
+                        <version>${sigtest.version}</version>
+                        <executions>
+                            <execution>
+                                <id>generate-api-signature</id>
+                                <phase>generate-resources</phase>
+                                <goals>
+                                    <goal>generate</goal>
+                                </goals>
+                                <configuration>
+                                    <!-- the API is found on the class path of the project -->
+                                    <classes>${project.basedir}/src/main/resources</classes>
+                                    <packages>
+                                        jakarta.xml.bind,
+                                        jakarta.xml.bind.annotation,
+                                        jakarta.xml.bind.annotation.adapters,
+                                        jakarta.xml.bind.attachment,
+                                        jakarta.xml.bind.helpers,
+                                        jakarta.xml.bind.util
+                                    </packages>
+                                    <release>${maven.compiler.release}</release>
+                                    <version>${project.version}</version>
+                                    <attach>false</attach>
+                                    <sigfile>${project.basedir}/src/main/resources/javasoft/sqe/tests/api/signaturetest/jakarta.xml.bind.sig</sigfile>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>

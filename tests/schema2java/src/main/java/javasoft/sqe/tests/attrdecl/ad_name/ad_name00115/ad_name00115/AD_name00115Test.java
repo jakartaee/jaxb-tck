@@ -33,7 +33,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
  * <p>Migrated from {@code tests/schema2java/structures/AttrDecl/AD_name/AD_name00115/AD_name00115.test.xml}.
  */
 @Tag("positive")
-@Tag("excluded")     // tck.jtx: bug 7308669
+// On the exclude list (tests/TCK_Excludes.md): bug 7308669 (test_bug)
 public class AD_name00115Test extends XjcTestSupport {
 
     public AD_name00115Test() {

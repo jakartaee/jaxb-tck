@@ -297,7 +297,7 @@ public class CtorGetCTTest extends CTTestSupport {
      * the {@code Marshaller}.
      *
      * <p>Replaces the {@code JAXBValidationCheckerTest} runs that the JavaTest build generated for
-     * this document (PLAN-A step 5a).
+     * this document. An implementation without this optional validation leaves it out by its tag.
      */
     @Test
     @Tag("optional-validation")

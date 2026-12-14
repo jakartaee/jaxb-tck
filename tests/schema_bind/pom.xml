@@ -94,6 +94,7 @@
                                     <arg value="--sigdest=${project.build.outputDirectory}"/>
                                     <arg value="--work=${project.build.directory}/signatures"/>
                                     <arg value="--release=${maven.compiler.release}"/>
+                                    <arg value="--excludes=${project.basedir}/../TCK_Excludes.md"/>
                                 </java>
                             </target>
                         </configuration>
