@@ -414,14 +414,13 @@ public class BinderCTTest extends CTTestSupport {
 
     }
 
-    // excluded in tck.jtx: 6484841 ri_bug (PLAN-A step 9)
+    // On the exclude list (tests/TCK_Excludes.md): bug 6484841 (ri_bug)
     /**
      * updateXML(Object) throws JAXBException - If any unexpected problem occurs updating corresponding XML content.
      *
      * <p>Legacy test case: updateXML003
      */
     @Test
-    @Tag("excluded")
     public void updateXML003() throws Exception {
         try {
             Document doc = getDocument("Binder.xml");
@@ -613,7 +612,7 @@ public class BinderCTTest extends CTTestSupport {
      * the {@code Marshaller}.
      *
      * <p>Replaces the {@code JAXBValidationCheckerTest} runs that the JavaTest build generated for
-     * this document (PLAN-A step 5a).
+     * this document. An implementation without this optional validation leaves it out by its tag.
      */
     @Test
     @Tag("optional-validation")

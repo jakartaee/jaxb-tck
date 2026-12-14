@@ -32,7 +32,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
  */
 @Tag("positive")
 @Tag("bindinfo")
-@Tag("excluded")     // tck.jtx: bug 6732214
+// On the exclude list (tests/TCK_Excludes.md): bug 6732214 (ri_bug)
 public class factoryMethod00101m1Test extends XjcTestSupport {
 
     public factoryMethod00101m1Test() {

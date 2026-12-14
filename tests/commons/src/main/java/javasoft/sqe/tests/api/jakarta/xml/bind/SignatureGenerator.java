@@ -46,40 +46,58 @@ import org.junit.jupiter.api.Tag;
  * <p>Goes through the compiled test classes and takes the schema and the package of the generated
  * classes from each test. Compiles the schema with the schema compiler of the reference
  * implementation, and records the API of the result in a signature file in the package of the test. It
- * has the name of the schema, without {@code .bind.xsd} or {@code .xsd}. Tests with one of the tags
- * {@code negative} and {@code excluded} and tests that extend {@link GeneratedCodeTestSupport} (they don't
- * check a signature) are skipped, and a schema without generated classes gets no
- * signature file. Any other problem is an error.
+ * has the name of the schema, without {@code .bind.xsd} or {@code .xsd}. Tests with the tag
+ * {@code negative}, test classes on the exclude list and tests that extend
+ * {@link GeneratedCodeTestSupport} (they don't check a signature) are skipped, and a schema without
+ * generated classes gets no signature file. Any other problem is an error.
  *
- * <p>Not used by the tests. All options are required, in any order:
+ * <p>Not used by the tests. The options can be in any order; all except {@code --excludes} are required:
  * <dl>
  * <dt>{@code --testclasses=<dir>}<dd>the compiled test classes and the schemas (only read)
  * <dt>{@code --sigdest=<dir>}<dd>where the signature files are written
  * <dt>{@code --work=<dir>}<dd>the output of the schema compiler; it is kept to see what a signature file was made from
  * <dt>{@code --release=<n>}<dd>the JDK release whose classes are recorded, independent of the JDK that runs the build
+ * <dt>{@code --excludes=<file>}<dd>the exclude list, a Markdown file; the test classes on it get no signature file.
+ * Without this option, no test is excluded
  * </dl>
  */
 public final class SignatureGenerator {
 
-    private static final Set<String> SKIPPED_TAGS = Set.of("negative", "excluded");
-
-    private static final List<String> OPTIONS = List.of("--testclasses", "--sigdest", "--work", "--release");
+    private static final List<String> REQUIRED = List.of("--testclasses", "--sigdest", "--work", "--release");
+    private static final String EXCLUDES = "--excludes";
     private static final String USAGE =
-            "Usage: SignatureGenerator --testclasses=<dir> --sigdest=<dir> --work=<dir> --release=<n>";
+            "Usage: SignatureGenerator --testclasses=<dir> --sigdest=<dir> --work=<dir> --release=<n>"
+                    + " [--excludes=<file>]";
 
     private final Path testClasses;
     private final Path sigDest;
     private final Path work;
     private final String release;
+    /** {@code null} if there is no exclude list. */
+    private final Path excludeList;
+    private final Set<String> excludes;
 
     private SignatureGenerator(Map<String, String> options) {
         testClasses = Path.of(options.get("--testclasses")).toAbsolutePath();
         if (!Files.isDirectory(testClasses)) {
             throw new IllegalArgumentException("--testclasses is not a directory: " + testClasses);
         }
+        excludeList = excludeList(options.get(EXCLUDES));
+        excludes = excludeList == null ? Set.of() : ExcludeList.read(excludeList.toString());
         release = release(options.get("--release"));
         sigDest = outputDirectory("--sigdest", options);
         work = outputDirectory("--work", options);
+    }
+
+    private static Path excludeList(String value) {
+        if (value == null) {
+            return null;
+        }
+        Path file = Path.of(value).toAbsolutePath().normalize();
+        if (!Files.isRegularFile(file) || !Files.isReadable(file)) {
+            throw new IllegalArgumentException(EXCLUDES + " is not a readable file: " + file);
+        }
+        return file;
     }
 
     /** Accepts the releases that the JDK running the build supports. */
@@ -113,13 +131,13 @@ public final class SignatureGenerator {
         return dir;
     }
 
-    /** Parses options of the form {@code --name=value}; each one has to be there exactly once. */
+    /** Parses options of the form {@code --name=value}; none may be repeated. */
     private static Map<String, String> parse(String[] args) {
         Map<String, String> options = new HashMap<>();
         for (String arg : args) {
             int i = arg.indexOf('=');
             String name = i < 0 ? arg : arg.substring(0, i);
-            if (!OPTIONS.contains(name)) {
+            if (!REQUIRED.contains(name) && !name.equals(EXCLUDES)) {
                 throw new IllegalArgumentException("Unknown option: " + arg);
             }
             if (i < 0 || arg.substring(i + 1).isBlank()) {
@@ -129,7 +147,7 @@ public final class SignatureGenerator {
                 throw new IllegalArgumentException("Repeated option: " + name);
             }
         }
-        for (String name : OPTIONS) {
+        for (String name : REQUIRED) {
             if (!options.containsKey(name)) {
                 throw new IllegalArgumentException("Missing option: " + name);
             }
@@ -151,6 +169,8 @@ public final class SignatureGenerator {
         System.out.println("Signature files: " + generator.sigDest);
         System.out.println("Work directory:  " + generator.work);
         System.out.println("JDK release:     " + generator.release);
+        System.out.println("Exclude list:    " + (generator.excludeList != null ? generator.excludeList
+                : "none (no " + EXCLUDES + " option), no test is excluded"));
         int count = 0;
         for (Class<? extends XjcTestSupport> test : generator.findTests()) {
             if (generator.generate(test)) {
@@ -175,7 +195,7 @@ public final class SignatureGenerator {
         for (String name : names) {
             Class<?> type = Class.forName(name, false, SignatureGenerator.class.getClassLoader());
             boolean skipped = Arrays.stream(type.getAnnotationsByType(Tag.class))
-                    .anyMatch(tag -> SKIPPED_TAGS.contains(tag.value()));
+                    .anyMatch(tag -> tag.value().equals("negative")) || excludes.contains(name);
             if (XjcTestSupport.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped
                     && !GeneratedCodeTestSupport.class.isAssignableFrom(type)) {
                 tests.add(type.asSubclass(XjcTestSupport.class));

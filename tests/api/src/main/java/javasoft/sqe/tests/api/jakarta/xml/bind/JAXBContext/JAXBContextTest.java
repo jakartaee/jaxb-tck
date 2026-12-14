@@ -293,7 +293,7 @@ public class JAXBContextTest {
 
     }
 
-    // excluded in tck.jtx: 6733227 ri_spec_bug (PLAN-A step 9)
+    // On the exclude list (tests/TCK_Excludes.md): bug 6733227 (ri_spec_bug)
     /**
      * <p>Assertion: IllegalArgumentException - if the parameter contains null (i.e., newInstance(null);)
      *                 properties - provider-specific properties. Can be null, which means the same thing as passing in an empty map.
@@ -303,7 +303,6 @@ public class JAXBContextTest {
      * <p>Legacy test case: newInstance008a
      */
     @Test
-    @Tag("excluded")
     public void newInstance008a() throws Exception {
         try {
             Map<String, ?> props = new HashMap<String, Object>();

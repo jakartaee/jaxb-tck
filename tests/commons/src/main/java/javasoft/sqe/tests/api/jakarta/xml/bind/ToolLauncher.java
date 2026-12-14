@@ -24,8 +24,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * Runs a tool of the implementation as a command or as a class in this JVM.
- * Independent of the tool, so that schemagen can use it later.
+ * Runs a tool of the implementation (xjc or schemagen) as a command or as a class in this JVM.
  */
 final class ToolLauncher {
 
@@ -47,13 +46,21 @@ final class ToolLauncher {
     private ToolLauncher() {
     }
 
-    /** A tool that can't be found or started is an error (exception), never a "failed" result. */
-    static Result run(String property, List<String> args, InVm inVm) throws IOException, InterruptedException {
+    /**
+     * A tool that can't be found or started is an error (exception), never a "failed" result.
+     *
+     * @param property system property with the command; with the suffix {@code .class}: with the class
+     * @param hint added to the message if not exactly one of the two properties is set
+     * @param args arguments for the command
+     * @param inVm runs the class
+     */
+    static Result run(String property, String hint, List<String> args, InVm inVm)
+            throws IOException, InterruptedException {
         String command = System.getProperty(property, "").trim();
         String className = System.getProperty(property + ".class", "").trim();
         if (command.isEmpty() == className.isEmpty()) {
             throw new IllegalStateException("Exactly one of the system properties " + property + " (command) and "
-                    + property + ".class (class that runs the tool in the test JVM) must be set");
+                    + property + ".class (class that runs the tool in the test JVM) must be set." + hint);
         }
         return className.isEmpty() ? runCommand(command, args) : runClass(className, inVm);
     }
@@ -81,7 +88,12 @@ final class ToolLauncher {
         ByteArrayOutputStream buffer = new ByteArrayOutputStream();
         PrintStream out = new PrintStream(buffer, true);
         int rc;
+        // as in the JavaTest version: a tool may write to the standard streams
+        PrintStream systemOut = System.out;
+        PrintStream systemErr = System.err;
         try {
+            System.setOut(out);
+            System.setErr(out);
             rc = inVm.run(tool, out, out);
         } catch (Exception | LinkageError e) {
             for (Throwable t = e; t != null; t = t.getCause()) {
@@ -91,6 +103,9 @@ final class ToolLauncher {
             }
             e.printStackTrace(out);
             rc = -1;
+        } finally {
+            System.setOut(systemOut);
+            System.setErr(systemErr);
         }
         return new Result(rc, className + "\n" + buffer);
     }
