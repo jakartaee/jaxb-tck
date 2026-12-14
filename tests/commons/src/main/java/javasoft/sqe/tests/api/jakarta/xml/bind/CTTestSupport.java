@@ -21,6 +21,8 @@ import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
 import jakarta.xml.bind.Marshaller;
 import jakarta.xml.bind.Unmarshaller;
+import jakarta.xml.bind.ValidationException;
+import jakarta.xml.bind.util.JAXBSource;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -41,6 +43,7 @@ import javax.xml.transform.Source;
 import javax.xml.transform.stream.StreamSource;
 import javax.xml.validation.Schema;
 import javax.xml.validation.SchemaFactory;
+import javax.xml.validation.Validator;
 
 import org.xml.sax.SAXException;
 import org.xml.sax.SAXParseException;
@@ -170,6 +173,38 @@ public abstract class CTTestSupport {
         } finally {
             eh.printEvents(ref);
         }
+    }
+
+    /**
+     * Validates a content tree against the schema of the test (was {@code validate(..).isPassed()}).
+     * Fails the test if the result and the reported validation events don't fit together.
+     */
+    public boolean isValid(Object tree) {
+        ErrorCollector eh = new ErrorCollector();
+        boolean valid;
+        try {
+            JAXBSource source = new JAXBSource(getJAXBContext(), tree);
+            Validator v = schema.newValidator();
+            v.setErrorHandler(eh);
+            v.validate(source);
+            valid = true;
+        } catch (ValidationException | SAXException e) {
+            e.printStackTrace(ref);
+            valid = false;
+        } catch (JAXBException e) {
+            return fail(e);
+        } catch (IOException e) {
+            // TODO: this should be a failure. Kept for now to have the same behaviour as the JavaTest version.
+            e.printStackTrace(ref);
+            return false;
+        } finally {
+            eh.printEvents(ref);
+        }
+        if (valid == eh.hasEvents()) {
+            return fail(valid ? "The validation passed but some error events are handled"
+                    : "The validation failed but no error events are handled");
+        }
+        return valid;
     }
 
     /**

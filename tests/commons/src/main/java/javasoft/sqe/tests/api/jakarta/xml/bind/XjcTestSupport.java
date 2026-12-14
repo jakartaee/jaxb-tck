@@ -131,6 +131,11 @@ public abstract class XjcTestSupport extends CTTestSupport {
         return c;
     }
 
+    /** Class loader with the generated classes. */
+    GeneratedClassLoader generatedClassLoader() throws IOException {
+        return compileSuccessfully().loader();
+    }
+
     private static boolean isDefaultMode() {
         String value = System.getProperty(DEFAULT_MODE_PROPERTY, "").trim();
         switch (value) {

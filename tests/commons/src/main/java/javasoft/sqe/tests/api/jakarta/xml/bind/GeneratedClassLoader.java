@@ -35,6 +35,18 @@ class GeneratedClassLoader extends URLClassLoader {
         super(new URL[] {classes}, parent);
     }
 
+    private volatile String testClass;
+
+    /** Loads a copy of the test class, whose code then uses the generated classes. */
+    Class<?> loadTestClass(String name) throws ClassNotFoundException {
+        testClass = name;
+        return loadClass(name);
+    }
+
+    private boolean isTestClass(String name) {
+        return testClass != null && (name.equals(testClass) || name.startsWith(testClass + "$"));
+    }
+
     @Override
     protected Class<?> loadClass(String name, boolean resolve) throws ClassNotFoundException {
         for (String prefix : OWN) {
@@ -43,6 +55,12 @@ class GeneratedClassLoader extends URLClassLoader {
                     Class<?> c = findLoadedClass(name);
                     return c != null ? c : define(name);
                 }
+            }
+        }
+        if (isTestClass(name)) {
+            synchronized (getClassLoadingLock(name)) {
+                Class<?> c = findLoadedClass(name);
+                return c != null ? c : define(name);
             }
         }
         return super.loadClass(name, resolve);
