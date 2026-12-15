@@ -22,7 +22,7 @@ updates:
           - "*"
 
   - package-ecosystem: "maven"
-    directory: "jaxb-tck/src"
+    directory: "tests"
     schedule:
       interval: "daily"
     groups:

@@ -10,16 +10,13 @@
 # SPDX-License-Identifier: EPL-2.0 OR BSD-3-Clause
 #
 
-name: JAXB RI
+name: XML Binding TCK
 
 on:
   pull_request:
-    paths:
-      - 'jaxb-tck/src/**'
+    branches: [ main ]
   push:
     branches: [ main ]
-    paths:
-      - 'jaxb-tck/src/**'
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -34,7 +31,7 @@ jobs:
 
     strategy:
       matrix:
-        java_version: [ 21, 25 ]
+        java_version: [ 17, 25 ]
 
     steps:
       - name: Checkout for build
@@ -47,5 +44,4 @@ jobs:
           cache: maven
       - name: Verify
         run: |
-          cd jaxb-tck/src
-          mvn -B -V -U -C -Pcheckstyle clean verify
+          mvn -f tests/pom.xml -B -V -U -C clean verify
