@@ -60,7 +60,7 @@ class SchemaCompilation implements AutoCloseable {
      * Throws an exception if one of the compilers can't be started.
      */
     SchemaCompilation(List<Path> schemas, String packageName) throws IOException, InterruptedException {
-        this(schemas, packageName, Files.createTempDirectory("jaxb-tck-xjc-"), true);
+        this(schemas, packageName, TempFiles.createDirectory("jaxb-tck-xjc-"), true);
     }
 
     /** Compiles the schemas in an existing, empty directory, which is kept. */

@@ -76,11 +76,11 @@ public abstract class J2XTestSupport {
     protected final PrintWriter ref = new PrintWriter(System.out, true);
 
     /** Directory of the generated schemas. */
-    @TempDir
+    @TempDir(factory = TempFiles.Factory.class)
     protected Path outDir;
 
     /** Directory the Java sources are extracted to for the schema generator. */
-    @TempDir
+    @TempDir(factory = TempFiles.Factory.class)
     protected Path sourceDir;
 
     private final List<String> classNames;

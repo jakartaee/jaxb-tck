@@ -17,6 +17,8 @@
 
 package javasoft.sqe.tests.api.signaturetest;
 
+import javasoft.sqe.tests.api.jakarta.xml.bind.TempFiles;
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.PrintWriter;
@@ -83,7 +85,7 @@ public class SignatureTest extends com.sun.tdk.signaturetest.SignatureTest {
     @Test
     @DisplayName("jakarta.xml.bind")
     public void jakarta_xml_bind() throws IOException {
-        Path file = Files.createTempFile("jakarta-xml-bind-", ".sig");
+        Path file = TempFiles.createFile("jakarta-xml-bind-", ".sig");
         try (InputStream in = SignatureTest.class.getResourceAsStream(SIG_FILE_NAME)) {
             assertNotNull(in, "Missing signature resource " + SIG_FILE_NAME);
             Files.copy(in, file, REPLACE_EXISTING);

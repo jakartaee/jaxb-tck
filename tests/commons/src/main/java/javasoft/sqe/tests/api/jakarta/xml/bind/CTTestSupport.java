@@ -165,7 +165,7 @@ public abstract class CTTestSupport {
 
     private static Path createTempDir(String pkg) {
         try {
-            Path dir = Files.createTempDirectory("jaxb-tck-" + pkg + "-");
+            Path dir = TempFiles.createDirectory("jaxb-tck-" + pkg + "-");
             dir.toFile().deleteOnExit();
             return dir;
         } catch (IOException e) {
