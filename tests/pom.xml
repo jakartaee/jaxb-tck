@@ -69,6 +69,11 @@
         <sigtest.version>2.7</sigtest.version>
         <!-- reference implementation: only used to generate signature files in the build -->
         <jaxb-ri.version>4.0.10</jaxb-ri.version>
+        <!--
+            The generated signature files must match the checksums in src/main/resources/signatures.sha256 of each module.
+            -Dtck.signatures.update=true rewrites the lists, e.g. after an update of jaxb-ri.version.
+        -->
+        <tck.signatures.update>false</tck.signatures.update>
 
         <maven.antrun.plugin.version>3.2.0</maven.antrun.plugin.version>
         <maven.build.helper.plugin.version>3.9.0</maven.build.helper.plugin.version>
