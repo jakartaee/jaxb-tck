@@ -179,6 +179,8 @@ public class enumeration1CTTest extends GeneratedCodeTestSupport {
      *
      * <p>Legacy test case: GetSet006
      */
+    // Excluded (TCK_Excludes.md, R-49): JAXB 1.0 required this of fromString. The Jakarta XML Binding specification
+    // (6.2.3, Enum Type) doesn't say what the generated fromValue does with a value that is not an enumeration value.
     @Test
     public void GetSet006() throws Exception {
         try {

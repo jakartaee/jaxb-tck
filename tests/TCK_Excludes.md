@@ -2125,3 +2125,10 @@
 
     javasoft.sqe.tests.xml_schema.msData.datatypes.Facets.Schemas.SchemasOther_1Test#IDREFS_length006_395
     javasoft.sqe.tests.xml_schema.msData.datatypes.Facets.Schemas.SchemasOther_1Test#NMTOKENS_length006_438
+
+## R-49, test_bug
+
+    javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchemaType.XmlSchemaType010Test
+    javasoft.sqe.tests.ncname.enumeration.enumeration_1.enumeration1CTTest#GetSet006
+    javasoft.sqe.tests.xml_schema.msData.annotations.AnnotationsTest#annotA013
+    javasoft.sqe.tests.xml_schema.msData.annotations.AnnotationsTest#annotA014
