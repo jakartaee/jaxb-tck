@@ -1,7 +1,8 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
 
-    Copyright (c) 2005, 2018 Oracle and/or its affiliates. All rights reserved.
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
+    Copyright (c) 2006, 2018 Oracle and/or its affiliates. All rights reserved.
 
     This program and the accompanying materials are made available under the
     terms of the Eclipse Public License v. 2.0, which is available at
@@ -17,8 +18,13 @@
 
 -->
 
-<root>
-  <fldPublic>1</fldPublic>
-  <propDefault>1</propDefault>
-  <propPublic>1</propPublic>
+<root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+      xsUnsignedByte="-1" 
+      xsUnsignedShort="-1">
+  <AXsUnsignedShort>-1</AXsUnsignedShort>
+  <AXsUnsignedShort>-1</AXsUnsignedShort>
+  <AXsUnsignedShort>-1</AXsUnsignedShort>
+  <aXsDateTime>12:00:00</aXsDateTime>
+  <aXsDateTime>2001-12-31</aXsDateTime>
+  <xsQName></xsQName>
 </root>
