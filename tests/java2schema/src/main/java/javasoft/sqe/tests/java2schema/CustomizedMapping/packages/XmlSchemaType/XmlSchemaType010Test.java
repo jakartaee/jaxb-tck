@@ -30,6 +30,12 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
  * @XmlElement, @XmlAttribute, @XmlJavaTypeAdapter, @XmlJavaTypeAdapters.
  *
  * <p>Restored in 4.1.0: the class and its documents were in the JavaTest version, but without a test description.
+ *
+ * <p>Excluded (TCK_Excludes.md, R-49): the class uses {@code @XmlSchemaType} with Java types that the named schema
+ * types don't map to (Table 1 of the specification: {@code unsignedShort} to {@code int}, {@code unsignedByte} to
+ * {@code short}, {@code QName} to {@code QName}; the class has {@code Short}, {@code Byte} and {@code String}).
+ * 8.6.4.2 makes this a mapping constraint, and 8.4 requires {@code JAXBContext.newInstance} to reject a violation,
+ * so a conforming implementation may fail the test.
  */
 @Tag("positive")
 @Tag("runtime")

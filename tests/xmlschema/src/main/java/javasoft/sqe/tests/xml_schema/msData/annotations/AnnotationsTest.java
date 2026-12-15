@@ -144,6 +144,9 @@ public class AnnotationsTest extends MultiSchemaTestSupport {
     /**
      * TEST :Annotation Tests : Basic annotation in import element
      */
+    // Excluded (TCK_Excludes.md, R-49): the schema that this import names (_annotA013.xsd) doesn't exist, so the schema
+    // compiler only warns and generates nothing, and the annotation isn't tested. The specification doesn't
+    // require that no sources are generated.
     @Test
     @Tag("positive")
     @Tag("empty_output")
@@ -154,6 +157,9 @@ public class AnnotationsTest extends MultiSchemaTestSupport {
     /**
      * TEST :Annotation Tests : Basic annotation in include element
      */
+    // Excluded (TCK_Excludes.md, R-49): the schema that this include names (_annotA014.xsd) doesn't exist, so the schema
+    // compiler only warns and generates nothing, and the annotation isn't tested. The specification doesn't
+    // require that no sources are generated.
     @Test
     @Tag("positive")
     @Tag("empty_output")
