@@ -71,7 +71,7 @@ final class ToolLauncher {
         List<String> command = new ArrayList<>(Arrays.asList(tool.split("\\s+")));
         command.addAll(args);
         // into a file: waiting for the process ends when the test times out (interrupt), reading its output doesn't
-        Path log = Files.createTempFile("jaxb-tck-tool-", ".log");
+        Path log = TempFiles.createFile("jaxb-tck-tool-", ".log");
         int rc;
         String output;
         try {
