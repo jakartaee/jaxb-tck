@@ -1,0 +1,247 @@
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
+
+package javasoft.sqe.tests.ncname.minlength.minlength_1;
+
+import jakarta.xml.bind.JAXBElement;
+
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+import org.opentest4j.AssertionFailedError;
+
+import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+
+/**
+ * Content Tree tests
+ *
+ * The tests for checking the content of trees got by unmarshalling
+ * of the minLength-1.xsd based XML documents and created dynamically via ObjectFactory.
+ * The schema defines a NCName restricted SimpleType.
+ * Various XML documents specify various values in the element.
+ *
+ * <p>Rewritten for Jakarta XML Binding from {@code tests/schema2java/nisttest/NCName/minLength/minLength-1_ctt.test.xml}, whose code used the
+ * JAXB 1.0 API; the JavaTest version excluded the group.
+ */
+@Tag("positive")
+public class minLength1CTTest extends GeneratedCodeTestSupport {
+
+    public minLength1CTTest() {
+        super("javasoft.sqe.tests.ncname.minlength.minlength_1", "minLength-1.xsd", "minLength-1.xsd");
+    }
+
+    /**
+     * GetSet001 - checking the unmarshalled content tree
+     *
+     * The test unmarshalls the minLength-1-1.xml document, checks that the document
+     * has the value 'k'.
+     *
+     * <p>Legacy test case: GetSet001
+     */
+    @Test
+    public void GetSet001() throws Exception {
+        String expectedValue = "k";
+        JAXBElement<String> minLength_1_1 = (JAXBElement<String>) unmarshal("minLength-1-1.xml");
+
+        String testedValue = minLength_1_1.getValue();
+
+        if (!expectedValue.equals(testedValue)) {
+            String msg = "Wrong value: " + testedValue;
+            msg += " Expected: " + expectedValue;
+            throw new AssertionFailedError(msg);
+        }
+    }
+
+    /**
+     * GetSet002 - checking that the method 'get()' returns a set value
+     *
+     * The test unmarshalls the minLength-1-2.xml document, changes the document value to
+     * another value 'x' and checks that the value is changed.
+     *
+     * <p>Legacy test case: GetSet002
+     */
+    @Test
+    public void GetSet002() throws Exception {
+        String expectedValue = "x";
+        JAXBElement<String> minLength_1_2 = (JAXBElement<String>) unmarshal("minLength-1-2.xml");
+        minLength_1_2.setValue(expectedValue);
+
+        String testedValue = minLength_1_2.getValue();
+
+        if (!expectedValue.equals(testedValue)) {
+            String msg = "Wrong value: " + testedValue;
+            msg += " Expected: " + expectedValue;
+            throw new AssertionFailedError(msg);
+        }
+    }
+
+    /**
+     * GetSet003 - checking that the method 'get()' returns a set value
+     *
+     * The test creates a document, sets the document value to
+     * the value 'a' and checks that the value is
+     * set.
+     *
+     * <p>Legacy test case: GetSet003
+     */
+    @Test
+    public void GetSet003() throws Exception {
+        String expectedValue = "a";
+        JAXBElement<String> minLength1 = new ObjectFactory().createNISTSchemaNCNameMinLength1(null);
+
+        minLength1.setValue(expectedValue);
+
+        String testedValue = minLength1.getValue();
+
+        if (!expectedValue.equals(testedValue)) {
+            String msg = "Wrong value: " + testedValue;
+            msg += " Expected: " + expectedValue;
+            throw new AssertionFailedError(msg);
+        }
+    }
+
+    /**
+     * GetSet004 - setting a valid value and validating a content tree using Validator
+     *
+     * The test unmarshalls the minLength-1-3.xml document, changes the document value to
+     * the valid value 'y' and validates the content tree.
+     *
+     * <p>Legacy test case: GetSet004
+     */
+    @Test
+    public void GetSet004() throws Exception {
+        String expectedValue = "y";
+        JAXBElement<String> minLength_1_3 = (JAXBElement<String>) unmarshal("minLength-1-3.xml");
+        minLength_1_3.setValue(expectedValue);
+
+        boolean valid = isValid(minLength_1_3);
+        if (!valid) {
+            throw new AssertionFailedError("The content tree is unexpectedly invalid");
+        }
+
+        String testedValue = minLength_1_3.getValue();
+
+        if (!expectedValue.equals(testedValue)) {
+            String msg = "Wrong value: " + testedValue;
+            msg += " Expected: " + expectedValue;
+            throw new AssertionFailedError(msg);
+        }
+    }
+
+    /**
+     * GetSet005 - setting an invalid value and validating a content tree using Validator
+     *
+     * The test unmarshalls the minLength-1-4.xml document, changes the document value to
+     * the invalid value and validates the content tree.
+     *
+     * <p>Legacy test case: GetSet005
+     */
+    @Test
+    public void GetSet005() throws Exception {
+        JAXBElement<String> minLength_1_4 = (JAXBElement<String>) unmarshal("minLength-1-4.xml");
+        minLength_1_4.setValue("");
+
+        boolean valid = isValid(minLength_1_4);
+        if (valid) {
+            throw new AssertionFailedError("Unexpectedly passed for the empty string.");
+        }
+    }
+
+    /**
+     * GetSet006 - setting a valid value and validating a content tree using Validator
+     *
+     * The test creates a document, sets the document value to
+     * the valid value 'z' and validates the content tree.
+     *
+     * <p>Legacy test case: GetSet006
+     */
+    @Test
+    public void GetSet006() throws Exception {
+        String expectedValue = "z";
+        JAXBElement<String> minLength1 = new ObjectFactory().createNISTSchemaNCNameMinLength1(null);
+
+        minLength1.setValue(expectedValue);
+
+        boolean valid = isValid(minLength1);
+        if (!valid) {
+            throw new AssertionFailedError("The content tree is unexpectedly invalid");
+        }
+
+        String testedValue = minLength1.getValue();
+
+        if (!expectedValue.equals(testedValue)) {
+            String msg = "Wrong value: " + testedValue;
+            msg += " Expected: " + expectedValue;
+            throw new AssertionFailedError(msg);
+        }
+    }
+
+    /**
+     * GetSet007 - setting an invalid value and validating a content tree using Validator
+     *
+     * The test creates a document, sets the document value to
+     * the invalid value and validates the content tree.
+     *
+     * <p>Legacy test case: GetSet007
+     */
+    @Test
+    public void GetSet007() throws Exception {
+        JAXBElement<String> minLength1 = new ObjectFactory().createNISTSchemaNCNameMinLength1(null);
+
+        minLength1.setValue("");
+
+        boolean valid = isValid(minLength1);
+        if (valid) {
+            throw new AssertionFailedError("Unexpectedly passed for the empty string.");
+        }
+    }
+
+    /**
+     * Validation check of minLength-1-1.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_minLength_1_1() throws Exception {
+        validationCheck("minLength-1-1.xml");
+    }
+
+    /**
+     * Validation check of minLength-1-2.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_minLength_1_2() throws Exception {
+        validationCheck("minLength-1-2.xml");
+    }
+
+    /**
+     * Validation check of minLength-1-3.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_minLength_1_3() throws Exception {
+        validationCheck("minLength-1-3.xml");
+    }
+
+    /**
+     * Validation check of minLength-1-4.xml: unmarshals and marshals it with the schema set.
+     */
+    @Test
+    @Tag("optional-validation")
+    public void validationCheck_minLength_1_4() throws Exception {
+        validationCheck("minLength-1-4.xml");
+    }
+}
