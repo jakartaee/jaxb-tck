@@ -142,6 +142,26 @@ public class AnnotationsTest extends MultiSchemaTestSupport {
     }
 
     /**
+     * TEST :Annotation Tests : Basic annotation in import element
+     */
+    @Test
+    @Tag("positive")
+    @Tag("empty_output")
+    public void annotA013() {
+        assertNoSources("annotA013.xsd");
+    }
+
+    /**
+     * TEST :Annotation Tests : Basic annotation in include element
+     */
+    @Test
+    @Tag("positive")
+    @Tag("empty_output")
+    public void annotA014() {
+        assertNoSources("annotA014.xsd");
+    }
+
+    /**
      * TEST :Annotation Tests : Basic annotation in key element
      */
     @Test
@@ -378,6 +398,24 @@ public class AnnotationsTest extends MultiSchemaTestSupport {
     @Tag("negative")
     public void annotB018() {
         assertCompilationFails("annotB018.xsd");
+    }
+
+    /**
+     * TEST :Annotation Tests : Declare annotation twice under the import Element
+     */
+    @Test
+    @Tag("negative")
+    public void annotB019() {
+        assertCompilationFails("annotB019.xsd");
+    }
+
+    /**
+     * TEST :Annotation Tests : Declare annotation twice under the include Element
+     */
+    @Test
+    @Tag("negative")
+    public void annotB020() {
+        assertCompilationFails("annotB020.xsd");
     }
 
     /**

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
     Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
 
     This program and the accompanying materials are made available under the
@@ -18,22 +19,16 @@
 -->
 
 <!--
-Ident: @(#)targetNS00101m1a.xsd
+Ident: @(#)targetNS00101m.xsd
    generated from: @(#)targetNS00101m.jmpp	1.2 02/04/04
 
 -->
 
 <xsd:schema
-  xmlns="ElemDecl/targetNSa"
+  xmlns="ElemDecl/targetNS"
   xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-  targetNamespace="ElemDecl/targetNSa">
+  targetNamespace="ElemDecl/targetNS">
 
-  <xsd:element name="number">
-      <xsd:simpleType>
-          <xsd:restriction base='xsd:string'>
-              <xsd:pattern value='[IVXCL]*'/>
-          </xsd:restriction>
-      </xsd:simpleType>
-  </xsd:element>
+  <xsd:element name="number" type="xsd:decimal"/>
 
 </xsd:schema>
