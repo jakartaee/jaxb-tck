@@ -95,6 +95,8 @@
                                     <arg value="--work=${project.build.directory}/signatures"/>
                                     <arg value="--release=${maven.compiler.release}"/>
                                     <arg value="--excludes=${project.basedir}/../TCK_Excludes.md"/>
+                                    <arg value="--checksums=${project.basedir}/src/main/resources/signatures.sha256"/>
+                                    <arg value="--update-checksums=${tck.signatures.update}"/>
                                 </java>
                             </target>
                         </configuration>

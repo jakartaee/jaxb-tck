@@ -57,7 +57,8 @@ import org.junit.jupiter.api.Tag;
  * that checks a signature. These methods are called to get their schemas; test methods on the exclude list are
  * skipped.
  *
- * <p>Not used by the tests. The options can be in any order; all except {@code --excludes} are required:
+ * <p>Not used by the tests. The options can be in any order; all except {@code --excludes}, {@code --checksums} and
+ * {@code --update-checksums} are required:
  * <dl>
  * <dt>{@code --testclasses=<dir>}<dd>the compiled test classes and the schemas (only read)
  * <dt>{@code --sigdest=<dir>}<dd>where the signature files are written
@@ -65,15 +66,23 @@ import org.junit.jupiter.api.Tag;
  * <dt>{@code --release=<n>}<dd>the JDK release whose classes are recorded, independent of the JDK that runs the build
  * <dt>{@code --excludes=<file>}<dd>the exclude list, a Markdown file; the test classes on it get no signature file.
  * Without this option, no test is excluded
+ * <dt>{@code --checksums=<file>}<dd>the checked-in list of the checksums of the signature files
+ * ({@link SignatureChecksums}). The build fails if a signature file is new, missing or different. Without this
+ * option, nothing is compared
+ * <dt>{@code --update-checksums=true|false}<dd>with {@code true}, the list is rewritten instead of compared;
+ * {@code false} by default
  * </dl>
  */
 public final class SignatureGenerator {
 
     private static final List<String> REQUIRED = List.of("--testclasses", "--sigdest", "--work", "--release");
     private static final String EXCLUDES = "--excludes";
+    private static final String CHECKSUMS = "--checksums";
+    private static final String UPDATE = "--update-checksums";
+    private static final List<String> OPTIONAL = List.of(EXCLUDES, CHECKSUMS, UPDATE);
     private static final String USAGE =
             "Usage: SignatureGenerator --testclasses=<dir> --sigdest=<dir> --work=<dir> --release=<n>"
-                    + " [--excludes=<file>]";
+                    + " [--excludes=<file>] [--checksums=<file> [--update-checksums=true|false]]";
 
     private final Path testClasses;
     private final Path sigDest;
@@ -82,6 +91,11 @@ public final class SignatureGenerator {
     /** {@code null} if there is no exclude list. */
     private final Path excludeList;
     private final Set<String> excludes;
+    /** {@code null} if the checksums aren't compared. */
+    private final Path checksums;
+    private final boolean updateChecksums;
+    /** The signature files written so far. */
+    private final Set<Path> written = new TreeSet<>();
 
     private SignatureGenerator(Map<String, String> options) {
         testClasses = Path.of(options.get("--testclasses")).toAbsolutePath();
@@ -93,6 +107,16 @@ public final class SignatureGenerator {
         release = release(options.get("--release"));
         sigDest = outputDirectory("--sigdest", options);
         work = outputDirectory("--work", options);
+        checksums = options.containsKey(CHECKSUMS)
+                ? Path.of(options.get(CHECKSUMS)).toAbsolutePath().normalize() : null;
+        String update = options.getOrDefault(UPDATE, "false");
+        if (!update.equals("true") && !update.equals("false")) {
+            throw new IllegalArgumentException(UPDATE + " must be true or false: " + update);
+        }
+        updateChecksums = Boolean.parseBoolean(update);
+        if (updateChecksums && checksums == null) {
+            throw new IllegalArgumentException(UPDATE + "=true needs " + CHECKSUMS);
+        }
     }
 
     private static Path excludeList(String value) {
@@ -143,7 +167,7 @@ public final class SignatureGenerator {
         for (String arg : args) {
             int i = arg.indexOf('=');
             String name = i < 0 ? arg : arg.substring(0, i);
-            if (!REQUIRED.contains(name) && !name.equals(EXCLUDES)) {
+            if (!REQUIRED.contains(name) && !OPTIONAL.contains(name)) {
                 throw new IllegalArgumentException("Unknown option: " + arg);
             }
             if (i < 0 || arg.substring(i + 1).isBlank()) {
@@ -190,6 +214,30 @@ public final class SignatureGenerator {
             throw new IllegalStateException("No signature file was generated for the tests in " + generator.testClasses);
         }
         System.out.println("Generated " + count + " signature files");
+        if (generator.checksums != null) {
+            generator.checkChecksums();
+        }
+    }
+
+    /** Compares the checksums of the written signature files with the list, or rewrites the list. */
+    private void checkChecksums() throws IOException {
+        Map<String, String> actual = SignatureChecksums.compute(sigDest, written);
+        if (updateChecksums) {
+            SignatureChecksums.write(checksums, actual);
+            System.out.println("Wrote the checksums of " + actual.size() + " signature files to " + checksums);
+            return;
+        }
+        String update = "Check the generated files in the work directory, then rewrite the list with "
+                + UPDATE + "=true (Maven: -Dtck.signatures.update=true) and review the change of " + checksums;
+        if (!Files.isRegularFile(checksums)) {
+            throw new IllegalStateException("There is no list of checksums: " + checksums + "\n" + update);
+        }
+        List<String> differences = SignatureChecksums.compare(SignatureChecksums.read(checksums), actual);
+        if (!differences.isEmpty()) {
+            throw new IllegalStateException(differences.size() + " signature files differ from " + checksums
+                    + ", in " + sigDest + ":\n  " + String.join("\n  ", differences) + "\n" + update);
+        }
+        System.out.println("The checksums of all " + actual.size() + " signature files match " + checksums);
     }
 
     private <T> List<Class<? extends T>> findTests(Class<T> base) throws IOException, ClassNotFoundException {
@@ -266,7 +314,9 @@ public final class SignatureGenerator {
                         + " are in " + packages + ", expected " + packageName);
             }
             Path target = Files.createDirectories(sigDest.resolve(packagePath));
-            record(target.resolve(fileName(schemaNames.get(0))), packageName, dir);
+            Path signatureFile = target.resolve(fileName(schemaNames.get(0)));
+            record(signatureFile, packageName, dir);
+            written.add(signatureFile);
             return true;
         }
     }
