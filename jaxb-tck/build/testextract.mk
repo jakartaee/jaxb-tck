@@ -88,7 +88,6 @@ SELECT_TESTSUITEFILES = \
 
 # second level subdirectories of tests/
 DIRS = \
-xml_schema/sunData xml_schema/nistData xml_schema/msData
 
 
 

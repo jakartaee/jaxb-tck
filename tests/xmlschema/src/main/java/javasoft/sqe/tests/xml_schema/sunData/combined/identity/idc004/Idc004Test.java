@@ -1,56 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.xml_schema.sunData.combined.identity.idc004;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/combined/identity/idc004/jaxb}.
+ */
+public class Idc004Test extends MultiSchemaTestSupport {
 
--->
+    public Idc004Test() {
+        super("javasoft.sqe.tests.combined.identity.idc004");
+    }
 
-<TestGroup ID="idc004.nogen">
-    <TestGroupDocumentation>
-        <Title><![CDATA[idc004.nogen]]></Title>
-        <Description><![CDATA[
-        <p>
-                    ID Constraints.
-        </p>
-                    ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)idc004.nogen.test.xml	1.2 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <TargetSpec Version="1.0-" ID="XMLSchema"/>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.test</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="../idc004.nogen.xsd"/>
-        <ExternalData Type="iodata" SourceName="idc004.nogen.sig"/>
-    </CodeSet>
-    <TestCase ID="idc004.nogen">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-    <TestCase ID="idc004.nogen.v00">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="../idc004.nogen.v00.xml"/>
-            <ExternalData Type="iodata" SourceName="idc004.nogen-idc004.nogen.v00.jbx"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * ID Constraints.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("signature")
+    public void idc004_nogen() throws Exception {
+        checkSignature("idc004.nogen.xsd");
+    }
+
+    /**
+     * Legacy test case: idc004.nogen.v00
+     */
+    @Test
+    @Tag("positive")
+    public void idc004_nogen_document() throws Exception {
+        validDocument("idc004.nogen.xsd", "idc004.nogen.v00.xml", "idc004.nogen-idc004.nogen.v00.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void idc004_nogen_validationCheck() throws Exception {
+        validationCheck("idc004.nogen.xsd", "idc004.nogen.v00.xml");
+    }
+}

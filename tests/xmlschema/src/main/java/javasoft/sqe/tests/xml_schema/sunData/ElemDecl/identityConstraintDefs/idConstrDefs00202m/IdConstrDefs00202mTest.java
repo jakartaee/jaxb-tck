@@ -1,65 +1,68 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.xml_schema.sunData.ElemDecl.identityConstraintDefs.idConstrDefs00202m;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/ElemDecl/identityConstraintDefs/idConstrDefs00202m/jaxb}.
+ *
+ * @see <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations">cElement_Declarations</a>
+ */
+public class IdConstrDefs00202mTest extends MultiSchemaTestSupport {
 
--->
+    public IdConstrDefs00202mTest() {
+        super("javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00202m");
+    }
 
-<TestGroup ID="idconstrdefs00202m">
-    <TestGroupDocumentation>
-        <Title><![CDATA[there must be no multiply-defined ID (valid schema)]]></Title>
-        <Description><![CDATA[
-        <p>
-                    Define a key identity constraint with two fields.
-                             Ensure that the constraint prevents one key to be
-                             defined twice.
-        </p>
-                    
-        
-        <p>
-          <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations">
-            http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations
-          </a>
-        </p>
-    ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)idconstrdefs00202m.test.xml	1.2 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <TargetSpec Version="1.0-" ID="XMLSchema"/>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.test</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="../idConstrDefs00202m.xsd"/>
-        <ExternalData Type="iodata" SourceName="idconstrdefs00202m.sig"/>
-    </CodeSet>
-    <TestCase ID="idconstrdefs00202m">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-    <TestCase ID="idConstrDefs00202m1_p">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="../idConstrDefs00202m1_p.xml"/>
-            <ExternalData Type="iodata" SourceName="idconstrdefs00202m-idConstrDefs00202m1_p.jbx"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * there must be no multiply-defined ID (valid schema)
+     *
+     * <p>Define a key identity constraint with two fields. Ensure that the constraint prevents one key to be defined
+     * twice.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("signature")
+    public void idconstrdefs00202m() throws Exception {
+        checkSignature("idConstrDefs00202m.xsd");
+    }
+
+    /**
+     * Legacy test case: idConstrDefs00202m1_p
+     */
+    @Test
+    @Tag("positive")
+    public void idconstrdefs00202m_document() throws Exception {
+        validDocument("idConstrDefs00202m.xsd",
+                "idConstrDefs00202m1_p.xml", "idconstrdefs00202m-idConstrDefs00202m1_p.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void idconstrdefs00202m_validationCheck() throws Exception {
+        validationCheck("idConstrDefs00202m.xsd", "idConstrDefs00202m1_p.xml");
+    }
+}

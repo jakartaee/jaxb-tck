@@ -1,66 +1,96 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.xml_schema.sunData.ElemDecl.name.name00201m;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/ElemDecl/name/name00201m/jaxb}.
+ *
+ * @see <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations">cElement_Declarations</a>
+ */
+public class Name00201mTest extends MultiSchemaTestSupport {
 
--->
+    public Name00201mTest() {
+        super("javasoft.sqe.tests.elemdecl.name.name00201m");
+    }
 
-<TestGroup ID="name00201m1">
-    <TestGroupDocumentation>
-        <Title><![CDATA[complexType definitions and element 
-declarations have different symbol spaces. (valid schema)]]></Title>
-        <Description><![CDATA[
-        <p>
-                    Declare an element. Define a 
-                              complexType  with the same name.
-                             Check that there is no name clash.
-        </p>
-                    
-        
-        <p>
-          <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations">
-            http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#cElement_Declarations
-          </a>
-        </p>
-    ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)name00201m1.test.xml	1.2 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <TargetSpec Version="1.0-" ID="XMLSchema"/>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.test</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="../name00201m1.xsd"/>
-        <ExternalData Type="iodata" SourceName="name00201m1.sig"/>
-    </CodeSet>
-    <TestCase ID="name00201m1">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-    <TestCase ID="Positive">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="../name00201m1_p.xml"/>
-            <ExternalData Type="iodata" SourceName="name00201m1-name00201m1_p.jbx"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+    /**
+     * complexType definitions and element declarations have different symbol spaces. (valid schema)
+     *
+     * <p>Declare an element. Define a complexType with the same name. Check that there is no name clash.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("signature")
+    public void name00201m1() throws Exception {
+        checkSignature("name00201m1.xsd");
+    }
+
+    /**
+     * Legacy test case: Positive
+     */
+    @Test
+    @Tag("positive")
+    public void name00201m1_document() throws Exception {
+        validDocument("name00201m1.xsd", "name00201m1_p.xml", "name00201m1-name00201m1_p.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void name00201m1_validationCheck() throws Exception {
+        validationCheck("name00201m1.xsd", "name00201m1_p.xml");
+    }
+
+    /**
+     * simpleType definitions and element declarations have different symbol spaces. (valid schema)
+     *
+     * <p>Declare an element. Define a simpleType with the same name. Check that there is no name clash.
+     */
+    @Test
+    @Tag("positive")
+    public void name00201m2() {
+        assertCompiles("name00201m2.xsd");
+    }
+
+    /**
+     * Legacy test case: Positive
+     */
+    @Test
+    @Tag("positive")
+    public void name00201m2_document() throws Exception {
+        validDocument("name00201m2.xsd", "name00201m2_p.xml", "name00201m2-name00201m2_p.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void name00201m2_validationCheck() throws Exception {
+        validationCheck("name00201m2.xsd", "name00201m2_p.xml");
+    }
+}

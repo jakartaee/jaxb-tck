@@ -65,6 +65,53 @@
 
     <build>
         <plugins>
+            <!--
+                The reference implementation generates the signature files of the tests that check the generated
+                API. The classes it generates don't become part of this jar.
+            -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>generate-signatures</id>
+                        <phase>process-classes</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <target>
+                                <java classname="javasoft.sqe.tests.api.jakarta.xml.bind.SignatureGenerator"
+                                      fork="true" failonerror="true">
+                                    <classpath>
+                                        <path refid="maven.compile.classpath"/>
+                                        <path refid="maven.plugin.classpath"/>
+                                    </classpath>
+                                    <sysproperty key="jakarta.xml.bind.tck.xjc.class"
+                                                 value="com.sun.jaxb_tck.lib.SchemaCompiler"/>
+                                    <arg value="--testclasses=${project.build.outputDirectory}"/>
+                                    <arg value="--sigdest=${project.build.outputDirectory}"/>
+                                    <arg value="--work=${project.build.directory}/signatures"/>
+                                    <arg value="--release=${maven.compiler.release}"/>
+                                    <arg value="--excludes=${project.basedir}/../TCK_Excludes.md"/>
+                                </java>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+                <dependencies>
+                    <dependency>
+                        <groupId>com.sun.xml.bind</groupId>
+                        <artifactId>jaxb-xjc</artifactId>
+                        <version>${jaxb-ri.version}</version>
+                    </dependency>
+                    <dependency>
+                        <groupId>com.sun.xml.bind</groupId>
+                        <artifactId>jaxb-impl</artifactId>
+                        <version>${jaxb-ri.version}</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>

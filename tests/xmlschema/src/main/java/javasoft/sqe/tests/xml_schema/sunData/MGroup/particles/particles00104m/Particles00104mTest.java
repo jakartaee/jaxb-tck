@@ -1,54 +1,46 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup  SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.xml_schema.sunData.MGroup.particles.particles00104m;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/MGroup/particles/particles00104m/jaxb}.
+ *
+ * @see <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#Model_Groups">Model_Groups</a>
+ */
+public class Particles00104mTest extends MultiSchemaTestSupport {
 
--->
+    public Particles00104mTest() {
+        super("javasoft.sqe.tests.mgroup.particles.particles00104m");
+    }
 
-<TestGroup ID="particles00104m1">
-   <TestGroupDocumentation>
-      <Title><![CDATA[&lt;any&gt; as one of {particles} (invalid schema)]]></Title>
-      <Description><![CDATA[
-        <p>
-                    The {particles} of 'all' must be &lt;element&gt;. So &lt;any&gt; is prohibited.
-        </p>
-                    
-        
-        <p>
-          <a href="http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#Model_Groups">
-            http://www.w3.org/TR/2001/REC-xmlschema-1-20010502/#Model_Groups
-          </a>
-        </p>
-    ]]></Description>
-   </TestGroupDocumentation>
-   <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)particles00104m1.test.xml	1.1 07/03/27</AttrElem>
-      <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-      <TargetSpec ID="XMLSchema" Version="1.0-"/>
-   </TestGroupAttributes>
-   <CodeSet>
-      <Dependency>
-         <Lib>jaxb.test</Lib>
-      </Dependency>
-      <ExternalSupportClass SourceName="../particles00104m1.xsd"/>
-   </CodeSet>
-   <TestCase ID="particles00104m1">
-      <TestCaseAttributes>
-         <AttrElem Name="validity">0</AttrElem>
-      </TestCaseAttributes>
-   </TestCase>
-</TestGroup>
-<!-- Ident: @(#)particles00104m1.test.xml	1.1 07/03/27 -->
+    /**
+     * &lt;any&gt; as one of {particles} (invalid schema)
+     *
+     * <p>The {particles} of 'all' must be &lt;element&gt;. So &lt;any&gt; is prohibited.
+     */
+    @Test
+    @Tag("negative")
+    public void particles00104m1() {
+        assertCompilationFails("particles00104m1.xsd");
+    }
+}

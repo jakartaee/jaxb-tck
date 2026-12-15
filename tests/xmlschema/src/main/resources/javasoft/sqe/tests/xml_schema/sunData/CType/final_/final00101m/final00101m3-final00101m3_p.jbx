@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
     Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
 
     This program and the accompanying materials are made available under the
@@ -23,9 +24,9 @@
    <string>final</string> 
    <string>b</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype._final.final00101m.final00101m3.B</class> 
+  <class>javasoft.sqe.tests.ctype.final_.final00101m.final00101m3.B</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype._final.final00101m.final00101m3.B"> 
+  <object class="javasoft.sqe.tests.ctype.final_.final00101m.final00101m3.B"> 
    <void property="c"> 
     <string>1</string> 
    </void> 

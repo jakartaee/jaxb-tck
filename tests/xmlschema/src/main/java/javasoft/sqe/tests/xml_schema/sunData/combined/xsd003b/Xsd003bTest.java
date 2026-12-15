@@ -1,49 +1,71 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup  SYSTEM "testgenspec.dtd">
-<!--
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
 
-    Copyright (c) 2018 Oracle and/or its affiliates. All rights reserved.
+package javasoft.sqe.tests.xml_schema.sunData.combined.xsd003b;
 
-    This program and the accompanying materials are made available under the
-    terms of the Eclipse Public License v. 2.0, which is available at
-    http://www.eclipse.org/legal/epl-2.0.
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
 
-    This Source Code may also be made available under the following Secondary
-    Licenses when the conditions for such availability set forth in the
-    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
-    version 2 with the GNU Classpath Exception, which is available at
-    https://www.gnu.org/software/classpath/license.html.
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 
-    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/combined/xsd003b/jaxb}.
+ */
+public class Xsd003bTest extends MultiSchemaTestSupport {
 
--->
+    public Xsd003bTest() {
+        super("javasoft.sqe.tests.combined.xsd003b");
+    }
 
-<TestGroup ID="xsd003b.e">
-   <TestGroupDocumentation>
-      <Title><![CDATA[xsd003b.e]]></Title>
-      <Description><![CDATA[
-        <p>
-                    Test with redefinition with self-reference.
-                             Undefined name. For some reason, this breaks MSV.
-        </p>
-                    ]]></Description>
-   </TestGroupDocumentation>
-   <TestGroupAttributes>
-      <AttrElem Name="scInfo">@(#)xsd003b.e.test.xml	1.1 07/03/27</AttrElem>
-      <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-      <TargetSpec ID="XMLSchema" Version="1.0-"/>
-   </TestGroupAttributes>
-   <CodeSet>
-      <Dependency>
-         <Lib>jaxb.test</Lib>
-      </Dependency>
-      <ExternalSupportClass SourceName="../xsd003b.e.xsd"/>
-      <ExternalData Type="iodata" SourceName="../xsd003.xsdmod"/>
-   </CodeSet>
-   <TestCase ID="xsd003b.e">
-      <TestCaseAttributes>
-         <AttrElem Name="validity">0</AttrElem>
-      </TestCaseAttributes>
-   </TestCase>
-</TestGroup>
-<!-- Ident: @(#)xsd003b.e.test.xml	1.1 07/03/27 -->
+    /**
+     * Element redefinition. Test with redefinition with self-reference. &#64;add in xsd003b.n00.xml must be number.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("signature")
+    public void xsd003b() throws Exception {
+        checkSignature("xsd003b.xsd");
+    }
+
+    /**
+     * Legacy test case: xsd003b.v00
+     */
+    @Test
+    @Tag("positive")
+    public void xsd003b_document() throws Exception {
+        validDocument("xsd003b.xsd", "xsd003b.v00.xml", "xsd003b-xsd003b.v00.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void xsd003b_validationCheck() throws Exception {
+        validationCheck("xsd003b.xsd", "xsd003b.v00.xml");
+    }
+
+    /**
+     * Test with redefinition with self-reference. Undefined name. For some reason, this breaks MSV.
+     */
+    @Test
+    @Tag("negative")
+    public void xsd003b_e() {
+        assertCompilationFails("xsd003b.e.xsd");
+    }
+}
