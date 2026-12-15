@@ -43,6 +43,8 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.*;
+
 /**
  * Binder.unmarshal - Binder.marshal
  *

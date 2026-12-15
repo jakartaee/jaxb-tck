@@ -15,11 +15,9 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector;
+package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.ChildType;
-import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.ObjectFactory;
-import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.RootType;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.binding.ObjectFactory;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -29,7 +27,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
- * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector package. 
+ * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext package. 
  * <p>An ObjectFactory allows you to programatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
@@ -43,38 +41,22 @@ import javax.xml.namespace.QName;
 @XmlRegistry
 public class ObjectFactory {
 
-    private final static QName _Root_QNAME = new QName("jck-jaxb-test/Introspector", "root");
+    private final static QName _Root_QNAME = new QName("api/JAXBContext", "root");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext
      * 
      */
     public ObjectFactory() {
     }
 
     /**
-     * Create an instance of {@link ChildType }
+     * Create an instance of {@link JAXBElement }{@code <}{@link String }{@code >}}
      * 
      */
-    public ChildType createChildType() {
-        return new ChildType();
-    }
-
-    /**
-     * Create an instance of {@link RootType }
-     * 
-     */
-    public RootType createRootType() {
-        return new RootType();
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link RootType }{@code >}}
-     * 
-     */
-    @XmlElementDecl(namespace = "jck-jaxb-test/Introspector", name = "root")
-    public JAXBElement<RootType> createRoot(RootType value) {
-        return new JAXBElement<RootType>(_Root_QNAME, RootType.class, null, value);
+    @XmlElementDecl(namespace = "api/JAXBContext", name = "root")
+    public JAXBElement<String> createRoot(String value) {
+        return new JAXBElement<String>(_Root_QNAME, String.class, null, value);
     }
 
 }

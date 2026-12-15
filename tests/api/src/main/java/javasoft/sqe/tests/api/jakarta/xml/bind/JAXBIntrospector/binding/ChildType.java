@@ -15,28 +15,27 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
+package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Address;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Items;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.PurchaseOrder;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding.ChildType;
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
 import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Java class for PurchaseOrder complex type.
+ * <p>Java class for ChildType complex type.
  * 
  * <p>The following schema fragment specifies the expected content contained within this class.
  * 
  * <pre>
- * &lt;complexType name="PurchaseOrder">
+ * &lt;complexType name="ChildType">
  *   &lt;complexContent>
  *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
  *       &lt;sequence>
- *         &lt;element name="shipTo" type="{jck-jaxb-test/Binder}Address"/>
- *         &lt;element name="items" type="{jck-jaxb-test/Binder}Items"/>
+ *         &lt;element name="name" type="{http://www.w3.org/2001/XMLSchema}string"/>
+ *         &lt;element name="value" type="{http://www.w3.org/2001/XMLSchema}int"/>
  *       &lt;/sequence>
  *     &lt;/restriction>
  *   &lt;/complexContent>
@@ -46,61 +45,54 @@ import jakarta.xml.bind.annotation.XmlType;
  * 
  */
 @XmlAccessorType(XmlAccessType.FIELD)
-@XmlType(name = "PurchaseOrder", propOrder = {
-    "shipTo",
-    "items"
+@XmlType(name = "ChildType", propOrder = {
+    "name",
+    "value"
 })
-public class PurchaseOrder {
+public class ChildType {
 
-    protected Address shipTo;
-    protected Items items;
+    protected String name;
+    @XmlElement(type = Integer.class)
+    protected int value;
 
     /**
-     * Gets the value of the shipTo property.
+     * Gets the value of the name property.
      * 
      * @return
      *     possible object is
-     *     {@link Address }
+     *     {@link String }
      *     
      */
-    public Address getShipTo() {
-        return shipTo;
+    public String getName() {
+        return name;
     }
 
     /**
-     * Sets the value of the shipTo property.
+     * Sets the value of the name property.
      * 
      * @param value
      *     allowed object is
-     *     {@link Address }
+     *     {@link String }
      *     
      */
-    public void setShipTo(Address value) {
-        this.shipTo = value;
+    public void setName(String value) {
+        this.name = value;
     }
 
     /**
-     * Gets the value of the items property.
+     * Gets the value of the value property.
      * 
-     * @return
-     *     possible object is
-     *     {@link Items }
-     *     
      */
-    public Items getItems() {
-        return items;
+    public int getValue() {
+        return value;
     }
 
     /**
-     * Sets the value of the items property.
+     * Sets the value of the value property.
      * 
-     * @param value
-     *     allowed object is
-     *     {@link Items }
-     *     
      */
-    public void setItems(Items value) {
-        this.items = value;
+    public void setValue(int value) {
+        this.value = value;
     }
 
 }
