@@ -63,7 +63,7 @@
         <!-- provided by the runner project through the junit-bom import -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
+            <artifactId>junit-jupiter-api</artifactId>
             <version>${junit.version}</version>
             <scope>provided</scope>
         </dependency>

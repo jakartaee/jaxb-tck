@@ -48,16 +48,10 @@
             <version>${xml.bind-api.version}</version>
             <scope>provided</scope>
         </dependency>
-        <dependency>
-            <groupId>jakarta.activation</groupId>
-            <artifactId>jakarta.activation-api</artifactId>
-            <version>${activation-api.version}</version>
-            <scope>provided</scope>
-        </dependency>
         <!-- provided by the runner project through the junit-bom import -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
+            <artifactId>junit-jupiter-api</artifactId>
             <version>${junit.version}</version>
             <scope>provided</scope>
         </dependency>
