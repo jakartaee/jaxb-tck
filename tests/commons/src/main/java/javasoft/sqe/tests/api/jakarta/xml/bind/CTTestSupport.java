@@ -62,7 +62,7 @@ import static org.junit.jupiter.api.Assertions.fail;
  * {@code MultiTestExt} and {@code SchemaLoader}. Instead of harness arguments
  * ({@code -TestURL}, {@code -package}, {@code -schema}) it uses the test class itself:
  * <ul>
- *   <li>the JAXB context path is the package of the test class,</li>
+ *   <li>the JAXB context path is the subpackage {@code binding} of the package of the test class,</li>
  *   <li>documents and schemas are classpath resources next to the test class.</li>
  * </ul>
  */
@@ -103,9 +103,12 @@ public abstract class CTTestSupport {
         schema = schemaSources.length == 0 ? null : loadSchema(schemaSources);
     }
 
-    /** Context for the package of the test class (was {@code -package $package}). */
+    /**
+     * Context for the binding classes of the test: the subpackage {@code binding} of the package
+     * of the test class (was {@code -package $package}).
+     */
     public JAXBContext getJAXBContext() throws JAXBException {
-        return JAXBContext.newInstance(getClass().getPackageName(),
+        return JAXBContext.newInstance(getClass().getPackageName() + ".binding",
                 Thread.currentThread().getContextClassLoader());
     }
 

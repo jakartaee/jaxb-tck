@@ -15,9 +15,11 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.Unmarshaller;
+package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.Unmarshaller.ObjectFactory;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding.ChildType;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding.ObjectFactory;
+import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding.RootType;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -27,7 +29,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
- * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.Unmarshaller package. 
+ * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector package. 
  * <p>An ObjectFactory allows you to programatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
@@ -41,22 +43,38 @@ import javax.xml.namespace.QName;
 @XmlRegistry
 public class ObjectFactory {
 
-    private final static QName _Unmarshal1_QNAME = new QName("NS1", "unmarshal-1");
+    private final static QName _Root_QNAME = new QName("jck-jaxb-test/Introspector", "root");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.Unmarshaller
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector
      * 
      */
     public ObjectFactory() {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link Long }{@code >}}
+     * Create an instance of {@link ChildType }
      * 
      */
-    @XmlElementDecl(namespace = "NS1", name = "unmarshal-1")
-    public JAXBElement<Long> createUnmarshal1(Long value) {
-        return new JAXBElement<Long>(_Unmarshal1_QNAME, Long.class, null, value);
+    public ChildType createChildType() {
+        return new ChildType();
+    }
+
+    /**
+     * Create an instance of {@link RootType }
+     * 
+     */
+    public RootType createRootType() {
+        return new RootType();
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RootType }{@code >}}
+     * 
+     */
+    @XmlElementDecl(namespace = "jck-jaxb-test/Introspector", name = "root")
+    public JAXBElement<RootType> createRoot(RootType value) {
+        return new JAXBElement<RootType>(_Root_QNAME, RootType.class, null, value);
     }
 
 }

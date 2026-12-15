@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
+package javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Address;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.Items;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.List;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.PurchaseOrder;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.Address;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.Items;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.List;
+import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.PurchaseOrder;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;

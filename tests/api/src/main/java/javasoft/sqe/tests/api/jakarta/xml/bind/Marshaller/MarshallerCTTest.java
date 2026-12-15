@@ -47,6 +47,8 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import javasoft.sqe.tests.api.jakarta.xml.bind.Marshaller.binding.*;
+
 /**
  * Providers Marshaller implementation tests. (content tree test)
  *

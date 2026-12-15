@@ -15,9 +15,9 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext;
+package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBSource.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.ObjectFactory;
+import javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBSource.binding.ObjectFactory;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -27,7 +27,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
- * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext package. 
+ * generated in the javasoft.sqe.tests.bind.enumeration_1_source package. 
  * <p>An ObjectFactory allows you to programatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
@@ -41,22 +41,22 @@ import javax.xml.namespace.QName;
 @XmlRegistry
 public class ObjectFactory {
 
-    private final static QName _Root_QNAME = new QName("api/JAXBContext", "root");
+    private final static QName _Enumeration1Source_QNAME = new QName("enumeration-1-NS", "enumeration-1-source");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.bind.enumeration_1_source
      * 
      */
     public ObjectFactory() {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link String }{@code >}}
+     * Create an instance of {@link JAXBElement }{@code <}{@link Long }{@code >}}
      * 
      */
-    @XmlElementDecl(namespace = "api/JAXBContext", name = "root")
-    public JAXBElement<String> createRoot(String value) {
-        return new JAXBElement<String>(_Root_QNAME, String.class, null, value);
+    @XmlElementDecl(namespace = "enumeration-1-NS", name = "enumeration-1-source")
+    public JAXBElement<Long> createEnumeration1Source(Long value) {
+        return new JAXBElement<Long>(_Enumeration1Source_QNAME, Long.class, null, value);
     }
 
 }

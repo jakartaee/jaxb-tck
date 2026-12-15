@@ -15,9 +15,9 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult;
+package javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshallerHandler.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult.ObjectFactory;
+import javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshallerHandler.binding.ObjectFactory;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -27,7 +27,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
- * generated in the javasoft.sqe.tests.bind.enumeration_1_result package. 
+ * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshallerHandler package. 
  * <p>An ObjectFactory allows you to programatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
@@ -41,22 +41,22 @@ import javax.xml.namespace.QName;
 @XmlRegistry
 public class ObjectFactory {
 
-    private final static QName _Enumeration1Result_QNAME = new QName("enumeration-1-NS", "enumeration-1-result");
+    private final static QName _Root_QNAME = new QName("api/UnmarshallerHandler", "root");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.bind.enumeration_1_result
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshallerHandler
      * 
      */
     public ObjectFactory() {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link Long }{@code >}}
+     * Create an instance of {@link JAXBElement }{@code <}{@link String }{@code >}}
      * 
      */
-    @XmlElementDecl(namespace = "enumeration-1-NS", name = "enumeration-1-result")
-    public JAXBElement<Long> createEnumeration1Result(Long value) {
-        return new JAXBElement<Long>(_Enumeration1Result_QNAME, Long.class, null, value);
+    @XmlElementDecl(namespace = "api/UnmarshallerHandler", name = "root")
+    public JAXBElement<String> createRoot(String value) {
+        return new JAXBElement<String>(_Root_QNAME, String.class, null, value);
     }
 
 }
