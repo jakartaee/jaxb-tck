@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
     Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
 
     This program and the accompanying materials are made available under the
@@ -23,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets._int.int_maxinclusive001.FooType</class> 
+  <class>javasoft.sqe.tests.datatypes.facets.int_.int_maxinclusive001.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets._int.int_maxinclusive001.FooType"> 
+  <object class="javasoft.sqe.tests.datatypes.facets.int_.int_maxinclusive001.FooType"> 
    <void property="foo"> 
     <int>1</int> 
    </void> 

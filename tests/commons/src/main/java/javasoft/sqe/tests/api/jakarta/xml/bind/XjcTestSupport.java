@@ -35,7 +35,9 @@ import java.net.URL;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import org.junit.jupiter.api.AfterAll;
 
@@ -68,13 +70,16 @@ public abstract class XjcTestSupport extends CTTestSupport {
         "java.lang.Thread", "java.lang.Enum", "org.xml.sax"
     };
 
-    /** Result for the schema of the test class, or the problem; each test class runs in its own JVM or after cleanUp. */
-    private static SchemaCompilation compilation;
-    private static Exception problem;
+    /** The result for a schema, or the problem. */
+    private record Compiled(SchemaCompilation compilation, Exception problem) {
+    }
+
+    /** The results for the schemas of the test class; each test class runs in its own JVM or after cleanUp. */
+    private static final Map<List<String>, Compiled> COMPILED = new HashMap<>();
 
     // also read by SignatureGenerator
     final String packageName;
-    final String schemaName;
+    final List<String> schemaNames;
 
     /**
      * @param packageName package of the generated classes
@@ -84,16 +89,24 @@ public abstract class XjcTestSupport extends CTTestSupport {
     protected XjcTestSupport(String packageName, String schema, String... validationSchemas) {
         super(validationSchemas);
         this.packageName = packageName;
-        this.schemaName = schema;
+        this.schemaNames = List.of(schema);
+    }
+
+    /** For {@link MultiSchemaTestSupport}: the schemas are compiled together, and all files are next to a class. */
+    XjcTestSupport(Class<?> location, String packageName, List<String> schemas, String... validationSchemas) {
+        super(location, validationSchemas);
+        this.packageName = packageName;
+        this.schemaNames = schemas;
     }
 
     @AfterAll
     static void cleanUp() throws IOException {
-        SchemaCompilation c = compilation;
-        compilation = null;
-        problem = null;
-        if (c != null) {
-            c.close();
+        List<Compiled> all = List.copyOf(COMPILED.values());
+        COMPILED.clear();
+        for (Compiled c : all) {
+            if (c.compilation != null) {
+                c.compilation.close();
+            }
         }
     }
 
@@ -103,18 +116,19 @@ public abstract class XjcTestSupport extends CTTestSupport {
 
     /** Compiles the schema. A tool that can't be started is an error, never a "failed" result. */
     private SchemaCompilation compile() {
-        if (compilation == null && problem == null) {
+        Compiled c = COMPILED.computeIfAbsent(schemaNames, names -> {
             try {
-                compilation = new SchemaCompilation(path(getDocumentURL(schemaName)), packageName);
+                List<Path> schemas = names.stream().map(name -> path(getDocumentURL(name))).toList();
+                return new Compiled(new SchemaCompilation(schemas, packageName), null);
             } catch (Exception e) {
-                problem = e;
+                return new Compiled(null, e);
             }
+        });
+        if (c.problem != null) {
+            throw new IllegalStateException(c.problem.getMessage(), c.problem);
         }
-        if (problem != null) {
-            throw new IllegalStateException(problem.getMessage(), problem);
-        }
-        ref.println(compilation.output);
-        return compilation;
+        ref.println(c.compilation.output);
+        return c.compilation;
     }
 
     private SchemaCompilation compileSuccessfully() {
@@ -184,6 +198,11 @@ public abstract class XjcTestSupport extends CTTestSupport {
         if (!(Boolean) type.getMethod("isPassed").invoke(test)) {
             throw new AssertionFailedError("The generated API differs from " + signatureFile + "\n" + log);
         }
+    }
+
+    /** Checks that the schema can be compiled. */
+    void assertCompiles() {
+        compileSuccessfully();
     }
 
     /**
@@ -265,7 +284,7 @@ public abstract class XjcTestSupport extends CTTestSupport {
                 }
                 Object tree = unmarshal(jc, url, new ErrorCollector());
                 try (InputStream golden = getDocumentURL(content).openStream()) {
-                    String difference = Comparator.compare(golden, tree, compilation.loader());
+                    String difference = Comparator.compare(golden, tree, generatedClassLoader());
                     if (difference != null) {
                         throw new AssertionFailedError("The content comparison failed: " + difference);
                     }

@@ -19,6 +19,8 @@ package javasoft.sqe.tests.api.jakarta.xml.bind;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.PrintStream;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -68,10 +70,26 @@ final class ToolLauncher {
     private static Result runCommand(String tool, List<String> args) throws IOException, InterruptedException {
         List<String> command = new ArrayList<>(Arrays.asList(tool.split("\\s+")));
         command.addAll(args);
-        Process process = new ProcessBuilder(command).redirectErrorStream(true).start();
-        process.getOutputStream().close();
-        String output = new String(process.getInputStream().readAllBytes());
-        int rc = process.waitFor();
+        // into a file: waiting for the process ends when the test times out (interrupt), reading its output doesn't
+        Path log = Files.createTempFile("jaxb-tck-tool-", ".log");
+        int rc;
+        String output;
+        try {
+            Process process = new ProcessBuilder(command).redirectErrorStream(true).redirectOutput(log.toFile()).start();
+            try {
+                process.getOutputStream().close();
+                rc = process.waitFor();
+            } finally {
+                if (process.isAlive()) {
+                    // the command is usually a script: the tool itself is its child
+                    process.descendants().forEach(ProcessHandle::destroyForcibly);
+                    process.destroyForcibly();
+                }
+            }
+            output = new String(Files.readAllBytes(log));
+        } finally {
+            Files.deleteIfExists(log);
+        }
         if (rc == 126 || rc == 127) {
             throw new IllegalStateException("Cannot start " + command + " (exit code " + rc + "): " + output);
         }

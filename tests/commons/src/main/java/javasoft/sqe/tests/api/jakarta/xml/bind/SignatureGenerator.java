@@ -22,6 +22,7 @@ import java.io.File;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.io.StringWriter;
+import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -31,6 +32,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.TreeMap;
 import java.util.TreeSet;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
@@ -50,6 +52,10 @@ import org.junit.jupiter.api.Tag;
  * {@code negative}, test classes on the exclude list and tests that extend
  * {@link GeneratedCodeTestSupport} (they don't check a signature) are skipped, and a schema without
  * generated classes gets no signature file. Any other problem is an error.
+ *
+ * <p>A test class for many schemas ({@link MultiSchemaTestSupport}) has the tag {@code signature} on each method
+ * that checks a signature. These methods are called to get their schemas; test methods on the exclude list are
+ * skipped.
  *
  * <p>Not used by the tests. The options can be in any order; all except {@code --excludes} are required:
  * <dl>
@@ -172,10 +178,13 @@ public final class SignatureGenerator {
         System.out.println("Exclude list:    " + (generator.excludeList != null ? generator.excludeList
                 : "none (no " + EXCLUDES + " option), no test is excluded"));
         int count = 0;
-        for (Class<? extends XjcTestSupport> test : generator.findTests()) {
+        for (Class<? extends XjcTestSupport> test : generator.findTests(XjcTestSupport.class)) {
             if (generator.generate(test)) {
                 count++;
             }
+        }
+        for (Class<? extends MultiSchemaTestSupport> test : generator.findTests(MultiSchemaTestSupport.class)) {
+            count += generator.generateAll(test);
         }
         if (count == 0) {
             throw new IllegalStateException("No signature file was generated for the tests in " + generator.testClasses);
@@ -183,7 +192,7 @@ public final class SignatureGenerator {
         System.out.println("Generated " + count + " signature files");
     }
 
-    private List<Class<? extends XjcTestSupport>> findTests() throws IOException, ClassNotFoundException {
+    private <T> List<Class<? extends T>> findTests(Class<T> base) throws IOException, ClassNotFoundException {
         List<String> names;
         try (Stream<Path> files = Files.walk(testClasses)) {
             names = files.map(f -> testClasses.relativize(f).toString())
@@ -191,14 +200,14 @@ public final class SignatureGenerator {
                     .map(f -> f.substring(0, f.length() - ".class".length()).replace(File.separatorChar, '.'))
                     .sorted().collect(Collectors.toList());
         }
-        List<Class<? extends XjcTestSupport>> tests = new ArrayList<>();
+        List<Class<? extends T>> tests = new ArrayList<>();
         for (String name : names) {
             Class<?> type = Class.forName(name, false, SignatureGenerator.class.getClassLoader());
             boolean skipped = Arrays.stream(type.getAnnotationsByType(Tag.class))
                     .anyMatch(tag -> tag.value().equals("negative")) || excludes.contains(name);
-            if (XjcTestSupport.class.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped
+            if (base.isAssignableFrom(type) && !Modifier.isAbstract(type.getModifiers()) && !skipped
                     && !GeneratedCodeTestSupport.class.isAssignableFrom(type)) {
-                tests.add(type.asSubclass(XjcTestSupport.class));
+                tests.add(type.asSubclass(base));
             }
         }
         return tests;
@@ -207,28 +216,57 @@ public final class SignatureGenerator {
     /** Returns {@code false} if there is nothing to record. */
     private boolean generate(Class<? extends XjcTestSupport> type) throws Exception {
         XjcTestSupport test = type.getDeclaredConstructor().newInstance();
+        return generate(type, type.getName(), test.packageName, test.schemaNames);
+    }
+
+    /** Returns the number of signature files. Several tests can use the same schema. */
+    private int generateAll(Class<? extends MultiSchemaTestSupport> type) throws Exception {
+        Map<String, List<String>> schemas = new TreeMap<>();
+        MultiSchemaTestSupport test = type.getDeclaredConstructor().newInstance();
+        test.signatureRecorder = schemas::put;
+        for (Method m : type.getMethods()) {
+            if (Arrays.stream(m.getAnnotationsByType(Tag.class)).anyMatch(tag -> tag.value().equals("signature"))
+                    && !excludes.contains(type.getName() + "#" + m.getName())) {
+                m.invoke(test);
+            }
+        }
+        for (Map.Entry<String, List<String>> e : schemas.entrySet()) {
+            if (!generate(type, e.getKey(), e.getKey(), e.getValue())) {
+                throw new IllegalStateException(type.getName() + ": no classes generated from " + e.getValue());
+            }
+        }
+        return schemas.size();
+    }
+
+    /** Name of the signature file for a schema. */
+    static String fileName(String schema) {
+        return schema.replaceFirst("(\\.bind)?\\.xsd$", "") + ".sig";
+    }
+
+    private boolean generate(Class<?> type, String workName, String packageName, List<String> schemaNames)
+            throws Exception {
         String packagePath = type.getPackageName().replace('.', '/');
-        Path schema = testClasses.resolve(packagePath).resolve(test.schemaName);
-        Path dir = work.resolve(type.getName());
+        List<Path> schemas = schemaNames.stream()
+                .map(name -> testClasses.resolve(packagePath).resolve(name)).toList();
+        Path dir = work.resolve(workName);
         if (Files.exists(dir)) {
             SchemaCompilation.delete(dir);
         }
         Files.createDirectories(dir);
-        try (SchemaCompilation c = new SchemaCompilation(schema, test.packageName, dir)) {
+        try (SchemaCompilation c = new SchemaCompilation(schemas, packageName, dir)) {
             if (c.generated && c.sources.isEmpty()) {
                 return false;
             }
             if (!c.compiled) {
-                throw new IllegalStateException(type.getName() + ": cannot compile " + schema + "\n" + c.output);
+                throw new IllegalStateException(type.getName() + ": cannot compile " + schemas + "\n" + c.output);
             }
             Set<String> packages = packages(dir);
-            if (!packages.equals(Set.of(test.packageName))) {
-                throw new IllegalStateException(type.getName() + ": the classes generated from " + schema
-                        + " are in " + packages + ", expected " + test.packageName);
+            if (!packages.equals(Set.of(packageName))) {
+                throw new IllegalStateException(type.getName() + ": the classes generated from " + schemas
+                        + " are in " + packages + ", expected " + packageName);
             }
-            String name = test.schemaName.replaceFirst("(\\.bind)?\\.xsd$", "") + ".sig";
             Path target = Files.createDirectories(sigDest.resolve(packagePath));
-            record(target.resolve(name), test.packageName, dir);
+            record(target.resolve(fileName(schemaNames.get(0))), packageName, dir);
             return true;
         }
     }

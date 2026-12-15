@@ -31,12 +31,15 @@ import java.io.UncheckedIOException;
 import java.io.PrintWriter;
 import java.io.Writer;
 import java.net.URL;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import javax.xml.XMLConstants;
 import javax.xml.transform.Source;
@@ -79,10 +82,19 @@ public abstract class CTTestSupport {
 
     private final Writer out = Writer.nullWriter();
 
+    /** The documents and schemas are next to this class. */
+    private final Class<?> location;
+
     /**
      * @param schemaNames names of the schema resources, relative to the test class
      */
     protected CTTestSupport(String... schemaNames) {
+        this(null, schemaNames);
+    }
+
+    /** @param location class next to the documents and schemas; {@code null} for the test class itself */
+    CTTestSupport(Class<?> location, String... schemaNames) {
+        this.location = location == null ? getClass() : location;
         List<Source> sources = new ArrayList<>();
         for (String name : schemaNames) {
             sources.add(new StreamSource(getDocumentURL(name).toExternalForm()));
@@ -102,18 +114,19 @@ public abstract class CTTestSupport {
      *
      * <p>The legacy tests read their documents from the file system, so a resource
      * that is inside a jar is first extracted into a temporary directory and the
-     * URL of the extracted file is returned.
+     * URL of the extracted file is returned. The schemas that it refers to are
+     * extracted too.
      */
     public URL getDocumentURL(String docName) {
-        URL url = getClass().getResource(docName);
+        URL url = location.getResource(docName);
         if (url == null) {
-            fail("Missing test resource " + docName + " next to " + getClass().getName());
+            fail("Missing test resource " + docName + " next to " + location.getName());
         }
         if ("file".equals(url.getProtocol())) {
             return url;
         }
         try {
-            Path dir = EXTRACTED.computeIfAbsent(getClass().getPackageName(), CTTestSupport::createTempDir);
+            Path dir = EXTRACTED.computeIfAbsent(location.getPackageName(), CTTestSupport::createTempDir);
             Path file = dir.resolve(docName);
             if (!Files.exists(file)) {
                 Files.createDirectories(file.getParent());
@@ -121,10 +134,30 @@ public abstract class CTTestSupport {
                     Files.copy(in, file);
                 }
                 file.toFile().deleteOnExit();
+                extractReferences(file);
             }
             return file.toUri().toURL();
         } catch (IOException e) {
             return fail("Cannot extract test resource " + docName, e);
+        }
+    }
+
+    /** Schemas that a schema includes, imports or redefines, and the DTD or schema of a document. */
+    private static final Pattern REFERENCE =
+            Pattern.compile("(?:schemaLocation|SYSTEM)\\s*=?\\s*[\"']([^\"']+)[\"']", Pattern.CASE_INSENSITIVE);
+
+    /** A reference to a file that doesn't exist is left to the test: it can be what the test is about. */
+    private void extractReferences(Path file) throws IOException {
+        if (file.toString().endsWith(".sig") || file.toString().endsWith(".jbx")) {
+            return;
+        }
+        Matcher m = REFERENCE.matcher(Files.readString(file, StandardCharsets.ISO_8859_1));
+        while (m.find()) {
+            for (String name : m.group(1).trim().split("\\s+")) {
+                if (name.matches("[\\w.+-]+") && location.getResource(name) != null) {
+                    getDocumentURL(name);
+                }
+            }
         }
     }
 

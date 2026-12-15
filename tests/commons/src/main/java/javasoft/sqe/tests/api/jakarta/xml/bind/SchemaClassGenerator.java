@@ -237,7 +237,7 @@ public final class SchemaClassGenerator {
         }
         for (Map.Entry<String, Path> e : schemas.entrySet()) {
             Path dir = Files.createDirectories(work.resolve(e.getKey()));
-            try (SchemaCompilation c = new SchemaCompilation(e.getValue(), e.getKey(), dir)) {
+            try (SchemaCompilation c = new SchemaCompilation(List.of(e.getValue()), e.getKey(), dir)) {
                 if (!c.compiled) {
                     throw new IllegalStateException("Cannot compile " + e.getValue() + "\n" + c.output);
                 }

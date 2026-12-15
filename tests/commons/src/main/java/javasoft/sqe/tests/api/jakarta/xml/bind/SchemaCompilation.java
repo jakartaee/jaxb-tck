@@ -33,8 +33,8 @@ import javax.tools.StandardJavaFileManager;
 import javax.tools.ToolProvider;
 
 /**
- * Compiles one schema: the schema compiler (xjc) generates Java sources, and the JDK's compiler
- * compiles them into the same directory.
+ * Compiles the schema of a test, usually one file: the schema compiler (xjc) generates Java sources, and the
+ * JDK's compiler compiles them into the same directory.
  */
 class SchemaCompilation implements AutoCloseable {
 
@@ -56,29 +56,29 @@ class SchemaCompilation implements AutoCloseable {
     private GeneratedClassLoader loader;
 
     /**
-     * Compiles the schema in a temporary directory, which is deleted by {@link #close()}.
+     * Compiles the schemas in a temporary directory, which is deleted by {@link #close()}.
      * Throws an exception if one of the compilers can't be started.
      */
-    SchemaCompilation(Path schema, String packageName) throws IOException, InterruptedException {
-        this(schema, packageName, Files.createTempDirectory("jaxb-tck-xjc-"), true);
+    SchemaCompilation(List<Path> schemas, String packageName) throws IOException, InterruptedException {
+        this(schemas, packageName, Files.createTempDirectory("jaxb-tck-xjc-"), true);
     }
 
-    /** Compiles the schema in an existing, empty directory, which is kept. */
-    SchemaCompilation(Path schema, String packageName, Path directory) throws IOException, InterruptedException {
-        this(schema, packageName, directory, false);
+    /** Compiles the schemas in an existing, empty directory, which is kept. */
+    SchemaCompilation(List<Path> schemas, String packageName, Path directory) throws IOException, InterruptedException {
+        this(schemas, packageName, directory, false);
     }
 
-    private SchemaCompilation(Path schema, String packageName, Path directory, boolean temporary)
+    private SchemaCompilation(List<Path> schemas, String packageName, Path directory, boolean temporary)
             throws IOException, InterruptedException {
         this.dir = directory;
         this.temporary = temporary;
         if (temporary) {
             dir.toFile().deleteOnExit();      // if a compiler can't be started; otherwise see close()
         }
+        String[] names = schemas.stream().map(Path::toString).toArray(String[]::new);
         ToolLauncher.Result xjc = ToolLauncher.run(XJC_PROPERTY, "",
-                List.of("-p", packageName, "-d", dir.toString(), schema.toString()),
-                (tool, out, err) -> ((SchemaCompilerTool) tool).compile(new String[] {schema.toString()},
-                        packageName, dir.toFile(), out, err));
+                Stream.concat(Stream.of("-p", packageName, "-d", dir.toString()), Stream.of(names)).toList(),
+                (tool, out, err) -> ((SchemaCompilerTool) tool).compile(names, packageName, dir.toFile(), out, err));
         generated = xjc.rc == 0;
         try (Stream<Path> files = Files.walk(dir)) {
             sources = files.filter(p -> p.toString().endsWith(".java")).sorted().collect(Collectors.toList());

@@ -1,54 +1,892 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE TestGroup SYSTEM "testgenspec.dtd">
-<TestGroup ID="atomic-base64Binary-enumeration-1">
-    <TestGroupDocumentation>
-        <Title><![CDATA[atomic-base64Binary-enumeration-1]]></Title>
-        <Description><![CDATA[
-        <p>
-                    
-        Type atomic/base64Binary is restricted by facet enumeration.
-      
-        </p>
-                    
-        
-        <p>
-          <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#base64Binary">
-            http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#base64Binary
-          </a>
-        </p>
-    
-        
-        <p>
-          <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">
-            http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration
-          </a>
-        </p>
-    ]]></Description>
-    </TestGroupDocumentation>
-    <TestGroupAttributes>
-        <AttrElem Name="scInfo">@(#)atomic-base64Binary-enumeration-1.test.xml	1.2 08/01/24</AttrElem>
-        <AttrElem Name="testType">JAXBXMLSchemaTest</AttrElem>
-        <TargetSpec Version="1.0-" ID="XMLSchema"/>
-    </TestGroupAttributes>
-    <CodeSet>
-        <Dependency>
-            <Lib>jaxb.test</Lib>
-        </Dependency>
-        <ExternalSupportClass SourceName="../NISTSchema-SV-IV-atomic-base64Binary-enumeration-2.xsd"/>
-        <ExternalData Type="iodata" SourceName="atomic-base64Binary-enumeration-1.sig"/>
-    </CodeSet>
-    <TestCase ID="atomic-base64Binary-enumeration-1">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-    </TestCase>
-    <TestCase ID="NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1">
-        <TestCaseAttributes>
-            <AttrElem Name="validity">1</AttrElem>
-        </TestCaseAttributes>
-        <CodeSet>
-            <ExternalData Type="iodata" SourceName="../NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1.xml"/>
-            <ExternalData Type="iodata" SourceName="atomic-base64binary-enumeration-1-NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1.jbx"/>
-        </CodeSet>
-    </TestCase>
-</TestGroup>
+/*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ *
+ * This program and the accompanying materials are made available under the
+ * terms of the Eclipse Public License v. 2.0, which is available at
+ * http://www.eclipse.org/legal/epl-2.0.
+ *
+ * This Source Code may also be made available under the following Secondary
+ * Licenses when the conditions for such availability set forth in the
+ * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+ * version 2 with the GNU Classpath Exception, which is available at
+ * https://www.gnu.org/software/classpath/license.html.
+ *
+ * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+ */
+
+package javasoft.sqe.tests.xml_schema.nistData.atomic.base64Binary.Schema_Instance;
+
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+
+/**
+ * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/nistData/atomic/base64Binary/Schema+Instance/jaxb}.
+ *
+ * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#base64Binary">base64Binary</a>
+ */
+public class Base64Binary_Schema_InstanceTest extends MultiSchemaTestSupport {
+
+    public Base64Binary_Schema_InstanceTest() {
+        super("javasoft.sqe.tests.atomic.base64binary.schema_instance");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet enumeration.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">rf-enumeration</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-enumeration-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-enumeration-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-enumeration-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-1-1.xml", "atomic-base64binary-enumeration-NISTXML-SV-IV-atomic-base64Binary-enumeration-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_enumeration_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-enumeration-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-1-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet enumeration.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">rf-enumeration</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_1() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-enumeration-2.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_1_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-enumeration-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1.xml", "atomic-base64binary-enumeration-1-NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_enumeration_1_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-enumeration-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-2-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet enumeration.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">rf-enumeration</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_2() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-enumeration-3.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-enumeration-3-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_2_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-enumeration-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-3-1.xml", "atomic-base64binary-enumeration-2-NISTXML-SV-IV-atomic-base64Binary-enumeration-3-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_enumeration_2_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-enumeration-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-3-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet enumeration.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">rf-enumeration</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_3() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-enumeration-4.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-enumeration-4-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_3_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-enumeration-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-4-1.xml", "atomic-base64binary-enumeration-3-NISTXML-SV-IV-atomic-base64Binary-enumeration-4-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_enumeration_3_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-enumeration-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-4-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet enumeration.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-enumeration">rf-enumeration</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_4() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-enumeration-5.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-enumeration-5-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_enumeration_4_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-enumeration-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-5-1.xml", "atomic-base64binary-enumeration-4-NISTXML-SV-IV-atomic-base64Binary-enumeration-5-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_enumeration_4_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-enumeration-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-enumeration-5-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet length with value 1.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-length">rf-length</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-length-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-length-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-length-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-1-1.xml", "atomic-base64binary-length-NISTXML-SV-IV-atomic-base64Binary-length-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_length_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-length-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-1-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet length with value 1.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-length">rf-length</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_1() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-length-2.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-length-2-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_1_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-length-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-2-1.xml", "atomic-base64binary-length-1-NISTXML-SV-IV-atomic-base64Binary-length-2-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_length_1_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-length-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-2-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet length with value 31.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-length">rf-length</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_2() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-length-3.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-length-3-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_2_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-length-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-3-1.xml", "atomic-base64binary-length-2-NISTXML-SV-IV-atomic-base64Binary-length-3-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_length_2_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-length-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-3-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet length with value 47.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-length">rf-length</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_3() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-length-4.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-length-4-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_3_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-length-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-4-1.xml", "atomic-base64binary-length-3-NISTXML-SV-IV-atomic-base64Binary-length-4-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_length_3_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-length-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-4-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet length with value 74.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-length">rf-length</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_4() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-length-5.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-length-5-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_length_4_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-length-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-5-1.xml", "atomic-base64binary-length-4-NISTXML-SV-IV-atomic-base64Binary-length-5-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_length_4_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-length-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-length-5-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet maxLength with value 1.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-maxLength">rf-maxLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-maxLength-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-maxLength-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-maxLength-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-1-1.xml", "atomic-base64binary-maxlength-NISTXML-SV-IV-atomic-base64Binary-maxLength-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_maxLength_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-maxLength-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-1-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet maxLength with value 45.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-maxLength">rf-maxLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_1() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-maxLength-2.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-maxLength-2-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_1_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-maxLength-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-2-1.xml", "atomic-base64binary-maxlength-1-NISTXML-SV-IV-atomic-base64Binary-maxLength-2-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_maxLength_1_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-maxLength-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-2-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet maxLength with value 54.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-maxLength">rf-maxLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_2() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-maxLength-3.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-maxLength-3-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_2_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-maxLength-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-3-1.xml", "atomic-base64binary-maxlength-2-NISTXML-SV-IV-atomic-base64Binary-maxLength-3-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_maxLength_2_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-maxLength-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-3-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet maxLength with value 61.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-maxLength">rf-maxLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_3() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-maxLength-4.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-maxLength-4-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_3_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-maxLength-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-4-1.xml", "atomic-base64binary-maxlength-3-NISTXML-SV-IV-atomic-base64Binary-maxLength-4-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_maxLength_3_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-maxLength-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-4-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet maxLength with value 74.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-maxLength">rf-maxLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_4() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-maxLength-5.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-maxLength-5-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_maxLength_4_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-maxLength-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-5-1.xml", "atomic-base64binary-maxlength-4-NISTXML-SV-IV-atomic-base64Binary-maxLength-5-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_maxLength_4_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-maxLength-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-maxLength-5-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet minLength with value 1.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-minLength">rf-minLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-minLength-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-minLength-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-minLength-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-1-1.xml", "atomic-base64binary-minlength-NISTXML-SV-IV-atomic-base64Binary-minLength-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_minLength_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-minLength-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-1-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet minLength with value 27.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-minLength">rf-minLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_1() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-minLength-2.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-minLength-2-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_1_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-minLength-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-2-1.xml", "atomic-base64binary-minlength-1-NISTXML-SV-IV-atomic-base64Binary-minLength-2-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_minLength_1_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-minLength-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-2-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet minLength with value 14.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-minLength">rf-minLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_2() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-minLength-3.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-minLength-3-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_2_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-minLength-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-3-1.xml", "atomic-base64binary-minlength-2-NISTXML-SV-IV-atomic-base64Binary-minLength-3-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_minLength_2_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-minLength-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-3-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet minLength with value 11.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-minLength">rf-minLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_3() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-minLength-4.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-minLength-4-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_3_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-minLength-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-4-1.xml", "atomic-base64binary-minlength-3-NISTXML-SV-IV-atomic-base64Binary-minLength-4-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_minLength_3_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-minLength-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-4-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet minLength with value 74.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-minLength">rf-minLength</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_4() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-minLength-5.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-minLength-5-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_minLength_4_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-minLength-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-5-1.xml", "atomic-base64binary-minlength-4-NISTXML-SV-IV-atomic-base64Binary-minLength-5-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_minLength_4_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-minLength-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-minLength-5-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet pattern with value [a-zA-Z0-9+/]{20}.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-pattern">rf-pattern</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-pattern-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-pattern-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-pattern-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-1-1.xml", "atomic-base64binary-pattern-NISTXML-SV-IV-atomic-base64Binary-pattern-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_pattern_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-pattern-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-1-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet pattern with value [a-zA-Z0-9+/]{68}.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-pattern">rf-pattern</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_1() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-pattern-2.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-pattern-2-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_1_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-pattern-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-2-1.xml", "atomic-base64binary-pattern-1-NISTXML-SV-IV-atomic-base64Binary-pattern-2-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_pattern_1_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-pattern-2.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-2-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet pattern with value [a-zA-Z0-9+/]{64}.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-pattern">rf-pattern</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_2() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-pattern-3.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-pattern-3-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_2_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-pattern-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-3-1.xml", "atomic-base64binary-pattern-2-NISTXML-SV-IV-atomic-base64Binary-pattern-3-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_pattern_2_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-pattern-3.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-3-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet pattern with value [a-zA-Z0-9+/]{24}.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-pattern">rf-pattern</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_3() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-pattern-4.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-pattern-4-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_3_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-pattern-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-4-1.xml", "atomic-base64binary-pattern-3-NISTXML-SV-IV-atomic-base64Binary-pattern-4-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_pattern_3_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-pattern-4.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-4-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet pattern with value [a-zA-Z0-9+/]{60}.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-pattern">rf-pattern</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_4() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-pattern-5.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-pattern-5-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_pattern_4_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-pattern-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-5-1.xml", "atomic-base64binary-pattern-4-NISTXML-SV-IV-atomic-base64Binary-pattern-5-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_pattern_4_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-pattern-5.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-pattern-5-1.xml");
+    }
+
+    /**
+     * Type atomic/base64Binary is restricted by facet whiteSpace with value collapse.
+     *
+     *
+     * @see <a href="http://www.w3.org/XML/Group/2002/09/xmlschema-2/datatypes-with-errata.html#rf-whiteSpace">rf-whiteSpace</a>
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_whiteSpace() {
+        assertCompiles("NISTSchema-SV-IV-atomic-base64Binary-whiteSpace-1.xsd");
+    }
+
+    /**
+     * Legacy test case: NISTXML-SV-IV-atomic-base64Binary-whiteSpace-1-1
+     */
+    @Test
+    @Tag("positive")
+    public void atomic_base64Binary_whiteSpace_document() throws Exception {
+        validDocument("NISTSchema-SV-IV-atomic-base64Binary-whiteSpace-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-whiteSpace-1-1.xml", "atomic-base64binary-whitespace-NISTXML-SV-IV-atomic-base64Binary-whiteSpace-1-1.jbx");
+    }
+
+    /**
+     * Unmarshals and marshals the document with the schema set.
+     */
+    @Test
+    @Tag("positive")
+    @Tag("optional-validation")
+    public void atomic_base64Binary_whiteSpace_validationCheck() throws Exception {
+        validationCheck("NISTSchema-SV-IV-atomic-base64Binary-whiteSpace-1.xsd",
+                "NISTXML-SV-IV-atomic-base64Binary-whiteSpace-1-1.xml");
+    }
+}
