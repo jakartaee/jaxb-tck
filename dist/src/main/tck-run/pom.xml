@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
+
+    This program and the accompanying materials are made available under the
+    terms of the Eclipse Public License v. 2.0, which is available at
+    http://www.eclipse.org/legal/epl-2.0.
+
+    This Source Code may also be made available under the following Secondary
+    Licenses when the conditions for such availability set forth in the
+    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+    version 2 with the GNU Classpath Exception, which is available at
+    https://www.gnu.org/software/classpath/license.html.
+
+    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>jakarta.xml.bind</groupId>
+    <artifactId>jakarta.xml.bind-tck-impl</artifactId>
+    <version>4.1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>tck-tests-api</module>
+        <module>tck-tests-java2schema</module>
+        <module>tck-tests-schema2java</module>
+        <module>tck-tests-schema_bind</module>
+        <module>tck-tests-xmlschema</module>
+    </modules>
+
+    <properties>
+
+        <!-- Vendor Implementation (VI) -->
+        <xml.bind-api.groupId>jakarta.xml.bind</xml.bind-api.groupId>
+        <xml.bind-api.artifactId>jakarta.xml.bind-api</xml.bind-api.artifactId>
+        <xml.bind-api.version>4.1.0-M2</xml.bind-api.version>
+
+        <!-- Compatible Implementation (CI) -->
+        <xml.bind-impl.groupId>com.sun.xml.bind</xml.bind-impl.groupId>
+        <xml.bind-impl.artifactId>jaxb-impl</xml.bind-impl.artifactId>
+        <xml.bind-impl.version>4.1.0-SNAPSHOT</xml.bind-impl.version>
+
+        <xml.bind-xjc.groupId>com.sun.xml.bind</xml.bind-xjc.groupId>
+        <xml.bind-xjc.artifactId>jaxb-xjc</xml.bind-xjc.artifactId>
+        <xml.bind-xjc.version>4.1.0-SNAPSHOT</xml.bind-xjc.version>
+
+        <xml.bind-jxc.groupId>com.sun.xml.bind</xml.bind-jxc.groupId>
+        <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
+        <xml.bind-jxc.version>4.1.0-SNAPSHOT</xml.bind-jxc.version>
+
+        <!-- Tools -->
+        <!-- Schema compiler: set exactly one of xjc (a command) and xjc.class (a class that runs it in the test JVM,
+             for the RI: com.sun.jaxb_tck.lib.SchemaCompiler) -->
+        <jakarta.xml.bind.tck.xjc></jakarta.xml.bind.tck.xjc>
+        <jakarta.xml.bind.tck.xjc.class></jakarta.xml.bind.tck.xjc.class>
+        <!-- false: the generated classes may have an additional API -->
+        <jakarta.xml.bind.tck.xjc.defaultMode>true</jakarta.xml.bind.tck.xjc.defaultMode>
+        <!-- Schema generator (optional): the same, for the RI: com.sun.jaxb_tck.lib.SchemaGen.
+             Set schemagen.class with -D, which also adds the dependency xml.bind-jxc -->
+        <jakarta.xml.bind.tck.schemagen></jakarta.xml.bind.tck.schemagen>
+        <jakarta.xml.bind.tck.schemagen.class></jakarta.xml.bind.tck.schemagen.class>
+
+        <!-- Exclude list, read by surefire -->
+        <surefire.excludesFile>${project.basedir}/../../docs/TCK_Excludes.md</surefire.excludesFile>
+
+        <!-- Groups of optional tests to leave out, separated by commas: "optional-schemagen", "optional-validation" -->
+        <tck.excludedGroups></tck.excludedGroups>
+
+        <!-- Number of JVMs that run test classes at the same time -->
+        <tck.forkCount>1</tck.forkCount>
+
+        <!-- A test that takes longer fails, and the run goes on with the next one; e.g. "30 s" or "10 m" -->
+        <tck.timeout>10 m</tck.timeout>
+
+        <!-- temporary files of the tests; -Dtck.tmpdir= uses the temporary directory of the system -->
+        <tck.tmpdir>${project.build.directory}/tmp</tck.tmpdir>
+
+        <!-- Limit of the JDK's XML parser in the test JVMs: one document has an element with 2000 attributes.
+             A tool that runs as a command is a process of its own and needs the option in JAVA_TOOL_OPTIONS. -->
+        <jdk.xml.elementAttributeLimit>2000</jdk.xml.elementAttributeLimit>
+
+        <!-- TCK -->
+        <jakarta.xml.bind-tck.version>4.1.0-SNAPSHOT</jakarta.xml.bind-tck.version>
+
+        <!-- project properties -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>jakarta.xml.bind</groupId>
+                <artifactId>jakarta.xml.bind-tck</artifactId>
+                <version>${jakarta.xml.bind-tck.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.junit</groupId>
+                <artifactId>junit-bom</artifactId>
+                <version>6.1.3</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+        <dependency>
+            <groupId>${xml.bind-api.groupId}</groupId>
+            <artifactId>${xml.bind-api.artifactId}</artifactId>
+            <version>${xml.bind-api.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-dependency-plugin</artifactId>
+                    <version>3.11.0</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>3.6.1</version>
+                    <configuration>
+                        <trimStackTrace>false</trimStackTrace>
+                        <failIfNoTests>true</failIfNoTests>
+                        <workingDirectory>${project.build.directory}/test-out-${surefire.forkNumber}</workingDirectory>
+                        <forkCount>${tck.forkCount}</forkCount>
+                        <reuseForks>false</reuseForks>
+                        <dependenciesToScan>
+                            <dependency>jakarta.xml.bind:${tck.tests.artifactId}</dependency>
+                        </dependenciesToScan>
+                        <systemPropertyVariables>
+                            <jdk.xml.elementAttributeLimit>${jdk.xml.elementAttributeLimit}</jdk.xml.elementAttributeLimit>
+                            <!-- in a thread of its own, because a hanging test may not react to an interrupt -->
+                            <junit.jupiter.execution.timeout.default>${tck.timeout}</junit.jupiter.execution.timeout.default>
+                            <junit.jupiter.execution.timeout.thread.mode.default>SEPARATE_THREAD</junit.jupiter.execution.timeout.thread.mode.default>
+                            <junit.jupiter.execution.timeout.mode>disabled_on_debug</junit.jupiter.execution.timeout.mode>
+                            <jakarta.xml.bind.tck.xjc>${jakarta.xml.bind.tck.xjc}</jakarta.xml.bind.tck.xjc>
+                            <jakarta.xml.bind.tck.xjc.class>${jakarta.xml.bind.tck.xjc.class}</jakarta.xml.bind.tck.xjc.class>
+                            <jakarta.xml.bind.tck.xjc.defaultMode>${jakarta.xml.bind.tck.xjc.defaultMode}</jakarta.xml.bind.tck.xjc.defaultMode>
+                            <jakarta.xml.bind.tck.schemagen>${jakarta.xml.bind.tck.schemagen}</jakarta.xml.bind.tck.schemagen>
+                            <jakarta.xml.bind.tck.schemagen.class>${jakarta.xml.bind.tck.schemagen.class}</jakarta.xml.bind.tck.schemagen.class>
+                            <jakarta.xml.bind.tck.tmpdir>${tck.tmpdir}</jakarta.xml.bind.tck.tmpdir>
+                        </systemPropertyVariables>
+                        <excludedGroups>${tck.excludedGroups}</excludedGroups>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>properties</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

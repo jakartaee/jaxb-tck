@@ -1,7 +1,6 @@
 .idea/
 .m2/
 .DS_Store
-dist/
 target/
 jaxb-tck/build/XMLB-TCK/
 jaxb-tck/build/build.properties

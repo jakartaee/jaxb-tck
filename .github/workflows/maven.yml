@@ -31,7 +31,8 @@ jobs:
 
     strategy:
       matrix:
-        java_version: [ 17, 25 ]
+        # asciidoctor-maven-plugin:3.2.0 requires SE 21+
+        java_version: [ 21, 25 ]
 
     steps:
       - name: Checkout for build
