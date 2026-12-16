@@ -25,6 +25,7 @@
         <groupId>jakarta.xml.bind</groupId>
         <artifactId>jakarta.xml.bind-tck</artifactId>
         <version>4.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
     </parent>
 
     <artifactId>jakarta.xml.bind-tck-tests-schema_bind</artifactId>
@@ -34,6 +35,10 @@
         so that they are shipped in this jar and executed by the TCK runner project
         through surefire's dependenciesToScan.
     </description>
+
+    <properties>
+        <legal.doc.source>${project.basedir}/../..</legal.doc.source>
+    </properties>
 
     <dependencies>
         <!-- shared TCK support code -->
@@ -88,7 +93,7 @@
                                     <arg value="--sigdest=${project.build.outputDirectory}"/>
                                     <arg value="--work=${project.build.directory}/signatures"/>
                                     <arg value="--release=${maven.compiler.release}"/>
-                                    <arg value="--excludes=${project.basedir}/../TCK_Excludes.md"/>
+                                    <arg value="--excludes=${project.basedir}/../../TCK_Excludes.md"/>
                                     <arg value="--checksums=${project.basedir}/src/main/resources/signatures.sha256"/>
                                     <arg value="--update-checksums=${tck.signatures.update}"/>
                                 </java>

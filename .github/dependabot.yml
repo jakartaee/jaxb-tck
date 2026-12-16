@@ -22,7 +22,7 @@ updates:
           - "*"
 
   - package-ecosystem: "maven"
-    directory: "tests"
+    directory: "/"
     schedule:
       interval: "daily"
     groups:

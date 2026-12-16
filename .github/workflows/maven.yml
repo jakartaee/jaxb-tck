@@ -45,4 +45,4 @@ jobs:
           cache: maven
       - name: Verify
         run: |
-          mvn -f tests/pom.xml -B -V -U -C clean verify
+          mvn -B -V -U -C clean verify

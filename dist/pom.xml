@@ -24,7 +24,6 @@
         <groupId>jakarta.xml.bind</groupId>
         <artifactId>jakarta.xml.bind-tck</artifactId>
         <version>4.1.0-SNAPSHOT</version>
-        <relativePath>../tests/pom.xml</relativePath>
     </parent>
 
     <artifactId>jakarta.xml.bind-tck-dist</artifactId>

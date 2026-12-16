@@ -25,6 +25,7 @@
         <groupId>jakarta.xml.bind</groupId>
         <artifactId>jakarta.xml.bind-tck</artifactId>
         <version>4.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
     </parent>
 
     <artifactId>jakarta.xml.bind-tck-tests-api</artifactId>
@@ -34,6 +35,10 @@
         so that they are shipped in this jar and executed by the TCK runner project
         through surefire's dependenciesToScan.
     </description>
+
+    <properties>
+        <legal.doc.source>${project.basedir}/../..</legal.doc.source>
+    </properties>
 
     <dependencies>
         <!-- shared TCK support code -->

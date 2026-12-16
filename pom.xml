@@ -38,12 +38,12 @@
 
     <modules>
         <module>commons</module>
-        <module>api</module>
-        <module>java2schema</module>
-        <module>schema2java</module>
-        <module>schema_bind</module>
-        <module>xmlschema</module>
-        <module>../dist</module>
+        <module>tests/api</module>
+        <module>tests/java2schema</module>
+        <module>tests/schema2java</module>
+        <module>tests/schema_bind</module>
+        <module>tests/xmlschema</module>
+        <module>dist</module>
     </modules>
 
     <licenses>
@@ -63,6 +63,7 @@
         <maven.compiler.release>17</maven.compiler.release>
         <maven.compiler.testRelease>${maven.compiler.release}</maven.compiler.testRelease>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <legal.doc.source>${project.basedir}</legal.doc.source>
 
         <xml.bind-api.version>4.1.0-M2</xml.bind-api.version>
         <activation-api.version>2.2.0-M3</activation-api.version>
@@ -213,10 +214,36 @@
                                 <requireMavenVersion>
                                     <version>[3.9.0,)</version>
                                 </requireMavenVersion>
+                                <!-- asciidoctor-maven-plugin:3.2.0 requires SE 21+ -->
                                 <requireJavaVersion>
-                                    <version>[17,)</version>
+                                    <version>[21,)</version>
                                 </requireJavaVersion>
                             </rules>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>add-legal-resource</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>add-resource</goal>
+                        </goals>
+                        <configuration>
+                            <resources>
+                                <resource>
+                                    <directory>${legal.doc.source}</directory>
+                                    <includes>
+                                        <include>NOTICE.md</include>
+                                        <include>LICENSE.md</include>
+                                    </includes>
+                                    <targetPath>META-INF</targetPath>
+                                </resource>
+                            </resources>
                         </configuration>
                     </execution>
                 </executions>

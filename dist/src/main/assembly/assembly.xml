@@ -22,11 +22,11 @@
     <formats>
         <format>zip</format>
     </formats>
-    <baseDirectory>jakarta-xml.bind-tck</baseDirectory>
+    <baseDirectory>jakarta-xml-bind-tck</baseDirectory>
     <files>
         <!-- TCK_Excludes.md -->
         <file>
-            <source>${project.basedir}/../tests/TCK_Excludes.md</source>
+            <source>${project.basedir}/../TCK_Excludes.md</source>
             <destName>TCK_Excludes.md</destName>
         </file>
         <!-- license -->
