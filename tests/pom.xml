@@ -43,6 +43,7 @@
         <module>schema2java</module>
         <module>schema_bind</module>
         <module>xmlschema</module>
+        <module>../dist</module>
     </modules>
 
     <licenses>
@@ -82,6 +83,11 @@
         <maven.jar.plugin.version>3.5.1</maven.jar.plugin.version>
         <maven.source.plugin.version>3.4.0</maven.source.plugin.version>
         <maven.surefire.plugin.version>3.6.1</maven.surefire.plugin.version>
+
+        <maven.asciidoctor.plugin.version>3.2.0</maven.asciidoctor.plugin.version>
+        <asciidoctorj.version>3.0.1</asciidoctorj.version>
+        <asciidoctorj.pdf.version>2.3.28</asciidoctorj.pdf.version>
+        <jruby.version>10.1.3.1</jruby.version>
     </properties>
 
     <!--
@@ -91,6 +97,11 @@
     -->
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>jakarta.xml.bind</groupId>
+                <artifactId>jakarta.xml.bind-api</artifactId>
+                <version>${xml.bind-api.version}</version>
+            </dependency>
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
                 <artifactId>jakarta.xml.bind-tck-commons</artifactId>
@@ -161,6 +172,28 @@
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-antrun-plugin</artifactId>
                     <version>${maven.antrun.plugin.version}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.asciidoctor</groupId>
+                    <artifactId>asciidoctor-maven-plugin</artifactId>
+                    <version>${maven.asciidoctor.plugin.version}</version>
+                    <dependencies>
+                        <dependency>
+                            <groupId>org.jruby</groupId>
+                            <artifactId>jruby-complete</artifactId>
+                            <version>${jruby.version}</version>
+                        </dependency>
+                        <dependency>
+                            <groupId>org.asciidoctor</groupId>
+                            <artifactId>asciidoctorj</artifactId>
+                            <version>${asciidoctorj.version}</version>
+                        </dependency>
+                        <dependency>
+                            <groupId>org.asciidoctor</groupId>
+                            <artifactId>asciidoctorj-pdf</artifactId>
+                            <version>${asciidoctorj.pdf.version}</version>
+                        </dependency>
+                    </dependencies>
                 </plugin>
             </plugins>
         </pluginManagement>

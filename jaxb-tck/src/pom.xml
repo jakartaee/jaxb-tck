@@ -351,7 +351,7 @@
         <module>apitests</module>
         <module>sigtests</module>
         <module>tools</module>
-        <module>docs</module>
+<!--        <module>docs</module>-->
     </modules>
 
     <profiles>
