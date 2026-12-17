@@ -24,6 +24,9 @@ import java.util.List;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
+
+import ee.jakarta.tck.xml.bind.generator.DefaultMappingGenerator;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
@@ -31,7 +34,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
  * Checks the names on the exclude list of the TCK; not a part of the TCK. The build passes the list in
- * {@value ExcludeList#FILE_PROPERTY} and the source folders of the test suites in {@value #SOURCES_PROPERTY}.
+ * {@value ExcludeList#FILE_PROPERTY} and the source folders of the test suites in {@value #SOURCES_PROPERTY}; the
+ * tests that the build of the java2schema suite generates are generated here as well.
  */
 class ExcludeListTest {
 
@@ -39,11 +43,13 @@ class ExcludeListTest {
     static final String SOURCES_PROPERTY = "jakarta.xml.bind.tck.testSources";
 
     @Test
-    void namesExist() {
+    void namesExist(@TempDir Path generated) throws IOException {
         String file = property(ExcludeList.FILE_PROPERTY);
         assertTrue(Files.isRegularFile(Path.of(file)), "no exclude list " + file);
-        List<Path> sources = Stream.of(property(SOURCES_PROPERTY).split(",")).map(String::strip)
-                .filter(folder -> !folder.isEmpty()).map(Path::of).toList();
+        // the tests that the java2schema build generates
+        DefaultMappingGenerator.main(new String[] {"--dest=" + generated});
+        List<Path> sources = Stream.concat(Stream.of(property(SOURCES_PROPERTY).split(",")).map(String::strip)
+                .filter(folder -> !folder.isEmpty()).map(Path::of), Stream.of(generated)).toList();
         for (Path folder : sources) {
             assertTrue(Files.isDirectory(folder), "no source folder " + folder);
         }
