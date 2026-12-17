@@ -17,7 +17,7 @@
 
 package ee.jakarta.tck.xml.bind.commons;
 
-import com.sun.jaxb_tck.lib.SchemaGenTool;
+import ee.jakarta.tck.xml.bind.tools.SchemaGenTool;
 
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.SchemaOutputResolver;
