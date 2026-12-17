@@ -246,7 +246,7 @@ public class Comparator {
             log("Source name: " + sourceBName);
             log("Target name: " + targetBName);
             PropertyDescriptor[] sourcePDesc = sourceBInfo.getPropertyDescriptors();
-            PropertyDescriptor[] targetPDesc = sourceBInfo.getPropertyDescriptors();
+            PropertyDescriptor[] targetPDesc = targetBInfo.getPropertyDescriptors();
             for (int i = 0; i < sourcePDesc.length; i++) {
                 String propName = sourcePDesc[i].getName();
                 log("Checking property " + (i + 1) + "/" + sourcePDesc.length + ": " + sourceBName + "."  + propName);
