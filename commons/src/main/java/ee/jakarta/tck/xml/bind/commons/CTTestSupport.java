@@ -30,6 +30,7 @@ import java.io.OutputStream;
 import java.io.UncheckedIOException;
 import java.io.PrintWriter;
 import java.io.Writer;
+import java.net.URISyntaxException;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -177,7 +178,12 @@ public abstract class CTTestSupport {
     }
 
     public String getDocumentPath(URL docURL) {
-        return docURL.getPath();
+        // not URL.getPath(): it keeps the URL encoding, e.g. %20 for a space
+        try {
+            return Path.of(docURL.toURI()).toString();
+        } catch (URISyntaxException e) {
+            throw new IllegalArgumentException(docURL.toString(), e);
+        }
     }
 
     /** Destination for marshalling whose result is not checked. */

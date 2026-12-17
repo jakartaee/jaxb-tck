@@ -93,6 +93,8 @@ For another implementation, set the `xml.bind-impl.*`, `xml.bind-xjc.*` and `xml
 of `bin/pom.xml`, or add a profile. The schema compiler and the schema generator run either as a class
 in the test JVM (`jakarta.xml.bind.tck.xjc.class`, `jakarta.xml.bind.tck.schemagen.class`) or as a command
 (`jakarta.xml.bind.tck.xjc`, `jakarta.xml.bind.tck.schemagen`); exactly one of each pair is set.
+A command is split into words at white space; put a path with spaces in double or single quotes,
+for example `-Djakarta.xml.bind.tck.xjc='/bin/sh "/opt/My JAXB/bin/xjc.sh"'`.
 Other settings, such as `tck.forkCount`, `tck.excludedGroups` and `tck.timeout`, are described
 in `bin/pom.xml` and in the user guide in `docs`.
 
