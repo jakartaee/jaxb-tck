@@ -88,7 +88,7 @@
                                         <path refid="maven.plugin.classpath"/>
                                     </classpath>
                                     <sysproperty key="jakarta.xml.bind.tck.xjc.class"
-                                                 value="com.sun.jaxb_tck.lib.SchemaCompiler"/>
+                                                 value="ee.jakarta.tck.xml.bind.tools.SchemaCompiler"/>
                                     <arg value="--testclasses=${project.build.outputDirectory}"/>
                                     <arg value="--sigdest=${project.build.outputDirectory}"/>
                                     <arg value="--work=${project.build.directory}/signatures"/>

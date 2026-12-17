@@ -205,8 +205,8 @@
                 <xml.bind-jxc.groupId>com.sun.xml.bind</xml.bind-jxc.groupId>
                 <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
                 <xml.bind-jxc.version>\${jaxb-ri.version}</xml.bind-jxc.version>
-                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
-                <jakarta.xml.bind.tck.schemagen.class>com.sun.jaxb_tck.lib.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
+                <jakarta.xml.bind.tck.xjc.class>ee.jakarta.tck.xml.bind.tools.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <jakarta.xml.bind.tck.schemagen.class>ee.jakarta.tck.xml.bind.tools.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
             </properties>
             <dependencyManagement>
                 <dependencies>
@@ -234,8 +234,8 @@
                 <xml.bind-jxc.groupId>org.glassfish.jaxb</xml.bind-jxc.groupId>
                 <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
                 <xml.bind-jxc.version>\${jaxb-ri.version}</xml.bind-jxc.version>
-                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
-                <jakarta.xml.bind.tck.schemagen.class>com.sun.jaxb_tck.lib.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
+                <jakarta.xml.bind.tck.xjc.class>ee.jakarta.tck.xml.bind.tools.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <jakarta.xml.bind.tck.schemagen.class>ee.jakarta.tck.xml.bind.tools.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
             </properties>
             <dependencyManagement>
                 <dependencies>
@@ -335,7 +335,7 @@
                 <xml.bind-jxc.groupId>org.eclipse.persistence</xml.bind-jxc.groupId>
                 <xml.bind-jxc.artifactId>org.eclipse.persistence.moxy</xml.bind-jxc.artifactId>
                 <xml.bind-jxc.version>\${moxy.version}</xml.bind-jxc.version>
-                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <jakarta.xml.bind.tck.xjc.class>ee.jakarta.tck.xml.bind.tools.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
                 <tck.excludedGroups>optional-schemagen</tck.excludedGroups>
             </properties>
             <dependencyManagement>

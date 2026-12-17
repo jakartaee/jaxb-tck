@@ -489,7 +489,7 @@ where:
 *Property: jaxb.xsd_compiler.run.compilerWrapperClass*
 
 _You must provide a custom class to invoke your compiler. This class
-should implement the `com.sun.jaxb_tck.lib.SchemaCompilerTool` interface._
+should implement the `ee.jakarta.tck.xml.bind.tools.SchemaCompilerTool` interface._
 
 When you run schema compilation through
 the JavaTest agent, your schema compiler
@@ -502,7 +502,7 @@ class should implement the
 --
 [source,oac_no_warn]
 ----
-package com.sun.jaxb_tck.lib;
+package ee.jakarta.tck.xml.bind.tools;
 
 public interface SchemaCompilerTool {
 
@@ -532,7 +532,7 @@ The XML Binding TCK includes the following class
 that is fully compatible with Eclipse's
 compatible implementation and that can be
 used for schema compilation:
-`com.sun.jaxb_tck.lib.SchemaCompiler.`
+`ee.jakarta.tck.xml.bind.tools.SchemaCompiler.`
 The realization of the
 method `compile(String[] xsdFiles,
 String packageName, File outDir,
@@ -588,7 +588,7 @@ generated files.
 *Property: jck.env.jaxb.schemagen.run.schemagenWrapperClass*
 
 _You must provide a custom class to invoke your schema generator. This
-class should implement the com.sun.jaxb_tck.lib.SchemaGenTool interface._
+class should implement the ee.jakarta.tck.xml.bind.tools.SchemaGenTool interface._
 
 When you run schema generation through
 JavaTest agent, your schema generator will
@@ -601,7 +601,7 @@ interface:
 --
 [source,oac_no_warn]
 ----
-package com.sun.jaxb_tck.lib;
+package ee.jakarta.tck.xml.bind.tools;
 
 public interface SchemaGenTool {
   /**
@@ -628,7 +628,7 @@ The XML Binding TCK includes the following class
 that is fully compatible with Eclipse's
 compatible implementation and that can be
 used for schema generation:
-`com.sun.jaxb_tck.lib.SchemaGen`. The
+`ee.jakarta.tck.xml.bind.tools.SchemaGen`. The
 realization of the method
 `generate(String[] javaFiles, File
 outDir, PrintStream out, PrintStream

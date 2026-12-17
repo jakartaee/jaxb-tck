@@ -16,7 +16,7 @@
 
 package ee.jakarta.tck.xml.bind.commons;
 
-import com.sun.jaxb_tck.lib.SchemaCompilerTool;
+import ee.jakarta.tck.xml.bind.tools.SchemaCompilerTool;
 
 import java.io.File;
 import java.io.IOException;
