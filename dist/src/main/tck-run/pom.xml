@@ -24,7 +24,7 @@
 
     <groupId>jakarta.xml.bind</groupId>
     <artifactId>jakarta.xml.bind-tck-impl</artifactId>
-    <version>4.1.0-SNAPSHOT</version>
+    <version>${project.version}</version>
     <packaging>pom</packaging>
 
     <modules>
@@ -40,35 +40,43 @@
         <!-- Vendor Implementation (VI) -->
         <xml.bind-api.groupId>jakarta.xml.bind</xml.bind-api.groupId>
         <xml.bind-api.artifactId>jakarta.xml.bind-api</xml.bind-api.artifactId>
-        <xml.bind-api.version>4.1.0-M2</xml.bind-api.version>
+        <xml.bind-api.version>${xml.bind-api.version}</xml.bind-api.version>
 
-        <!-- Compatible Implementation (CI) -->
-        <xml.bind-impl.groupId>com.sun.xml.bind</xml.bind-impl.groupId>
-        <xml.bind-impl.artifactId>jaxb-impl</xml.bind-impl.artifactId>
-        <xml.bind-impl.version>4.1.0-SNAPSHOT</xml.bind-impl.version>
+        <!-- Implementation under test, set by the profile: -P jaxb-ri (the default), jaxb-gf, jaxb-dist, moxy
+             or moxy-dist. Another implementation adds a profile of its own.
+             impl: the runtime, for all suites; xjc: the schema compiler, for all suites but api;
+             jxc: the schema generator, for java2schema -->
+        <xml.bind-impl.groupId></xml.bind-impl.groupId>
+        <xml.bind-impl.artifactId></xml.bind-impl.artifactId>
+        <xml.bind-impl.version></xml.bind-impl.version>
 
-        <xml.bind-xjc.groupId>com.sun.xml.bind</xml.bind-xjc.groupId>
-        <xml.bind-xjc.artifactId>jaxb-xjc</xml.bind-xjc.artifactId>
-        <xml.bind-xjc.version>4.1.0-SNAPSHOT</xml.bind-xjc.version>
+        <xml.bind-xjc.groupId></xml.bind-xjc.groupId>
+        <xml.bind-xjc.artifactId></xml.bind-xjc.artifactId>
+        <xml.bind-xjc.version></xml.bind-xjc.version>
 
-        <xml.bind-jxc.groupId>com.sun.xml.bind</xml.bind-jxc.groupId>
-        <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
-        <xml.bind-jxc.version>4.1.0-SNAPSHOT</xml.bind-jxc.version>
+        <xml.bind-jxc.groupId></xml.bind-jxc.groupId>
+        <xml.bind-jxc.artifactId></xml.bind-jxc.artifactId>
+        <xml.bind-jxc.version></xml.bind-jxc.version>
 
-        <!-- Tools -->
-        <!-- Schema compiler: set exactly one of xjc (a command) and xjc.class (a class that runs it in the test JVM,
-             for the RI: com.sun.jaxb_tck.lib.SchemaCompiler) -->
+        <!-- Eclipse Implementation of XML Binding: profiles jaxb-ri, jaxb-gf and jaxb-dist -->
+        <jaxb-ri.version>${jaxb-ri.version}</jaxb-ri.version>
+        <!-- EclipseLink MOXy: profiles moxy and moxy-dist -->
+        <moxy.version>${moxy.version}</moxy.version>
+        <!-- The profiles jaxb-dist and moxy-dist unpack the distribution here -->
+        <tck.tested-dist>\${project.build.directory}/tested-dist</tck.tested-dist>
+
+        <!-- Tools, set by the profile. Schema compiler: exactly one of xjc (a command) and xjc.class (a class
+             that runs it in the test JVM). Schema generator: the same for schemagen and schemagen.class,
+             unless the tests tagged "optional-schemagen" are excluded. -->
         <jakarta.xml.bind.tck.xjc></jakarta.xml.bind.tck.xjc>
         <jakarta.xml.bind.tck.xjc.class></jakarta.xml.bind.tck.xjc.class>
         <!-- false: the generated classes may have an additional API -->
         <jakarta.xml.bind.tck.xjc.defaultMode>true</jakarta.xml.bind.tck.xjc.defaultMode>
-        <!-- Schema generator (optional): the same, for the RI: com.sun.jaxb_tck.lib.SchemaGen.
-             Set schemagen.class with -D, which also adds the dependency xml.bind-jxc -->
         <jakarta.xml.bind.tck.schemagen></jakarta.xml.bind.tck.schemagen>
         <jakarta.xml.bind.tck.schemagen.class></jakarta.xml.bind.tck.schemagen.class>
 
         <!-- Exclude list, read by surefire -->
-        <surefire.excludesFile>${project.basedir}/../../docs/TCK_Excludes.md</surefire.excludesFile>
+        <surefire.excludesFile>\${project.basedir}/../../TCK_Excludes.md</surefire.excludesFile>
 
         <!-- Groups of optional tests to leave out, separated by commas: "optional-schemagen", "optional-validation" -->
         <tck.excludedGroups></tck.excludedGroups>
@@ -80,14 +88,14 @@
         <tck.timeout>10 m</tck.timeout>
 
         <!-- temporary files of the tests; -Dtck.tmpdir= uses the temporary directory of the system -->
-        <tck.tmpdir>${project.build.directory}/tmp</tck.tmpdir>
+        <tck.tmpdir>\${project.build.directory}/tmp</tck.tmpdir>
 
         <!-- Limit of the JDK's XML parser in the test JVMs: one document has an element with 2000 attributes.
              A tool that runs as a command is a process of its own and needs the option in JAVA_TOOL_OPTIONS. -->
         <jdk.xml.elementAttributeLimit>2000</jdk.xml.elementAttributeLimit>
 
         <!-- TCK -->
-        <jakarta.xml.bind-tck.version>4.1.0-SNAPSHOT</jakarta.xml.bind-tck.version>
+        <jakarta.xml.bind-tck.version>\${project.version}</jakarta.xml.bind-tck.version>
 
         <!-- project properties -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -98,14 +106,14 @@
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
                 <artifactId>jakarta.xml.bind-tck</artifactId>
-                <version>${jakarta.xml.bind-tck.version}</version>
+                <version>\${jakarta.xml.bind-tck.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
             <dependency>
                 <groupId>org.junit</groupId>
                 <artifactId>junit-bom</artifactId>
-                <version>6.1.3</version>
+                <version>${junit.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -114,9 +122,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>${xml.bind-api.groupId}</groupId>
-            <artifactId>${xml.bind-api.artifactId}</artifactId>
-            <version>${xml.bind-api.version}</version>
+            <groupId>\${xml.bind-api.groupId}</groupId>
+            <artifactId>\${xml.bind-api.artifactId}</artifactId>
+            <version>\${xml.bind-api.version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -132,35 +140,35 @@
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-dependency-plugin</artifactId>
-                    <version>3.11.0</version>
+                    <version>${maven.dependency.plugin.version}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-surefire-plugin</artifactId>
-                    <version>3.6.1</version>
+                    <version>${maven.surefire.plugin.version}</version>
                     <configuration>
                         <trimStackTrace>false</trimStackTrace>
                         <failIfNoTests>true</failIfNoTests>
-                        <workingDirectory>${project.build.directory}/test-out-${surefire.forkNumber}</workingDirectory>
-                        <forkCount>${tck.forkCount}</forkCount>
+                        <workingDirectory>\${project.build.directory}/test-out-\${surefire.forkNumber}</workingDirectory>
+                        <forkCount>\${tck.forkCount}</forkCount>
                         <reuseForks>false</reuseForks>
                         <dependenciesToScan>
-                            <dependency>jakarta.xml.bind:${tck.tests.artifactId}</dependency>
+                            <dependency>jakarta.xml.bind:\${tck.tests.artifactId}</dependency>
                         </dependenciesToScan>
                         <systemPropertyVariables>
-                            <jdk.xml.elementAttributeLimit>${jdk.xml.elementAttributeLimit}</jdk.xml.elementAttributeLimit>
+                            <jdk.xml.elementAttributeLimit>\${jdk.xml.elementAttributeLimit}</jdk.xml.elementAttributeLimit>
                             <!-- in a thread of its own, because a hanging test may not react to an interrupt -->
-                            <junit.jupiter.execution.timeout.default>${tck.timeout}</junit.jupiter.execution.timeout.default>
+                            <junit.jupiter.execution.timeout.default>\${tck.timeout}</junit.jupiter.execution.timeout.default>
                             <junit.jupiter.execution.timeout.thread.mode.default>SEPARATE_THREAD</junit.jupiter.execution.timeout.thread.mode.default>
                             <junit.jupiter.execution.timeout.mode>disabled_on_debug</junit.jupiter.execution.timeout.mode>
-                            <jakarta.xml.bind.tck.xjc>${jakarta.xml.bind.tck.xjc}</jakarta.xml.bind.tck.xjc>
-                            <jakarta.xml.bind.tck.xjc.class>${jakarta.xml.bind.tck.xjc.class}</jakarta.xml.bind.tck.xjc.class>
-                            <jakarta.xml.bind.tck.xjc.defaultMode>${jakarta.xml.bind.tck.xjc.defaultMode}</jakarta.xml.bind.tck.xjc.defaultMode>
-                            <jakarta.xml.bind.tck.schemagen>${jakarta.xml.bind.tck.schemagen}</jakarta.xml.bind.tck.schemagen>
-                            <jakarta.xml.bind.tck.schemagen.class>${jakarta.xml.bind.tck.schemagen.class}</jakarta.xml.bind.tck.schemagen.class>
-                            <jakarta.xml.bind.tck.tmpdir>${tck.tmpdir}</jakarta.xml.bind.tck.tmpdir>
+                            <jakarta.xml.bind.tck.xjc>\${jakarta.xml.bind.tck.xjc}</jakarta.xml.bind.tck.xjc>
+                            <jakarta.xml.bind.tck.xjc.class>\${jakarta.xml.bind.tck.xjc.class}</jakarta.xml.bind.tck.xjc.class>
+                            <jakarta.xml.bind.tck.xjc.defaultMode>\${jakarta.xml.bind.tck.xjc.defaultMode}</jakarta.xml.bind.tck.xjc.defaultMode>
+                            <jakarta.xml.bind.tck.schemagen>\${jakarta.xml.bind.tck.schemagen}</jakarta.xml.bind.tck.schemagen>
+                            <jakarta.xml.bind.tck.schemagen.class>\${jakarta.xml.bind.tck.schemagen.class}</jakarta.xml.bind.tck.schemagen.class>
+                            <jakarta.xml.bind.tck.tmpdir>\${tck.tmpdir}</jakarta.xml.bind.tck.tmpdir>
                         </systemPropertyVariables>
-                        <excludedGroups>${tck.excludedGroups}</excludedGroups>
+                        <excludedGroups>\${tck.excludedGroups}</excludedGroups>
                     </configuration>
                 </plugin>
             </plugins>
@@ -179,5 +187,251 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <!-- The Eclipse Implementation from Maven, com.sun.xml.bind artifacts; the tools run in the test JVM -->
+        <profile>
+            <id>jaxb-ri</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+            <properties>
+                <xml.bind-impl.groupId>com.sun.xml.bind</xml.bind-impl.groupId>
+                <xml.bind-impl.artifactId>jaxb-impl</xml.bind-impl.artifactId>
+                <xml.bind-impl.version>\${jaxb-ri.version}</xml.bind-impl.version>
+                <xml.bind-xjc.groupId>com.sun.xml.bind</xml.bind-xjc.groupId>
+                <xml.bind-xjc.artifactId>jaxb-xjc</xml.bind-xjc.artifactId>
+                <xml.bind-xjc.version>\${jaxb-ri.version}</xml.bind-xjc.version>
+                <xml.bind-jxc.groupId>com.sun.xml.bind</xml.bind-jxc.groupId>
+                <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
+                <xml.bind-jxc.version>\${jaxb-ri.version}</xml.bind-jxc.version>
+                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <jakarta.xml.bind.tck.schemagen.class>com.sun.jaxb_tck.lib.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
+            </properties>
+            <dependencyManagement>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.glassfish.jaxb</groupId>
+                        <artifactId>jaxb-bom</artifactId>
+                        <version>\${jaxb-ri.version}</version>
+                        <type>pom</type>
+                        <scope>import</scope>
+                    </dependency>
+                </dependencies>
+            </dependencyManagement>
+        </profile>
+
+        <!-- The Eclipse Implementation from Maven, org.glassfish.jaxb artifacts; the tools run in the test JVM -->
+        <profile>
+            <id>jaxb-gf</id>
+            <properties>
+                <xml.bind-impl.groupId>org.glassfish.jaxb</xml.bind-impl.groupId>
+                <xml.bind-impl.artifactId>jaxb-runtime</xml.bind-impl.artifactId>
+                <xml.bind-impl.version>\${jaxb-ri.version}</xml.bind-impl.version>
+                <xml.bind-xjc.groupId>org.glassfish.jaxb</xml.bind-xjc.groupId>
+                <xml.bind-xjc.artifactId>jaxb-xjc</xml.bind-xjc.artifactId>
+                <xml.bind-xjc.version>\${jaxb-ri.version}</xml.bind-xjc.version>
+                <xml.bind-jxc.groupId>org.glassfish.jaxb</xml.bind-jxc.groupId>
+                <xml.bind-jxc.artifactId>jaxb-jxc</xml.bind-jxc.artifactId>
+                <xml.bind-jxc.version>\${jaxb-ri.version}</xml.bind-jxc.version>
+                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <jakarta.xml.bind.tck.schemagen.class>com.sun.jaxb_tck.lib.SchemaGen</jakarta.xml.bind.tck.schemagen.class>
+            </properties>
+            <dependencyManagement>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.glassfish.jaxb</groupId>
+                        <artifactId>jaxb-bom</artifactId>
+                        <version>\${jaxb-ri.version}</version>
+                        <type>pom</type>
+                        <scope>import</scope>
+                    </dependency>
+                </dependencies>
+            </dependencyManagement>
+        </profile>
+
+        <!-- The distribution of the Eclipse Implementation, com.sun.xml.bind:jaxb-ri:zip: the jars of its mod folder
+             in the test JVM, the tools as its commands -->
+        <profile>
+            <id>jaxb-dist</id>
+            <properties>
+                <!-- nothing from Maven: the API, a dependency anyway, stands in, and surefire leaves it out -->
+                <xml.bind-impl.groupId>\${xml.bind-api.groupId}</xml.bind-impl.groupId>
+                <xml.bind-impl.artifactId>\${xml.bind-api.artifactId}</xml.bind-impl.artifactId>
+                <xml.bind-impl.version>\${xml.bind-api.version}</xml.bind-impl.version>
+                <xml.bind-xjc.groupId>\${xml.bind-api.groupId}</xml.bind-xjc.groupId>
+                <xml.bind-xjc.artifactId>\${xml.bind-api.artifactId}</xml.bind-xjc.artifactId>
+                <xml.bind-xjc.version>\${xml.bind-api.version}</xml.bind-xjc.version>
+                <xml.bind-jxc.groupId>\${xml.bind-api.groupId}</xml.bind-jxc.groupId>
+                <xml.bind-jxc.artifactId>\${xml.bind-api.artifactId}</xml.bind-jxc.artifactId>
+                <xml.bind-jxc.version>\${xml.bind-api.version}</xml.bind-jxc.version>
+                <jakarta.xml.bind.tck.xjc>/bin/sh \${tck.tested-dist}/jaxb-ri/bin/xjc.sh</jakarta.xml.bind.tck.xjc>
+                <!-- -cp: the class path of the sources, one of them uses jakarta.activation -->
+                <jakarta.xml.bind.tck.schemagen>/bin/sh \${tck.tested-dist}/jaxb-ri/bin/schemagen.sh -cp \${tck.tested-dist}/jaxb-ri/mod/jakarta.activation-api.jar</jakarta.xml.bind.tck.schemagen>
+            </properties>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-dependency-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>unpack-tested-dist</id>
+                                <phase>process-test-resources</phase>
+                                <goals>
+                                    <goal>unpack</goal>
+                                </goals>
+                                <configuration>
+                                    <artifactItems>
+                                        <artifactItem>
+                                            <groupId>com.sun.xml.bind</groupId>
+                                            <artifactId>jaxb-ri</artifactId>
+                                            <version>\${jaxb-ri.version}</version>
+                                            <type>zip</type>
+                                        </artifactItem>
+                                    </artifactItems>
+                                    <outputDirectory>\${tck.tested-dist}</outputDirectory>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <configuration>
+                            <!-- everything from the distribution, the API included -->
+                            <classpathDependencyExcludes>
+                                <classpathDependencyExclude>jakarta.xml.bind:jakarta.xml.bind-api</classpathDependencyExclude>
+                                <classpathDependencyExclude>jakarta.activation:jakarta.activation-api</classpathDependencyExclude>
+                            </classpathDependencyExcludes>
+                            <additionalClasspathElements>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jakarta.xml.bind-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jakarta.activation-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/angus-activation.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jaxb-core.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jaxb-impl.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jaxb-xjc.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/jaxb-ri/mod/jaxb-jxc.jar</additionalClasspathElement>
+                            </additionalClasspathElements>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+
+        <!-- EclipseLink MOXy from Maven; the schema compiler (the Eclipse Implementation's, in the version MOXy is
+             built with) runs in the test JVM. MOXy has no schema generator: the runtime stands in for jxc, and
+             the tests tagged "optional-schemagen" are excluded. No BOM of the Eclipse Implementation, which
+             would change the versions MOXy is built with -->
+        <profile>
+            <id>moxy</id>
+            <properties>
+                <xml.bind-impl.groupId>org.eclipse.persistence</xml.bind-impl.groupId>
+                <xml.bind-impl.artifactId>org.eclipse.persistence.moxy</xml.bind-impl.artifactId>
+                <xml.bind-impl.version>\${moxy.version}</xml.bind-impl.version>
+                <xml.bind-xjc.groupId>org.eclipse.persistence</xml.bind-xjc.groupId>
+                <xml.bind-xjc.artifactId>org.eclipse.persistence.moxy.utils.xjc</xml.bind-xjc.artifactId>
+                <xml.bind-xjc.version>\${moxy.version}</xml.bind-xjc.version>
+                <xml.bind-jxc.groupId>org.eclipse.persistence</xml.bind-jxc.groupId>
+                <xml.bind-jxc.artifactId>org.eclipse.persistence.moxy</xml.bind-jxc.artifactId>
+                <xml.bind-jxc.version>\${moxy.version}</xml.bind-jxc.version>
+                <jakarta.xml.bind.tck.xjc.class>com.sun.jaxb_tck.lib.SchemaCompiler</jakarta.xml.bind.tck.xjc.class>
+                <tck.excludedGroups>optional-schemagen</tck.excludedGroups>
+            </properties>
+            <dependencyManagement>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.eclipse.persistence</groupId>
+                        <artifactId>org.eclipse.persistence.bom</artifactId>
+                        <version>\${moxy.version}</version>
+                        <type>pom</type>
+                        <scope>import</scope>
+                    </dependency>
+                </dependencies>
+            </dependencyManagement>
+        </profile>
+
+        <!-- The distribution of EclipseLink MOXy, org.eclipse.persistence:moxy-standalone:zip: the jars of its jlib
+             folder in the test JVM, the schema compiler as its command jaxb-compiler.sh. It has no schema
+             generator, so the tests tagged "optional-schemagen" are excluded -->
+        <profile>
+            <id>moxy-dist</id>
+            <properties>
+                <!-- nothing from Maven: the API, a dependency anyway, stands in, and surefire leaves it out -->
+                <xml.bind-impl.groupId>\${xml.bind-api.groupId}</xml.bind-impl.groupId>
+                <xml.bind-impl.artifactId>\${xml.bind-api.artifactId}</xml.bind-impl.artifactId>
+                <xml.bind-impl.version>\${xml.bind-api.version}</xml.bind-impl.version>
+                <xml.bind-xjc.groupId>\${xml.bind-api.groupId}</xml.bind-xjc.groupId>
+                <xml.bind-xjc.artifactId>\${xml.bind-api.artifactId}</xml.bind-xjc.artifactId>
+                <xml.bind-xjc.version>\${xml.bind-api.version}</xml.bind-xjc.version>
+                <xml.bind-jxc.groupId>\${xml.bind-api.groupId}</xml.bind-jxc.groupId>
+                <xml.bind-jxc.artifactId>\${xml.bind-api.artifactId}</xml.bind-jxc.artifactId>
+                <xml.bind-jxc.version>\${xml.bind-api.version}</xml.bind-jxc.version>
+                <jakarta.xml.bind.tck.xjc>/bin/sh \${tck.tested-dist}/moxy/bin/jaxb-compiler.sh</jakarta.xml.bind.tck.xjc>
+                <tck.excludedGroups>optional-schemagen</tck.excludedGroups>
+            </properties>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-dependency-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>unpack-tested-dist</id>
+                                <phase>process-test-resources</phase>
+                                <goals>
+                                    <goal>unpack</goal>
+                                </goals>
+                                <configuration>
+                                    <artifactItems>
+                                        <artifactItem>
+                                            <groupId>org.eclipse.persistence</groupId>
+                                            <artifactId>moxy-standalone</artifactId>
+                                            <version>\${moxy.version}</version>
+                                            <type>zip</type>
+                                        </artifactItem>
+                                    </artifactItems>
+                                    <outputDirectory>\${tck.tested-dist}</outputDirectory>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <configuration>
+                            <!-- everything from the distribution, the API included -->
+                            <classpathDependencyExcludes>
+                                <classpathDependencyExclude>jakarta.xml.bind:jakarta.xml.bind-api</classpathDependencyExclude>
+                                <classpathDependencyExclude>jakarta.activation:jakarta.activation-api</classpathDependencyExclude>
+                            </classpathDependencyExcludes>
+                            <additionalClasspathElements>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jakarta.xml.bind-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jakarta.activation-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/angus-activation.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/angus-mail.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jakarta.mail-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jakarta.json-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/parsson.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jakarta.validation-api.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/asm.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/asm-commons.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/asm-tree.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/org.eclipse.persistence.core.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/org.eclipse.persistence.moxy.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jaxb-core.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/jaxb-xjc.jar</additionalClasspathElement>
+                                <additionalClasspathElement>\${tck.tested-dist}/moxy/jlib/org.eclipse.persistence.moxy.utils.xjc.jar</additionalClasspathElement>
+                            </additionalClasspathElements>
+                            <environmentVariables>
+                                <!-- jaxb-compiler.sh runs \${JAVA_HOME}/bin/java -->
+                                <JAVA_HOME>\${java.home}</JAVA_HOME>
+                            </environmentVariables>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 
 </project>
