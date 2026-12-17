@@ -71,6 +71,32 @@
     <build>
         <plugins>
             <plugin>
+                <!-- the default mapping tests: binding classes and DefaultMappingTest -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>generate-default-mappings</id>
+                        <phase>generate-sources</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <target>
+                                <java classname="ee.jakarta.tck.xml.bind.generator.DefaultMappingGenerator"
+                                      fork="true" failonerror="true">
+                                    <classpath>
+                                        <path refid="maven.compile.classpath"/>
+                                    </classpath>
+                                    <arg value="--dest=${project.build.directory}/default-mappings"/>
+                                    <arg value="--package=ee.jakarta.tck.xml.bind.java2schema.DefaultMapping"/>
+                                </java>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>build-helper-maven-plugin</artifactId>
                 <executions>
@@ -84,6 +110,7 @@
                         <configuration>
                             <sources>
                                 <source>src/main/bindings</source>
+                                <source>${project.build.directory}/default-mappings</source>
                             </sources>
                         </configuration>
                     </execution>
@@ -98,6 +125,13 @@
                             <resources>
                                 <resource>
                                     <directory>src/main/bindings</directory>
+                                </resource>
+                                <!-- only the binding classes, not the test -->
+                                <resource>
+                                    <directory>${project.build.directory}/default-mappings</directory>
+                                    <includes>
+                                        <include>*.java</include>
+                                    </includes>
                                 </resource>
                             </resources>
                         </configuration>
