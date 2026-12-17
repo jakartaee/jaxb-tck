@@ -80,7 +80,7 @@
                         </goals>
                         <configuration>
                             <target>
-                                <java classname="ee.jakarta.tck.xml.bind.commons.SignatureGenerator"
+                                <java classname="ee.jakarta.tck.xml.bind.generator.SignatureGenerator"
                                       fork="true" failonerror="true">
                                     <classpath>
                                         <path refid="maven.compile.classpath"/>

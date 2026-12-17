@@ -44,7 +44,7 @@ public final class ExcludeList {
     }
 
     /** One test per line; headings, the lines around the header and empty lines are ignored. */
-    static Set<String> read(String file) {
+    public static Set<String> read(String file) {
         if (file.isEmpty()) {
             return Set.of();
         }

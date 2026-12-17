@@ -14,7 +14,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package ee.jakarta.tck.xml.bind.commons;
+package ee.jakarta.tck.xml.bind.generator;
 
 import com.sun.source.tree.AnnotationTree;
 import com.sun.source.tree.ClassTree;
@@ -28,6 +28,9 @@ import com.sun.source.util.JavacTask;
 import com.sun.source.util.SourcePositions;
 import com.sun.source.util.TreeScanner;
 import com.sun.source.util.Trees;
+
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.SchemaCompilation;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -72,8 +75,6 @@ public final class SchemaClassGenerator {
     private static final String USAGE =
             "Usage: SchemaClassGenerator --testsources=<dir> --schemas=<dir> --dest=<dir> --work=<dir>";
 
-    static final String NO_EFFECT = "The test runs in a copy of its class, and JUnit only knows the original,"
-            + " so the method would have no effect on the test. Call it from the test method instead.";
     private static final Set<String> BEFORE_AFTER = Set.of("BeforeAll", "BeforeEach", "AfterEach", "AfterAll");
     private static final Set<String> OTHER_TESTS =
             Set.of("ParameterizedTest", "RepeatedTest", "TestFactory", "TestTemplate");
@@ -167,7 +168,7 @@ public final class SchemaClassGenerator {
                 String annotation = a.getAnnotationType().toString();
                 annotation = annotation.substring(annotation.lastIndexOf('.') + 1);
                 if (BEFORE_AFTER.contains(annotation)) {
-                    error(unit, positions, method, "@" + annotation + " method " + name + " isn't supported. " + NO_EFFECT);
+                    error(unit, positions, method, "@" + annotation + " method " + name + " isn't supported. " + GeneratedCodeTestSupport.NO_EFFECT);
                 } else if (OTHER_TESTS.contains(annotation)) {
                     error(unit, positions, method, "@" + annotation + " method " + name
                             + " isn't supported in a test that uses generated classes, only @Test");

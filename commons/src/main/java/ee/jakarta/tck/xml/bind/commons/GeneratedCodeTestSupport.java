@@ -37,7 +37,7 @@ import org.junit.platform.commons.support.HierarchyTraversalMode;
  * Base class of the tests whose code uses the classes that the schema compiler generates.
  *
  * <p>The tests are compiled against classes generated with the reference implementation (see
- * {@link SchemaClassGenerator}), which aren't part of the TCK. When a test runs, the schema is compiled with
+ * {@code ee.jakarta.tck.xml.bind.generator.SchemaClassGenerator}), which aren't part of the TCK. When a test runs, the schema is compiled with
  * the schema compiler of the implementation, and the test method is called in a copy of the test class that is
  * linked with the result. JUnit itself only sees the original test class.
  *
@@ -49,6 +49,10 @@ import org.junit.platform.commons.support.HierarchyTraversalMode;
  */
 @ExtendWith(GeneratedCodeTestSupport.Interceptor.class)
 public abstract class GeneratedCodeTestSupport extends XjcTestSupport {
+
+    /** Why methods that JUnit calls before or after the tests aren't supported. Also used by {@code SchemaClassGenerator}. */
+    public static final String NO_EFFECT = "The test runs in a copy of its class, and JUnit only knows the original,"
+            + " so the method would have no effect on the test. Call it from the test method instead.";
 
     /**
      * @param packageName package of the generated classes
@@ -62,7 +66,7 @@ public abstract class GeneratedCodeTestSupport extends XjcTestSupport {
     /** Calls the test method in the copy of the test class. */
     static final class Interceptor implements BeforeAllCallback, InvocationInterceptor {
 
-        /** Also finds inherited methods, which {@link SchemaClassGenerator} doesn't see. */
+        /** Also finds inherited methods, which {@code SchemaClassGenerator} doesn't see. */
         @Override
         public void beforeAll(ExtensionContext extension) {
             for (var annotation : List.of(BeforeAll.class, BeforeEach.class, AfterEach.class, AfterAll.class)) {
@@ -73,7 +77,7 @@ public abstract class GeneratedCodeTestSupport extends XjcTestSupport {
                     }
                     throw new IllegalStateException(extension.getRequiredTestClass().getName() + ": @"
                             + annotation.getSimpleName() + " method " + m.getDeclaringClass().getName() + "."
-                            + m.getName() + " isn't supported. " + SchemaClassGenerator.NO_EFFECT);
+                            + m.getName() + " isn't supported. " + NO_EFFECT);
                 }
             }
         }

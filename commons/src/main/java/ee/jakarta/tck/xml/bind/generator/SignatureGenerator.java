@@ -14,9 +14,15 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package ee.jakarta.tck.xml.bind.commons;
+package ee.jakarta.tck.xml.bind.generator;
 
 import com.sun.tdk.signaturetest.Setup;
+
+import ee.jakarta.tck.xml.bind.commons.ExcludeList;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.SchemaCompilation;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 import java.io.File;
 import java.io.IOException;
@@ -286,11 +292,6 @@ public final class SignatureGenerator {
         return schemas.size();
     }
 
-    /** Name of the signature file for a schema. */
-    static String fileName(String schema) {
-        return schema.replaceFirst("(\\.bind)?\\.xsd$", "") + ".sig";
-    }
-
     private boolean generate(Class<?> type, String workName, String packageName, List<String> schemaNames)
             throws Exception {
         String packagePath = type.getPackageName().replace('.', '/');
@@ -314,7 +315,7 @@ public final class SignatureGenerator {
                         + " are in " + packages + ", expected " + packageName);
             }
             Path target = Files.createDirectories(sigDest.resolve(packagePath));
-            Path signatureFile = target.resolve(fileName(schemaNames.get(0)));
+            Path signatureFile = target.resolve(MultiSchemaTestSupport.signatureFileName(schemaNames.get(0)));
             record(signatureFile, packageName, dir);
             written.add(signatureFile);
             return true;

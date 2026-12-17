@@ -75,9 +75,10 @@ public abstract class XjcTestSupport extends CTTestSupport {
     /** The results for the schemas of the test class; each test class runs in its own JVM or after cleanUp. */
     private static final Map<List<String>, Compiled> COMPILED = new HashMap<>();
 
-    // also read by SignatureGenerator
-    final String packageName;
-    final List<String> schemaNames;
+    /** Package of the generated classes. Also read by {@code SignatureGenerator}. */
+    public final String packageName;
+    /** The schemas, next to the test class. Also read by {@code SignatureGenerator}. */
+    public final List<String> schemaNames;
 
     /**
      * @param packageName package of the generated classes

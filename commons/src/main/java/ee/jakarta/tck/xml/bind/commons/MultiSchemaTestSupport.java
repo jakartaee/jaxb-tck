@@ -42,8 +42,8 @@ public abstract class MultiSchemaTestSupport {
 
     private final String parentPackage;
 
-    /** Set by {@link SignatureGenerator}: gets the package and the schemas instead of a check of the signature. */
-    BiConsumer<String, List<String>> signatureRecorder;
+    /** Set by {@code ee.jakarta.tck.xml.bind.generator.SignatureGenerator}: gets the package and the schemas instead of a check of the signature. */
+    public BiConsumer<String, List<String>> signatureRecorder;
 
     /** @param parentPackage package of the generated classes, without the last part, which is the name of the schema */
     protected MultiSchemaTestSupport(String parentPackage) {
@@ -73,14 +73,19 @@ public abstract class MultiSchemaTestSupport {
 
     /**
      * Compiles the schemas and compares the API of the generated classes with the signature file, which has the
-     * name of the first schema. {@link SignatureGenerator} finds these tests by the tag {@code signature}.
+     * name of the first schema. {@code SignatureGenerator} finds these tests by the tag {@code signature}.
      */
     protected void checkSignature(String... schemas) throws Exception {
         if (signatureRecorder != null) {
             signatureRecorder.accept(packageName(schemas[0]), List.of(schemas));
             return;
         }
-        test(List.of(schemas)).checkSignature(SignatureGenerator.fileName(schemas[0]));
+        test(List.of(schemas)).checkSignature(signatureFileName(schemas[0]));
+    }
+
+    /** Name of the signature file for a schema. Also used by {@code SignatureGenerator}. */
+    public static String signatureFileName(String schema) {
+        return schema.replaceFirst("(\\.bind)?\\.xsd$", "") + ".sig";
     }
 
     /** Checks that the schemas can be compiled. For schemas without types, which have no classes to compare. */
