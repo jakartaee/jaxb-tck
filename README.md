@@ -70,18 +70,28 @@ The TCK can then be executed against a compatible implementation from the
 `dist/target/stage/jakarta-xml-bind-tck/bin/` project (this is a separate Maven project, not part of
 the reactor above):
 
-Run the tests, for example with the schema compiler and the schema generator of an implementation
-unpacked in `$IMPL_HOME`:
+Run the tests with one of the profiles of `bin/pom.xml`:
 
 ```
 cd dist/target/stage/jakarta-xml-bind-tck/bin
-mvn -B clean verify -Djakarta.xml.bind.tck.xjc="$IMPL_HOME/bin/xjc.sh" \
-                    -Djakarta.xml.bind.tck.schemagen="$IMPL_HOME/bin/schemagen.sh"
+mvn -B clean verify -Dtck.forkCount=8
 ```
 
-The implementation under test is set with the `xml.bind-impl.*` properties of `bin/pom.xml`.
-The schema compiler and the schema generator run either as a class in the test JVM
-(`jakarta.xml.bind.tck.xjc.class`, `jakarta.xml.bind.tck.schemagen.class`) or as a command
+Without `-P`, the profile `jaxb-ri` is used. Another profile is selected with `-P <profile>`:
+
+| Profile | Implementation under test |
+|---|---|
+| `jaxb-ri` (default) | Eclipse Implementation of XML Binding from Maven (`com.sun.xml.bind`), schema compiler and schema generator in the test JVM |
+| `jaxb-gf` | the same with the `org.glassfish.jaxb` artifacts |
+| `jaxb-dist` | the `com.sun.xml.bind:jaxb-ri` zip, unpacked to `target/tested-dist`; its `xjc.sh` and `schemagen.sh` run as commands; needs a release with the 4.1 API, a 4.0.x zip fails the API signature test |
+| `moxy` | EclipseLink MOXy from Maven, schema compiler in the test JVM, no schema generator |
+| `moxy-dist` | the `org.eclipse.persistence:moxy-standalone` zip; its `jaxb-compiler.sh` runs as a command, no schema generator |
+
+The versions are those the TCK was built with; `-Djaxb-ri.version=` and `-Dmoxy.version=` change them.
+
+For another implementation, set the `xml.bind-impl.*`, `xml.bind-xjc.*` and `xml.bind-jxc.*` properties
+of `bin/pom.xml`, or add a profile. The schema compiler and the schema generator run either as a class
+in the test JVM (`jakarta.xml.bind.tck.xjc.class`, `jakarta.xml.bind.tck.schemagen.class`) or as a command
 (`jakarta.xml.bind.tck.xjc`, `jakarta.xml.bind.tck.schemagen`); exactly one of each pair is set.
 Other settings, such as `tck.forkCount`, `tck.excludedGroups` and `tck.timeout`, are described
 in `bin/pom.xml` and in the user guide in `docs`.
@@ -111,10 +121,11 @@ the license text included in every source file.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions go to the Jakarta XML Binding project,
-an Eclipse EE4J specification project.
+Contributions are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md)
+before submitting changes. Before a contribution can be accepted, contributors
+must sign the
+[Eclipse Contributor Agreement (ECA)](http://www.eclipse.org/legal/ECA.php).
 
-* Sign the [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php) before you contribute.
 * Open pull requests against `main`.
 * Report bugs and file TCK challenges as [issues](https://github.com/jakartaee/jaxb-tck/issues);
   challenges follow the [Jakarta EE TCK process](https://jakarta.ee/committees/specification/tckprocess/).
