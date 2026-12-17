@@ -25,7 +25,7 @@
     <parent>
         <groupId>jakarta.xml.bind</groupId>
         <artifactId>jakarta.xml.bind-tck-impl</artifactId>
-        <version>4.1.0-SNAPSHOT</version>
+        <version>${project.version}</version>
     </parent>
 
     <artifactId>jakarta.xml.bind-tck-impl-tests-schema_bind</artifactId>
@@ -36,16 +36,15 @@
 
     <dependencies>
         <dependency>
-            <groupId>${xml.bind-impl.groupId}</groupId>
-            <artifactId>${xml.bind-impl.artifactId}</artifactId>
-            <version>${xml.bind-impl.version}</version>
+            <groupId>\${xml.bind-impl.groupId}</groupId>
+            <artifactId>\${xml.bind-impl.artifactId}</artifactId>
+            <version>\${xml.bind-impl.version}</version>
             <scope>test</scope>
         </dependency>
-        <!-- needed only with jakarta.xml.bind.tck.xjc.class -->
         <dependency>
-            <groupId>${xml.bind-xjc.groupId}</groupId>
-            <artifactId>${xml.bind-xjc.artifactId}</artifactId>
-            <version>${xml.bind-xjc.version}</version>
+            <groupId>\${xml.bind-xjc.groupId}</groupId>
+            <artifactId>\${xml.bind-xjc.artifactId}</artifactId>
+            <version>\${xml.bind-xjc.version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>

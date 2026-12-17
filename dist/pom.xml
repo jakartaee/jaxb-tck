@@ -41,6 +41,8 @@
         <tck.ci.name>Eclipse JAXB</tck.ci.name>
         <tck.ci.url>https://projects.eclipse.org/projects/ee4j.jaxb-impl</tck.ci.url>
         <tck.ci.version>4.0.10</tck.ci.version>
+        <!-- EclipseLink MOXy, for the profiles moxy and moxy-dist of the runner in bin/ -->
+        <moxy.version>6.0.0-M1</moxy.version>
         <tck.spec.url>https://jakarta.ee/specifications/xml.bind/${tck.majorVersion}.${tck.minorVersion}/</tck.spec.url>
     </properties>
 

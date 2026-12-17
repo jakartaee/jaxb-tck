@@ -41,10 +41,8 @@
             <outputDirectory>docs</outputDirectory>
             <includes>
                 <include>README.md</include>
-                <include>TCK_Excludes.md</include>
             </includes>
-    <!--            TODO: as soon as the runner is ready -->
-    <!--            <filtered>true</filtered>-->
+            <filtered>true</filtered>
         </fileSet>
         <fileSet>
             <directory>${project.build.scriptSourceDirectory}</directory>
