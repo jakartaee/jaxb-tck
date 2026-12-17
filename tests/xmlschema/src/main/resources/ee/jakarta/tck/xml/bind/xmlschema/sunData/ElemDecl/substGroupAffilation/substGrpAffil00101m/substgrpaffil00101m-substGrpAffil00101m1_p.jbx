@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookStore"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookStore"> 
   <void property="publication"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,9 +27,9 @@
       <string>ElemDecl/substGroupAffilation</string> 
       <string>Book</string> 
      </object> 
-     <class>javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.BookType"> 
       <void property="author"> 
        <void method="add"> 
         <string>Ernest Hemingway</string> 
@@ -47,11 +47,11 @@
       <string>ElemDecl/substGroupAffilation</string> 
       <string>Magazine</string> 
      </object> 
-     <class>javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.MagazineType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.MagazineType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.MagazineType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00101m.substgrpaffil00101m.MagazineType"> 
       <void property="date"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
         <string>2002</string> 
        </object> 
       </void> 

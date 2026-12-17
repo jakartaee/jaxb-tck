@@ -19,41 +19,41 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesc003.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesc003.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.particles.particlesc003.Elem"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesc003.Elem"> 
      <void property="any"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>b</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>http://foo</string> 
         <string>b</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>xmlns</string> 
         <string>b</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>b</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>b</string> 
         <string></string> 

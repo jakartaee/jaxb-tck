@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-NMTOKEN-enumeration-1-NS</string> 
    <string>NISTSchema-SV-IV-atomic-NMTOKEN-enumeration-1</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_1.NISTSchemaSVIVAtomicNMTOKENEnumeration1Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_1.NISTSchemaSVIVAtomicNMTOKENEnumeration1Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_1.NISTSchemaSVIVAtomicNMTOKENEnumeration1Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_1.NISTSchemaSVIVAtomicNMTOKENEnumeration1Type" method="valueOf"> 
    <string>INTERNET_WILL_THAT_TO_MAD</string> 
   </object> 
  </object> 

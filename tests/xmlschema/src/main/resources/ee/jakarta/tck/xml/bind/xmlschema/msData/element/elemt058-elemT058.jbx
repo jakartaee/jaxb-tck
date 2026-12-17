@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elemt058.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt058.Root"> 
   <void property="test1"> 
    <object class="jakarta.xml.bind.JAXBElement">
     <object class="javax.xml.namespace.QName"> 
@@ -38,10 +38,10 @@
    <int>1</int> 
   </void> 
   <void property="test4"> 
-   <object class="javasoft.sqe.tests.element.elemt058.RCA"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt058.RCA"> 
     <void property="x"> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>x</string> 
        <string></string> 
@@ -51,10 +51,10 @@
    </object> 
   </void> 
   <void property="test5"> 
-   <object class="javasoft.sqe.tests.element.elemt058.ECA"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt058.ECA"> 
     <void property="x"> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>x</string> 
        <string></string> 
@@ -62,14 +62,14 @@
      </void> 
     </void> 
     <void property="y"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>y</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="z"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>z</string> 
       <string></string> 

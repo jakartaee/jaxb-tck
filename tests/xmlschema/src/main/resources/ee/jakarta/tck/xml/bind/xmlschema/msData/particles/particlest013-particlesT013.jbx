@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlest013.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlest013.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.R"> 
     <void property="c1OrC2OrC3"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
@@ -29,14 +29,14 @@
         <string></string> 
         <string>c3</string> 
        </object> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -48,14 +48,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -67,14 +67,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -86,14 +86,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -105,14 +105,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -124,14 +124,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -143,14 +143,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -162,14 +162,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -181,14 +181,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -200,14 +200,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -219,14 +219,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -238,14 +238,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -257,14 +257,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -276,14 +276,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -295,14 +295,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -314,14 +314,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -333,14 +333,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -352,14 +352,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -371,14 +371,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -390,14 +390,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -409,14 +409,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -428,14 +428,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -447,14 +447,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -466,14 +466,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -485,14 +485,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -504,14 +504,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -523,14 +523,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -542,14 +542,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -561,14 +561,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -580,14 +580,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -599,14 +599,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -618,14 +618,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -637,14 +637,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -656,14 +656,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -675,14 +675,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -694,14 +694,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -713,14 +713,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -732,14 +732,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -751,14 +751,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -770,14 +770,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -789,14 +789,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -808,14 +808,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -827,14 +827,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -846,14 +846,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -865,14 +865,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -884,14 +884,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -903,14 +903,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -922,14 +922,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -941,14 +941,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -960,14 +960,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -979,14 +979,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -998,14 +998,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1017,14 +1017,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1036,14 +1036,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1055,14 +1055,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1074,14 +1074,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1093,14 +1093,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1112,14 +1112,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1131,14 +1131,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1150,14 +1150,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1169,14 +1169,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1188,14 +1188,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1207,14 +1207,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1226,14 +1226,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1245,14 +1245,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1264,14 +1264,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1283,14 +1283,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1302,14 +1302,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1321,14 +1321,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1340,14 +1340,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1359,14 +1359,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1378,14 +1378,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1397,14 +1397,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1416,14 +1416,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1435,14 +1435,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1454,14 +1454,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1473,14 +1473,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1492,14 +1492,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1511,14 +1511,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1530,14 +1530,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1549,14 +1549,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1568,14 +1568,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1587,14 +1587,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1606,14 +1606,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1625,14 +1625,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1644,14 +1644,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1663,14 +1663,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1682,14 +1682,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1701,14 +1701,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1720,14 +1720,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1739,14 +1739,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1758,14 +1758,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1777,14 +1777,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1796,14 +1796,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1815,14 +1815,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1834,14 +1834,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1853,14 +1853,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1872,14 +1872,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1891,14 +1891,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1910,14 +1910,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1929,14 +1929,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1948,14 +1948,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1967,14 +1967,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -1986,14 +1986,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2005,14 +2005,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2024,14 +2024,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2043,14 +2043,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2062,14 +2062,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2081,14 +2081,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2100,14 +2100,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2119,14 +2119,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2138,14 +2138,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2157,14 +2157,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2176,14 +2176,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2195,14 +2195,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2214,14 +2214,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2233,14 +2233,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2252,14 +2252,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2271,14 +2271,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2290,14 +2290,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2309,14 +2309,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2328,14 +2328,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2347,14 +2347,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2366,14 +2366,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2385,14 +2385,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2404,14 +2404,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2423,14 +2423,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2442,14 +2442,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2461,14 +2461,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2480,14 +2480,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2499,14 +2499,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2518,14 +2518,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2537,14 +2537,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2556,14 +2556,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2575,14 +2575,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2594,14 +2594,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2613,14 +2613,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2632,14 +2632,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2651,14 +2651,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2670,14 +2670,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2689,14 +2689,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2708,14 +2708,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2727,14 +2727,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2746,14 +2746,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2765,14 +2765,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2784,14 +2784,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2803,14 +2803,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2822,14 +2822,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2841,14 +2841,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2860,14 +2860,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2879,14 +2879,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2898,14 +2898,14 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.particles.particlest013.Bar</class> 
-       <class>javasoft.sqe.tests.particles.particlest013.B</class> 
-       <object class="javasoft.sqe.tests.particles.particlest013.Bar"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlest013.Bar"> 
         <void property="att1"> 
          <string>testing</string> 
         </void> 
         <void property="foo"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
           <null/> 
           <string>foo</string> 
           <string></string> 
@@ -2916,7 +2916,7 @@
      </void> 
     </void> 
     <void property="foo"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>foo</string> 
       <string></string> 

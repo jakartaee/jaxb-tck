@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.identityconstraint.idh017.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh017.Root"> 
   <void property="t"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh017.T"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh017.T"> 
      <void property="col"> 
       <void method="add"> 
        <string> 1 </string> 
@@ -36,7 +36,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh017.T"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh017.T"> 
      <void property="col"> 
       <void method="add"> 
        <string> 1 </string> 
@@ -50,7 +50,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh017.T"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh017.T"> 
      <void property="col"> 
       <void method="add"> 
        <string> 2 </string> 
@@ -64,7 +64,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh017.T"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh017.T"> 
      <void property="col"> 
       <void method="add"> 
        <string> 2 </string> 

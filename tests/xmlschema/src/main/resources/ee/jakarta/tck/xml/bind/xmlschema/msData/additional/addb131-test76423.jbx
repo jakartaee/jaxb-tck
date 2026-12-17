@@ -24,17 +24,17 @@
    <string></string> 
    <string>jsml</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.test76423.JsmlDocumentType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.JsmlDocumentType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.test76423.JsmlDocumentType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.JsmlDocumentType"> 
    <void property="clazz"> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.additional.test76423.ClassType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.ClassType"> 
       <void property="events"> 
-       <object class="javasoft.sqe.tests.additional.test76423.EventsType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.EventsType"> 
         <void property="event"> 
          <void method="add"> 
-          <object class="javasoft.sqe.tests.additional.test76423.EventType"> 
+          <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.EventType"> 
            <void property="desc"> 
             <string>
 					Fired when the singleton instance is created.
@@ -44,7 +44,7 @@
             <string>InstanceCreated</string> 
            </void> 
            <void property="scope"> 
-            <object id="ScopeType0" class="javasoft.sqe.tests.additional.test76423.ScopeType" method="valueOf"> 
+            <object id="ScopeType0" class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.ScopeType" method="valueOf"> 
              <string>CLASS</string> 
             </object> 
            </void> 
@@ -58,7 +58,7 @@
       </void> 
       <void property="property"> 
        <void method="add"> 
-        <object class="javasoft.sqe.tests.additional.test76423.PropertyType"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test76423.PropertyType"> 
          <void property="desc"> 
           <string>
 				Singleton instance, initialized on first access.

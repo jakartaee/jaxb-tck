@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementWrapper;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementWrapper;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElementWrapper
@@ -35,10 +35,10 @@ public class src11Test extends J2XTestSupport {
 
     public src11Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11.src11",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11.CoverType"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11.src11",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11.CoverType"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlElementWrapper/src11/src11.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/property_fields/XmlElementWrapper/src11/src11.java"
             });
     }
 

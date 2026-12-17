@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.addb096.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb096.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.additional.addb096.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb096.Elem"> 
     <void property="att1"> 
      <string>123</string> 
     </void> 
@@ -32,7 +32,7 @@
      <string>abc</string> 
     </void> 
     <void property="groupElem"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>groupElem</string> 
       <string></string> 

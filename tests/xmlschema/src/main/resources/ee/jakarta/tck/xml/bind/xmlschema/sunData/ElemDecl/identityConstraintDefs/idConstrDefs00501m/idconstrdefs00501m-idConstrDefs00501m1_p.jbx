@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root"> 
   <void property="person"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
      <void property="ssn"> 
       <string>s007</string> 
      </void> 
@@ -32,7 +32,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
      <void property="ssn"> 
       <string>s008</string> 
      </void> 
@@ -42,7 +42,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00501m.idconstrdefs00501m.Root$Person"> 
      <void property="ssn"> 
       <string>s009</string> 
      </void> 

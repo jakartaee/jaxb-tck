@@ -24,9 +24,9 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgi004.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgi004.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgi004.Foo"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgi004.Foo"> 
    <void property="a"> 
     <object class="java.math.BigInteger"> 
      <string>1</string> 

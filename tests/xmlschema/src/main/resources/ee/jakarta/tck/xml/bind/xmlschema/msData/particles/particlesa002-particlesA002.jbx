@@ -19,18 +19,18 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesa002.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesa002.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesa002.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesa002.Elem"> 
     <void property="elem"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>elem</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="elem1"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>elem1</string> 
       <string></string> 
@@ -39,7 +39,7 @@
    </object> 
   </void> 
   <void property="elem1"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <null/> 
     <string>elem1</string> 
     <string></string> 

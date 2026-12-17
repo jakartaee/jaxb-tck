@@ -24,11 +24,11 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.idrefs.idrefs_maxlength002.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.idrefs.idrefs_maxlength002.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object id="FooType0" class="javasoft.sqe.tests.datatypes.facets.idrefs.idrefs_maxlength002.FooType"> 
+  <object id="FooType0" class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.idrefs.idrefs_maxlength002.FooType"> 
    <void property="foo"> 
-    <object class="javasoft.sqe.tests.datatypes.facets.idrefs.idrefs_maxlength002.Foo"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.idrefs.idrefs_maxlength002.Foo"> 
      <void property="id1Attr"> 
       <string>foofo</string> 
      </void> 

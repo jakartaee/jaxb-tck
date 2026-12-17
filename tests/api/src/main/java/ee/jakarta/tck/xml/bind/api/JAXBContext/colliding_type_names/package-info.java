@@ -27,4 +27,4 @@
                        namespaceURI="http://www.w3.org/2001/XMLSchema")
           }
 )
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.colliding_type_names;
+package ee.jakarta.tck.xml.bind.api.JAXBContext.colliding_type_names;

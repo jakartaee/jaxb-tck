@@ -28,42 +28,42 @@
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
   <object class="java.util.ArrayList"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1996-07</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1989-07</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1998-06</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>2001-11</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1986-07</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1983-08</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>2024-01</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1977-01</string> 
     </object> 
    </void> 

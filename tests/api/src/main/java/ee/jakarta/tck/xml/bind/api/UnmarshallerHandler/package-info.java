@@ -17,4 +17,4 @@
 /**
  * getResult tests. (content tree test)
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshallerHandler;
+package ee.jakarta.tck.xml.bind.api.UnmarshallerHandler;

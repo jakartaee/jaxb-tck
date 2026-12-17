@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.int_.mininclusive.mininclusive_1;
+package ee.jakarta.tck.xml.bind.schema2java.int_.mininclusive.mininclusive_1;
 
 import jakarta.xml.bind.*;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * minInclusive1 GetSet Tree Content tests
@@ -39,7 +39,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class minInclusive1_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public minInclusive1_GetSetCTTest() {
-        super("javasoft.sqe.tests.int_.mininclusive.mininclusive_1", "minInclusive-1.xsd", "minInclusive-1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.int_.mininclusive.mininclusive_1", "minInclusive-1.xsd", "minInclusive-1.xsd");
     }
 
     /**

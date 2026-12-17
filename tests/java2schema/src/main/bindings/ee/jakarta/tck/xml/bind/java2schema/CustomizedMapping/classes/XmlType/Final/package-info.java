@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/Final") }
           ) 
 @XmlAccessorType(FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.Final;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Final;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

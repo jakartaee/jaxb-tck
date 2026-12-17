@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.group.grouph005.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.group.grouph005.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.group.grouph005.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.group.grouph005.Elem"> 
     <void property="x1AndX2OrY1"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
@@ -30,8 +30,8 @@
         <string>x1</string> 
        </object> 
        <class>java.lang.Object</class> 
-       <class>javasoft.sqe.tests.group.grouph005.A</class> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.group.grouph005.A</class> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>x1</string> 
         <string></string> 
@@ -45,8 +45,8 @@
         <string>x2</string> 
        </object> 
        <class>java.lang.Object</class> 
-       <class>javasoft.sqe.tests.group.grouph005.A</class> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.group.grouph005.A</class> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>x2</string> 
         <string></string> 

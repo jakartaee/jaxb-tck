@@ -16,7 +16,7 @@
  */
 
 /**
- * Binding classes of the tests in {@code javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector}.
+ * Binding classes of the tests in {@code ee.jakarta.tck.xml.bind.api.JAXBIntrospector}.
  */
 @jakarta.xml.bind.annotation.XmlSchema(namespace = "jck-jaxb-test/Introspector")
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding;
+package ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding;

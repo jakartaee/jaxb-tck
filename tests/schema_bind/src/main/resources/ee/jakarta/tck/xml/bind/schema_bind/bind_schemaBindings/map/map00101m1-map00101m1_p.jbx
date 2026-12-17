@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0_04" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.map.map00101m1.TestRoot"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.map.map00101m1.TestRoot"> 
   <boolean>true</boolean> 
  </object> 
 </java> 

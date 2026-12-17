@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.positiveinteger.mininclusive.mininclusive_4;
+package ee.jakarta.tck.xml.bind.schema2java.positiveinteger.mininclusive.mininclusive_4;
 
 import jakarta.xml.bind.*;
 import java.math.BigInteger;
@@ -24,7 +24,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * minInclusive4 Validate Tree Content tests
@@ -39,7 +39,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class minInclusive4_ValidateCTTest extends GeneratedCodeTestSupport {
 
     public minInclusive4_ValidateCTTest() {
-        super("javasoft.sqe.tests.positiveinteger.mininclusive.mininclusive_4", "minInclusive-4.xsd", "minInclusive-4.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.positiveinteger.mininclusive.mininclusive_4", "minInclusive-4.xsd", "minInclusive-4.xsd");
     }
 
 

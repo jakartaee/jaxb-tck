@@ -19,33 +19,33 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined._002.test.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Root"> 
   <void property="item"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined._002.test.B"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.B"> 
      <void property="foo"> 
-      <object class="javasoft.sqe.tests.combined._002.test.Empty"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Empty"/> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined._002.test.B"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.B"> 
      <void property="foo"> 
-      <object class="javasoft.sqe.tests.combined._002.test.Empty"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Empty"/> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined._002.test.Dr"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Dr"> 
      <void property="foo"> 
-      <object class="javasoft.sqe.tests.combined._002.test.Empty"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Empty"/> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined._002.test.Drr"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Drr"> 
      <void property="foo"> 
-      <object class="javasoft.sqe.tests.combined._002.test.Empty"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._002.test.Empty"/> 
      </void> 
     </object> 
    </void> 

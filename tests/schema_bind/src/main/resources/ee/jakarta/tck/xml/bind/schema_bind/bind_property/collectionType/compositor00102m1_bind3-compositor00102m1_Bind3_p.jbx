@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.collectiontype.compositor00102m1_bind3.A"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.collectiontype.compositor00102m1_bind3.A"> 
   <void property="testChoice"> 
    <object class="jakarta.xml.bind.JAXBElement">
     <object class="javax.xml.namespace.QName"> 
@@ -27,8 +27,8 @@
      <string>date</string> 
     </object> 
     <class>javax.xml.datatype.XMLGregorianCalendar</class> 
-    <class>javasoft.sqe.tests.collectiontype.compositor00102m1_bind3.A</class> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <class>ee.jakarta.tck.xml.bind.schema_bind.collectiontype.compositor00102m1_bind3.A</class> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>2005-09-05</string> 
     </object> 
    </object> 

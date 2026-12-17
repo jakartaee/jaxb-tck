@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesm002.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesm002.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesm002.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesm002.R"> 
     <void property="c1AndC2"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
@@ -30,8 +30,8 @@
         <string>c1</string> 
        </object> 
        <class>java.lang.Object</class> 
-       <class>javasoft.sqe.tests.particles.particlesm002.B</class> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlesm002.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>c1</string> 
         <string></string> 
@@ -42,8 +42,8 @@
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
        <class>java.lang.Object</class> 
-       <class>javasoft.sqe.tests.particles.particlesm002.B</class> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlesm002.B</class> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>c1</string> 
         <string></string> 

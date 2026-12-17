@@ -24,9 +24,9 @@
    <string>derivationMethod</string> 
    <string>b</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.derivationmethod.derivationmethod00101m.derivationmethod00101m1.B</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.derivationmethod.derivationmethod00101m.derivationmethod00101m1.B</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.derivationmethod.derivationmethod00101m.derivationmethod00101m1.B"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.derivationmethod.derivationmethod00101m.derivationmethod00101m1.B"> 
    <void property="q"> 
     <int>1</int> 
    </void> 

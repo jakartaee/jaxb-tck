@@ -24,8 +24,8 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgl008.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgl008.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgl008.Foo"/> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgl008.Foo"/> 
  </object> 
 </java> 

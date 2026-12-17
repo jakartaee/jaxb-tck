@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.Root"> 
   <void property="head"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,9 +27,9 @@
       <string>ElemDecl/disallowedSubst</string> 
       <string>Member1</string> 
      </object> 
-     <class>javasoft.sqe.tests.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.DerivedFromType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.DerivedFromType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.DerivedFromType"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.disallowedsubst.disallowedsubst00503m.disallowedsubst00503m1.DerivedFromType"/> 
     </object> 
    </void> 
   </void> 

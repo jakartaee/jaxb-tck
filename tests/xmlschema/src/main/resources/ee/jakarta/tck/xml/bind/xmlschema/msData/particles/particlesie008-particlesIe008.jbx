@@ -24,11 +24,11 @@
    <string>http://xsdtesting</string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.particles.particlesie008.Testing</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlesie008.Testing</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.particles.particlesie008.Testing"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesie008.Testing"> 
    <void property="e2"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>http://xsdtesting</string> 
      <string>a:e2</string> 
      <string></string> 

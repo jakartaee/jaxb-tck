@@ -19,17 +19,17 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.addb088.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb088.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.addb088.Any"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb088.Any"> 
      <void property="any"> 
-      <object class="javasoft.sqe.tests.additional.addb088.Doc1"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb088.Doc1"> 
        <void property="elem1"> 
         <void method="add"> 
-         <object class="javasoft.sqe.tests.additional.addb088.Any1"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb088.Any1"> 
           <void property="bbb"> 
-           <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+           <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
             <string>http://importedXSD</string> 
             <string>i:bbb</string> 
             <string></string> 
@@ -40,9 +40,9 @@
        </void> 
        <void property="elem2"> 
         <void method="add"> 
-         <object class="javasoft.sqe.tests.additional.addb088.Any1"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb088.Any1"> 
           <void property="bbb"> 
-           <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+           <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
             <string>http://importedXSD</string> 
             <string>i:bbb</string> 
             <string></string> 

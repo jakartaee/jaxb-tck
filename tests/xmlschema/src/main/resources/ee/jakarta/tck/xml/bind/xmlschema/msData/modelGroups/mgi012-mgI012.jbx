@@ -24,9 +24,9 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgi012.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgi012.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgi012.Foo"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgi012.Foo"> 
    <void property="c"> 
     <boolean>false</boolean> 
    </void> 

@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.substgroupaffilation.substgrpaffil00201m.substgrpaffil00201m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.substgroupaffilation.substgrpaffil00201m.substgrpaffil00201m.Root"> 
   <void property="separator"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <string>ElemDecl/substGroupAffilation</string> 
     <string>Separator</string> 
     <string></string> 
@@ -36,7 +36,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>ElemDecl/substGroupAffilation</string> 
       <string>SuperElement</string> 
       <string></string> 
@@ -51,7 +51,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>ElemDecl/substGroupAffilation</string> 
       <string>SuperSuperElement</string> 
       <string></string> 
@@ -66,7 +66,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>ElemDecl/substGroupAffilation</string> 
       <string>Element</string> 
       <string></string> 
@@ -78,7 +78,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>ElemDecl/substGroupAffilation</string> 
       <string>Element</string> 
       <string></string> 

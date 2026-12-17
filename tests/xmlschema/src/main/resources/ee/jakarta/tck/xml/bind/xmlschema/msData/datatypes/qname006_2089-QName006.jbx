@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.qname.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.qname.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.qname.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.qname.ComplexfooType"> 
     <void property="compFoo"> 
      <object class="javax.xml.namespace.QName"> 
       <string>myNamespace</string> 

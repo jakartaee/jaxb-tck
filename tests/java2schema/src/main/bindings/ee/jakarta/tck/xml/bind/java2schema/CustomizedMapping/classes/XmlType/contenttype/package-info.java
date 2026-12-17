@@ -16,7 +16,7 @@
  */
 
 @XmlAccessorType(PUBLIC_MEMBER)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.contenttype;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.contenttype;
 
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import static jakarta.xml.bind.annotation.XmlAccessType.PUBLIC_MEMBER;

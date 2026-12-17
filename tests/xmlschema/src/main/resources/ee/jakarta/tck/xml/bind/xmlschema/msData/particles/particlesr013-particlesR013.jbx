@@ -19,33 +19,33 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesr013.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesr013.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesr013.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesr013.R"> 
     <void property="any"> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>e2</string> 
        <string></string> 
       </object> 
      </void> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>e1</string> 
        <string></string> 
       </object> 
      </void> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>e1</string> 
        <string></string> 
       </object> 
      </void> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>e2</string> 
        <string></string> 
@@ -53,7 +53,7 @@
      </void> 
     </void> 
     <void property="foo"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>foo</string> 
       <string></string> 

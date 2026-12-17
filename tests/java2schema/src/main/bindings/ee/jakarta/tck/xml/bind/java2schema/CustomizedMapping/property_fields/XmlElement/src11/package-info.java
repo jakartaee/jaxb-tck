@@ -16,4 +16,4 @@
  */
 
 @jakarta.xml.bind.annotation.XmlSchema (namespace="http://a.b.c", elementFormDefault=jakarta.xml.bind.annotation.XmlNsForm.QUALIFIED)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElement.src11;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElement.src11;

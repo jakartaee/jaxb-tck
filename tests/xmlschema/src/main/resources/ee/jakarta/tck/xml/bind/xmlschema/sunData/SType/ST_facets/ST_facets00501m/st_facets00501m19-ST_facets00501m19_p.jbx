@@ -19,105 +19,105 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.Root"> 
   <void property="value"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_00_Ạ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_0_Ọ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_0_AỸ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_10_Ἀ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_1_Ἂ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_1_AἝ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_20_Ἐ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_2_Ἒ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_2_AἝ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_30_Ἠ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_3_Ἲ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_3_AὍ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_40_Ὀ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_4_Ὂ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_4_AὍ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_50_Ὑ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_60_Ὓ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_70_Ὕ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_80_Ὗ</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.stype.st_facets.st_facets00501m.st_facets00501m19.S" method="valueOf"> 
      <string>A_90_Ὑ</string> 
     </object> 
    </void> 

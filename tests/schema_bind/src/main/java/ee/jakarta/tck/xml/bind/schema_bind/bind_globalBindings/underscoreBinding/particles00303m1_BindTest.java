@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_globalBindings.underscoreBinding;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_globalBindings.underscoreBinding;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization of underscore handling: underscoreBinding="asCharInWord". (valid schema with bindinfo)
@@ -34,7 +34,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class particles00303m1_BindTest extends XjcTestSupport {
 
     public particles00303m1_BindTest() {
-        super("javasoft.sqe.tests.underscorebinding.particles00303m1_bind", "particles00303m1_Bind.bind.xsd", "particles00303m1_Bind.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.underscorebinding.particles00303m1_bind", "particles00303m1_Bind.bind.xsd", "particles00303m1_Bind.bind.xsd");
     }
 
     /**

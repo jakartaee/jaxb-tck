@@ -24,9 +24,9 @@
    <string>pSubstitutions</string> 
    <string>e</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.psubstitutions.psubstitutions00102m.psubstitutions00102m.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.psubstitutions.psubstitutions00102m.psubstitutions00102m.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.psubstitutions.psubstitutions00102m.psubstitutions00102m.A"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.psubstitutions.psubstitutions00102m.psubstitutions00102m.A"> 
    <void property="c"> 
     <void method="add"> 
      <int>1</int> 

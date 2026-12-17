@@ -24,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.negativeinteger.negativeinteger_minexclusive004.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.negativeinteger.negativeinteger_minexclusive004.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.negativeinteger.negativeinteger_minexclusive004.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.negativeinteger.negativeinteger_minexclusive004.FooType"> 
    <void property="foo"> 
     <int>-5</int> 
    </void> 

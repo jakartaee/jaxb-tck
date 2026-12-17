@@ -24,9 +24,9 @@
    <string>NISTSchema-NCName-enumeration-4-NS</string> 
    <string>NISTSchema-NCName-enumeration-4</string> 
   </object> 
-  <class>javasoft.sqe.tests.ncname.enumeration.enumeration_4.NISTSchemaNCNameEnumeration4Type</class> 
+  <class>ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_4.NISTSchemaNCNameEnumeration4Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ncname.enumeration.enumeration_4.NISTSchemaNCNameEnumeration4Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_4.NISTSchemaNCNameEnumeration4Type" method="valueOf"> 
    <string>FTHE_REACH_DOCUMENTS_NEWCOME</string> 
   </object> 
  </object> 

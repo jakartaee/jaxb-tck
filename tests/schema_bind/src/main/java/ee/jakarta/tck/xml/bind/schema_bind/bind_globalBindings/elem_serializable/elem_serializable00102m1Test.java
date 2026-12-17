@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_globalBindings.elem_serializable;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_globalBindings.elem_serializable;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Global customization of elem_serializable. (valid schema with
@@ -38,7 +38,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class elem_serializable00102m1Test extends XjcTestSupport {
 
     public elem_serializable00102m1Test() {
-        super("javasoft.sqe.tests.elem_serializable.elem_serializable00102m1", "elem_serializable00102m1.xsd", "elem_serializable00102m1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.elem_serializable.elem_serializable00102m1", "elem_serializable00102m1.xsd", "elem_serializable00102m1.xsd");
     }
 
     /**

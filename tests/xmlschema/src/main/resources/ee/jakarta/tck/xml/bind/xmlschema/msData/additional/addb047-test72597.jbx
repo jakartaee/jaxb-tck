@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.test72597.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72597.Root"> 
   <void property="a"> 
-   <object class="javasoft.sqe.tests.additional.test72597.A"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72597.A"> 
     <void property="part"> 
      <void method="add"> 
-      <object class="javasoft.sqe.tests.additional.test72597.A$Part"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72597.A$Part"> 
        <void property="number"> 
         <object class="java.math.BigInteger"> 
          <string>1</string> 
@@ -41,7 +41,7 @@
       </object> 
      </void> 
      <void method="add"> 
-      <object class="javasoft.sqe.tests.additional.test72597.A$Part"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72597.A$Part"> 
        <void property="number"> 
         <object class="java.math.BigInteger"> 
          <string>2</string> 

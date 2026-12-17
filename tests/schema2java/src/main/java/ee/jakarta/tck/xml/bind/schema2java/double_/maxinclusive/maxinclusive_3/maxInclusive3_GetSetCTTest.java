@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.double_.maxinclusive.maxinclusive_3;
+package ee.jakarta.tck.xml.bind.schema2java.double_.maxinclusive.maxinclusive_3;
 
 import jakarta.xml.bind.*;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * maxInclusive3 GetSet Tree Content tests
@@ -41,7 +41,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class maxInclusive3_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public maxInclusive3_GetSetCTTest() {
-        super("javasoft.sqe.tests.double_.maxinclusive.maxinclusive_3", "maxInclusive-3.xsd", "maxInclusive-3.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.double_.maxinclusive.maxinclusive_3", "maxInclusive-3.xsd", "maxInclusive-3.xsd");
     }
 
     static strictfp boolean equal(double a, double b) { return a == b; };

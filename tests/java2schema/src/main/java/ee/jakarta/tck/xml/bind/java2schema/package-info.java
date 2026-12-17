@@ -1,5 +1,6 @@
 /*
  * Copyright (c) 2026 Contributors to the Eclipse Foundation.
+ * Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
  * terms of the Eclipse Public License v. 2.0, which is available at
@@ -15,7 +16,8 @@
  */
 
 /**
- * Jakarta XML Binding TCK Java to Schema tests (JUnit Jupiter), migrated from the
- * JavaTest based {@code jaxb-tck/tests/java2schema} test suite.
+ * Jakarta XML Binding TCK Java to Schema tests (JUnit Jupiter): tests of the schema generator,
+ * which maps Java classes to XML Schema. Migrated from the JavaTest based
+ * {@code jaxb-tck/tests/java2schema} test suite.
  */
 package ee.jakarta.tck.xml.bind.java2schema;

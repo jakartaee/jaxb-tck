@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root"> 
   <void property="child1OrChild2"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,7 +28,7 @@
       <string>child1</string> 
      </object> 
      <class>java.util.List</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
      <object class="java.util.ArrayList"> 
       <void method="add"> 
        <string>123456</string> 
@@ -48,9 +48,9 @@
       <string>http://foo.com</string> 
       <string>child2</string> 
      </object> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>true</string> 
       </void> 
@@ -60,9 +60,9 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>false</string> 
       </void> 
@@ -72,9 +72,9 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>0</string> 
       </void> 
@@ -84,9 +84,9 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>1</string> 
       </void> 
@@ -96,9 +96,9 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>abcdef</string> 
       </void> 
@@ -108,9 +108,9 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2</class> 
-     <class>javasoft.sqe.tests.combined.xsd022.xsd022.Root</class> 
-     <object class="javasoft.sqe.tests.combined.xsd022.xsd022.Root$Child2"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd022.xsd022.Root$Child2"> 
       <void property="value"> 
        <string>xxxxxxxx</string> 
       </void> 

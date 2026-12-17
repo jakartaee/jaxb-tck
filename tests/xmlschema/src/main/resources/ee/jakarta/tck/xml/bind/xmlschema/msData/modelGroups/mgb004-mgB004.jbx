@@ -24,11 +24,11 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgb004.Bar</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgb004.Bar</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgb004.Bar"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgb004.Bar"> 
    <void property="foo"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <null/> 
      <string>foo</string> 
      <string>test</string> 

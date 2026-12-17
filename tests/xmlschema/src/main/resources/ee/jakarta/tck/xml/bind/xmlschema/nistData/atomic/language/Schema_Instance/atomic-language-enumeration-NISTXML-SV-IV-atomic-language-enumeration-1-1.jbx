@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-language-enumeration-1-NS</string> 
    <string>NISTSchema-SV-IV-atomic-language-enumeration-1</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.language.schema_instance.nistschema_sv_iv_atomic_language_enumeration_1.NISTSchemaSVIVAtomicLanguageEnumeration1Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.language.schema_instance.nistschema_sv_iv_atomic_language_enumeration_1.NISTSchemaSVIVAtomicLanguageEnumeration1Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.language.schema_instance.nistschema_sv_iv_atomic_language_enumeration_1.NISTSchemaSVIVAtomicLanguageEnumeration1Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.language.schema_instance.nistschema_sv_iv_atomic_language_enumeration_1.NISTSchemaSVIVAtomicLanguageEnumeration1Type" method="valueOf"> 
    <string>AS</string> 
   </object> 
  </object> 

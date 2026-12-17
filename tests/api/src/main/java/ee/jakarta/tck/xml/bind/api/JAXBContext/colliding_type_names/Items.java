@@ -17,7 +17,7 @@
  */
      
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.colliding_type_names;
+package ee.jakarta.tck.xml.bind.api.JAXBContext.colliding_type_names;
 
 import java.util.ArrayList;
 import java.util.List;

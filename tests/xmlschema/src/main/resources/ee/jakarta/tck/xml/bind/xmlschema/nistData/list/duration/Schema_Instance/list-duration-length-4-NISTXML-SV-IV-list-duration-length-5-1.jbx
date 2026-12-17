@@ -28,52 +28,52 @@
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
   <object class="java.util.ArrayList"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1918Y9M24DT6H40M48S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1912Y9M26DT3H30M58S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1942Y9M22DT8H40M58S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1940Y9M24DT0H40M48S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1973Y9M28DT6H30M28S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1996Y9M20DT2H0M18S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1910Y9M22DT2H20M48S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1942Y9M27DT2H20M8S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1989Y9M21DT5H0M18S</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
      <string>P1970Y9M23DT4H40M48S</string> 
     </object> 
    </void> 

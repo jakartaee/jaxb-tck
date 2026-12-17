@@ -25,7 +25,7 @@
     <xsd:annotation>
         <xsd:appinfo>
             <jaxb:schemaBindings>
-                <jaxb:package name="javasoft.sqe.tests.schemaBindings_package" />
+                <jaxb:package name="ee.jakarta.tck.xml.bind.schema_bind.schemaBindings_package" />
             </jaxb:schemaBindings>
         </xsd:appinfo>
     </xsd:annotation>

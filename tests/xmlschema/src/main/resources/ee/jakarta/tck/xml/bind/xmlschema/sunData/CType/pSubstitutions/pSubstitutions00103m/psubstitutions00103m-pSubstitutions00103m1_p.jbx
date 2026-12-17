@@ -24,16 +24,16 @@
    <string>pSubstitutions</string> 
    <string>e</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.psubstitutions.psubstitutions00103m.psubstitutions00103m.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.psubstitutions.psubstitutions00103m.psubstitutions00103m.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.psubstitutions.psubstitutions00103m.psubstitutions00103m.B"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.psubstitutions.psubstitutions00103m.psubstitutions00103m.B"> 
    <void property="c"> 
     <void method="add"> 
      <int>1</int> 
     </void> 
    </void> 
    <void property="d"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>2002-04-15</string> 
     </object> 
    </void> 

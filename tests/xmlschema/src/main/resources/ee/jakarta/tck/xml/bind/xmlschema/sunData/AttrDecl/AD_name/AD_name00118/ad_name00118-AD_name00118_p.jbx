@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.attrdecl.ad_name.ad_name00118.ad_name00118.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.attrdecl.ad_name.ad_name00118.ad_name00118.Root"> 
   <void property="aƻA"> 
    <int>0</int> 
   </void> 

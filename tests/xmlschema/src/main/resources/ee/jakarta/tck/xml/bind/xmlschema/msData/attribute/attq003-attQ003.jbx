@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.attribute.attq003.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.attribute.attq003.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.attribute.attq003.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.attribute.attq003.Elem"> 
     <void property="att1"> 
      <string>123</string> 
     </void> 

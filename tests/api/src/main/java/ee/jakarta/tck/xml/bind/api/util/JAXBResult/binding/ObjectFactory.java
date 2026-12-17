@@ -15,9 +15,9 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult.binding;
+package ee.jakarta.tck.xml.bind.api.util.JAXBResult.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult.binding.ObjectFactory;
+import ee.jakarta.tck.xml.bind.api.util.JAXBResult.binding.ObjectFactory;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;

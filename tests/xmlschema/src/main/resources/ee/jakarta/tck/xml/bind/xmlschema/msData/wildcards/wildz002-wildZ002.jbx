@@ -19,20 +19,20 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.wildcards.wildz002.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildz002.Root"> 
   <void property="AAndBAndC"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.wildcards.wildz002.A"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildz002.A"> 
      <void property="any"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>a</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>foo:foo</string> 
         <string></string> 
@@ -42,10 +42,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.wildcards.wildz002.B"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildz002.B"> 
      <void property="any"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>main</string> 
         <string>main:notDeclared</string> 
         <string>
@@ -56,24 +56,24 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.wildcards.wildz002.C"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildz002.C"> 
      <void property="any"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>foo:x</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>bar</string> 
         <string>bar:x</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>xx:x</string> 
         <string></string> 
@@ -83,24 +83,24 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.wildcards.wildz002.D"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildz002.D"> 
      <void property="any"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>foo:x</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>xx:x</string> 
         <string></string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>main</string> 
         <string>a</string> 
         <string>

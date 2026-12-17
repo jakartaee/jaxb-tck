@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.redg7.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.redg7.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.regex.redg7.Regex"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.redg7.Regex"> 
      <void property="att"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
        <string>--12--</string> 
       </object> 
      </void> 

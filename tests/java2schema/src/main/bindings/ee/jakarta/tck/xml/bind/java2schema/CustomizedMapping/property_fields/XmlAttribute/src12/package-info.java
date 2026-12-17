@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/Attribute") }
           )   
 @XmlAccessorType(FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlAttribute.src12;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlAttribute.src12;
           
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

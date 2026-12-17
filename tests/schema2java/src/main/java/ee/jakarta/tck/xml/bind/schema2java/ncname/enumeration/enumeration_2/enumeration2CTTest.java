@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.ncname.enumeration.enumeration_2;
+package ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_2;
 
 import jakarta.xml.bind.JAXBElement;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * Content Tree tests (enumeration-2.xsd)
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class enumeration2CTTest extends GeneratedCodeTestSupport {
 
     public enumeration2CTTest() {
-        super("javasoft.sqe.tests.ncname.enumeration.enumeration_2", "enumeration-2.xsd", "enumeration-2.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_2", "enumeration-2.xsd", "enumeration-2.xsd");
     }
 
     /**

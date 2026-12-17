@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementRef;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElementRef
@@ -35,11 +35,11 @@ public class src08Test extends J2XTestSupport {
 
     public src08Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.Math",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.ObjectFactory",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.Operator"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.Math",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.ObjectFactory",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementRef.src08.Operator"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlElementRef/src08/src08.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/property_fields/XmlElementRef/src08/src08.java"
             });
     }
 

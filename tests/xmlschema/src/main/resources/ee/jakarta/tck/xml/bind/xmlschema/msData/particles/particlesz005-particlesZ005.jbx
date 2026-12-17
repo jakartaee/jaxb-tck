@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesz005.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz005.Root"> 
   <void property="c"> 
    <void method="add"> 
     <string>1</string> 

@@ -24,9 +24,9 @@
    <string>urn:my-namespace</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.particles.particlesz008.ContainMember2Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz008.ContainMember2Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.particles.particlesz008.ContainMember2Type"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz008.ContainMember2Type"> 
    <void property="head2"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object class="javax.xml.namespace.QName"> 

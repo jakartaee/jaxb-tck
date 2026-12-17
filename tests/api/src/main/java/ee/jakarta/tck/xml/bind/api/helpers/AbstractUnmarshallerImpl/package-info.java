@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for AbstractUnmarshallerImpl tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.AbstractUnmarshallerImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.AbstractUnmarshallerImpl;

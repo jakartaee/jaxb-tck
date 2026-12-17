@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.sunData.combined.xsd015;
+package ee.jakarta.tck.xml.bind.xmlschema.sunData.combined.xsd015;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/combined/xsd015/jaxb}.
@@ -28,7 +28,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class Xsd015Test extends MultiSchemaTestSupport {
 
     public Xsd015Test() {
-        super("javasoft.sqe.tests.combined.xsd015");
+        super("ee.jakarta.tck.xml.bind.xmlschema.combined.xsd015");
     }
 
     /**

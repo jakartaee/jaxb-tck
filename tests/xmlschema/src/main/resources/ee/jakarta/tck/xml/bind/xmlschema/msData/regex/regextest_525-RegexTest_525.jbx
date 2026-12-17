@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.regextest_525.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.regextest_525.Doc"> 
   <void property="value"> 
    <string>ab.cc</string> 
   </void> 

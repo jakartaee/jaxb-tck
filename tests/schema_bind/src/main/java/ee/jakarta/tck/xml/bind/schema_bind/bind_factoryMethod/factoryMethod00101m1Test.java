@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_factoryMethod;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_factoryMethod;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization with factoryMethod. (valid schema with bindinfo)
@@ -36,7 +36,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class factoryMethod00101m1Test extends XjcTestSupport {
 
     public factoryMethod00101m1Test() {
-        super("javasoft.sqe.tests.factorymethod00101m1", "factoryMethod00101m1.xsd", "factoryMethod00101m1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.factorymethod00101m1", "factoryMethod00101m1.xsd", "factoryMethod00101m1.xsd");
     }
 
     /**

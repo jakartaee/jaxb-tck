@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorOrder;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorOrder;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlAccessorOrder
@@ -40,9 +40,9 @@ public class XmlAccessorOrder003Test extends J2XTestSupport {
 
     public XmlAccessorOrder003Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorOrder003.XmlAccessorOrder002"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorOrder003.XmlAccessorOrder002"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorOrder003/XmlAccessorOrder003.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlAccessorOrder003/XmlAccessorOrder003.java"
             });
     }
 

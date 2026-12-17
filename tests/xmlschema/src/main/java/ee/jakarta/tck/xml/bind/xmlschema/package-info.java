@@ -15,7 +15,10 @@
  */
 
 /**
- * Jakarta XML Binding TCK XML Schema tests (JUnit Jupiter), migrated from the
- * JavaTest based {@code xml_schema/tests/xml_schema} test suite.
+ * Jakarta XML Binding TCK XML Schema tests (JUnit Jupiter): the W3C and NIST test collections, used to test the
+ * schema compiler and the runtime. Migrated from the JavaTest based {@code xml_schema/tests/xml_schema} test suite.
+ *
+ * <p>There is one class for each folder with schemas, or several for a large one. The schemas and documents are
+ * in the same package of the resources. A test has the name of its JavaTest version.
  */
 package ee.jakarta.tck.xml.bind.xmlschema;

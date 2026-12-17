@@ -30,7 +30,7 @@
 					type=javax.xml.namespace.QName.class
 					) }
 )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType005;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType005;
 
 
 

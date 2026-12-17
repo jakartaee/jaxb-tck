@@ -24,8 +24,8 @@
    <string>http://xsdtesting</string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.particles.particlesid001.Testing</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.particles.particlesid001.Testing</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.particles.particlesid001.Testing"/> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesid001.Testing"/> 
  </object> 
 </java> 

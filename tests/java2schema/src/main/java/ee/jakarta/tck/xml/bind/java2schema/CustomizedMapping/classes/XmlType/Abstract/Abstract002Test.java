@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.Abstract;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Abstract;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElement
@@ -36,12 +36,12 @@ public class Abstract002Test extends J2XTestSupport {
 
     public Abstract002Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.Abstract.Abstract002c",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.Abstract.Abstract002d"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Abstract.Abstract002c",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Abstract.Abstract002d"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/Abstract/package-info.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/Abstract/Abstract002c.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/Abstract/Abstract002d.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/Abstract/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/Abstract/Abstract002c.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/Abstract/Abstract002d.java"
             });
     }
 

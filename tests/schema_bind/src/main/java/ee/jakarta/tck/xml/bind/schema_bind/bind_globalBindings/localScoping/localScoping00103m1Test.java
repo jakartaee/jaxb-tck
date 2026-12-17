@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_globalBindings.localScoping;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_globalBindings.localScoping;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Global customization of localScoping. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class localScoping00103m1Test extends XjcTestSupport {
 
     public localScoping00103m1Test() {
-        super("javasoft.sqe.tests.localscoping.localscoping00103m1", "localScoping00103m1.xsd", "localScoping00103m1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.localscoping.localscoping00103m1", "localScoping00103m1.xsd", "localScoping00103m1.xsd");
     }
 
     /**

@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.name.ad_scope00101m1_bind.ElementWithAttr"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.name.ad_scope00101m1_bind.ElementWithAttr"> 
   <void property="testNumber"> 
    <object class="java.math.BigInteger"> 
     <string>123</string> 

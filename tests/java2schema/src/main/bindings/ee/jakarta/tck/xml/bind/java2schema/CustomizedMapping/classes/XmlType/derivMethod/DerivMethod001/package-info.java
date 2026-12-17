@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/DerivMethod") }
           )   
 @XmlAccessorType(PUBLIC_MEMBER)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.derivMethod.DerivMethod001;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.derivMethod.DerivMethod001;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

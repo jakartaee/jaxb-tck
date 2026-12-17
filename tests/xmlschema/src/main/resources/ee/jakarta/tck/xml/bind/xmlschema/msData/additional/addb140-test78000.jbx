@@ -19,21 +19,21 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.test78000a.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.Doc"> 
   <void property="rootContainer"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test78000a.RootContainerType"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.RootContainerType"> 
      <void property="laxContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.LaxContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.LaxContainerType"> 
        <void property="any"> 
         <object class="jakarta.xml.bind.JAXBElement">
          <object id="QName0" class="javax.xml.namespace.QName"> 
           <string>b</string> 
           <string>test</string> 
          </object> 
-         <class>javasoft.sqe.tests.additional.test78000a.TestType</class> 
+         <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType</class> 
          <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-         <object class="javasoft.sqe.tests.additional.test78000a.TestType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType"> 
           <void property="b1"> 
            <string>a</string> 
           </void> 
@@ -43,9 +43,9 @@
       </object> 
      </void> 
      <void property="skipContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.SkipContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.SkipContainerType"> 
        <void property="any"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>other</string> 
          <string>anyOtherGarbage</string> 
          <string></string> 
@@ -54,13 +54,13 @@
       </object> 
      </void> 
      <void property="strictContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.StrictContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.StrictContainerType"> 
        <void property="any"> 
         <object class="jakarta.xml.bind.JAXBElement">
          <object idref="QName0"/> 
-         <class>javasoft.sqe.tests.additional.test78000a.TestType</class> 
+         <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType</class> 
          <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-         <object class="javasoft.sqe.tests.additional.test78000a.TestType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType"> 
           <void property="b1"> 
            <string>a</string> 
           </void> 
@@ -72,11 +72,11 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test78000a.RootContainerType"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.RootContainerType"> 
      <void property="laxContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.LaxContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.LaxContainerType"> 
        <void property="any"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>other</string> 
          <string>anyOtherGarbage</string> 
          <string></string> 
@@ -85,9 +85,9 @@
       </object> 
      </void> 
      <void property="skipContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.SkipContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.SkipContainerType"> 
        <void property="any"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>other</string> 
          <string>anyOtherGarbage</string> 
          <string></string> 
@@ -96,13 +96,13 @@
       </object> 
      </void> 
      <void property="strictContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.StrictContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.StrictContainerType"> 
        <void property="any"> 
         <object class="jakarta.xml.bind.JAXBElement">
          <object idref="QName0"/> 
-         <class>javasoft.sqe.tests.additional.test78000a.TestType</class> 
+         <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType</class> 
          <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-         <object class="javasoft.sqe.tests.additional.test78000a.TestType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType"> 
           <void property="b1"> 
            <string>a</string> 
           </void> 
@@ -114,15 +114,15 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test78000a.RootContainerType"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.RootContainerType"> 
      <void property="laxContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.LaxContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.LaxContainerType"> 
        <void property="any"> 
         <object class="jakarta.xml.bind.JAXBElement">
          <object idref="QName0"/> 
-         <class>javasoft.sqe.tests.additional.test78000a.TestType</class> 
+         <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType</class> 
          <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-         <object class="javasoft.sqe.tests.additional.test78000a.TestType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType"> 
           <void property="b1"> 
            <string>a</string> 
           </void> 
@@ -132,9 +132,9 @@
       </object> 
      </void> 
      <void property="skipContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.SkipContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.SkipContainerType"> 
        <void property="any"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>b</string> 
          <string>b:test</string> 
          <string></string> 
@@ -143,13 +143,13 @@
       </object> 
      </void> 
      <void property="strictContainer"> 
-      <object class="javasoft.sqe.tests.additional.test78000a.StrictContainerType"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.StrictContainerType"> 
        <void property="any"> 
         <object class="jakarta.xml.bind.JAXBElement">
          <object idref="QName0"/> 
-         <class>javasoft.sqe.tests.additional.test78000a.TestType</class> 
+         <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType</class> 
          <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-         <object class="javasoft.sqe.tests.additional.test78000a.TestType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test78000a.TestType"> 
           <void property="b1"> 
            <string>a</string> 
           </void> 

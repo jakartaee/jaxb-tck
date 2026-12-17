@@ -24,4 +24,4 @@
 )		
 @jakarta.xml.bind.annotation.XmlAccessorOrder(jakarta.xml.bind.annotation.XmlAccessOrder.ALPHABETICAL)
 @jakarta.xml.bind.annotation.XmlAccessorType(jakarta.xml.bind.annotation.XmlAccessType.FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchemaType004;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType004;

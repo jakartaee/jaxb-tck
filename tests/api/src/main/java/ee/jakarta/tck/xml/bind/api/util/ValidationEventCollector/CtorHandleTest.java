@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.ValidationEventCollector;
+package ee.jakarta.tck.xml.bind.api.util.ValidationEventCollector;
 
 import jakarta.xml.bind.util.ValidationEventCollector;
 import jakarta.xml.bind.ValidationEventLocator;

@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00401m.idconstrdefs00401m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00401m.idconstrdefs00401m.Root"> 
   <void property="person"> 
    <void method="add"> 
-    <object id="Root$Person0" class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00401m.idconstrdefs00401m.Root$Person"> 
+    <object id="Root$Person0" class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00401m.idconstrdefs00401m.Root$Person"> 
      <void property="parent"> 
       <object idref="Root$Person0"/> 
      </void> 

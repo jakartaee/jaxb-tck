@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_property.baseType;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_property.baseType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization of attribute baseType property: bind xsd:byte to the primitive type byte. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class AD_scope00101m1_Bind2Test extends XjcTestSupport {
 
     public AD_scope00101m1_Bind2Test() {
-        super("javasoft.sqe.tests.basetype.ad_scope00101m1_bind2", "AD_scope00101m1_Bind2.bind.xsd", "AD_scope00101m1_Bind2.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.basetype.ad_scope00101m1_bind2", "AD_scope00101m1_Bind2.bind.xsd", "AD_scope00101m1_Bind2.bind.xsd");
     }
 
     /**

@@ -24,9 +24,9 @@
    <string>globalBindings/elem_serializable</string> 
    <string>serializableElement</string> 
   </object> 
-  <class>javasoft.sqe.tests.elem_serializable.elem_serializable00102m1.SerializableType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.elem_serializable.elem_serializable00102m1.SerializableType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elem_serializable.elem_serializable00102m1.SerializableType"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.elem_serializable.elem_serializable00102m1.SerializableType"> 
    <void property="attr1"> 
     <string>test</string> 
    </void> 

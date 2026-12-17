@@ -16,4 +16,4 @@
  */
 
 @jakarta.xml.bind.annotation.XmlAccessorType (jakarta.xml.bind.annotation.XmlAccessType.FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit1;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit1;

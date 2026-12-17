@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.string.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.string.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.string.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.string.ComplexfooType"> 
     <void property="compFoo"> 
      <string>#x20 | #xD | #xA | [a-zA-Z0-9] | [-&apos;()+,./:=?;!*#@$_%]</string> 
     </void> 

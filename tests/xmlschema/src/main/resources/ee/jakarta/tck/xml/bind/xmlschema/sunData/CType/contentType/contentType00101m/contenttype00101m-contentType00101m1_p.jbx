@@ -24,9 +24,9 @@
    <string>contentType</string> 
    <string>a</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.contenttype.contenttype00101m.contenttype00101m.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.contenttype.contenttype00101m.contenttype00101m.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.contenttype.contenttype00101m.contenttype00101m.A"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.contenttype.contenttype00101m.contenttype00101m.A"> 
    <void property="attr1"> 
     <int>123</int> 
    </void> 

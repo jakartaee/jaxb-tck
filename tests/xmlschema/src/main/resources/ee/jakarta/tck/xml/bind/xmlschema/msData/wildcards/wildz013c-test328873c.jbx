@@ -24,9 +24,9 @@
    <string>a</string> 
    <string>sub3</string> 
   </object> 
-  <class>javasoft.sqe.tests.wildcards.test328873.Derived4</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.wildcards.test328873.Derived4</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.wildcards.test328873.Derived4"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.test328873.Derived4"> 
    <void property="otherAttributes"> 
     <void method="put"> 
      <object class="javax.xml.namespace.QName"> 

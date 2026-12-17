@@ -21,6 +21,6 @@
   namespace="http://www.example.org",
   elementFormDefault = jakarta.xml.bind.annotation.XmlNsForm.QUALIFIED
 ) 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType004;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType004;
 
 

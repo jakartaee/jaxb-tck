@@ -21,4 +21,4 @@
  * This exception indicates that an error has occured while performing
  *     a validate operation.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.ValidationException;
+package ee.jakarta.tck.xml.bind.api.ValidationException;

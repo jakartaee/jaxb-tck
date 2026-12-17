@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.nonpositiveinteger.pattern.pattern_3;
+package ee.jakarta.tck.xml.bind.schema2java.nonpositiveinteger.pattern.pattern_3;
 
 import jakarta.xml.bind.*;
 import java.math.BigInteger;
@@ -24,7 +24,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * pattern3 GetSet Tree Content tests
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class pattern3_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public pattern3_GetSetCTTest() {
-        super("javasoft.sqe.tests.nonpositiveinteger.pattern.pattern_3", "pattern-3.xsd", "pattern-3.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.nonpositiveinteger.pattern.pattern_3", "pattern-3.xsd", "pattern-3.xsd");
     }
 
     /**

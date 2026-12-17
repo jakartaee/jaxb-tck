@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.cjksymbolsandpunctuation.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.cjksymbolsandpunctuation.Doc"> 
   <void property="value"> 
    <string>　、。〃〄々〆〇〈〉《》「」『』【】〒〓〔〕〖〗〘〙〚〛〜〝〞〟〠〡〢〣〤〥〦〧〨〩〪〭〮〯〫〬〰〱〲〳〴〵〶〷〸〹〺〻〼〽〾〿</string> 
   </void> 

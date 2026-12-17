@@ -17,4 +17,4 @@
 /**
  * Providers Marshaller implementation tests. (content tree test)
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.Marshaller;
+package ee.jakarta.tck.xml.bind.api.Marshaller;

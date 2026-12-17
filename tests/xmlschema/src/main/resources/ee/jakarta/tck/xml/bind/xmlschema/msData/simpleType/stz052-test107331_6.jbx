@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.simpletype.test107331_a.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.simpletype.test107331_a.Root"> 
   <void property="item"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -29,7 +29,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>item</string> 
       <string>abc</string> 
@@ -83,7 +83,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
       <string>P1347Y</string> 
      </object> 
     </object> 
@@ -93,7 +93,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
       <string>1999-05-31T13:20:00-05:00</string> 
      </object> 
     </object> 
@@ -103,7 +103,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
       <string>13:20:00-05:00</string> 
      </object> 
     </object> 
@@ -113,7 +113,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
       <string>1999-05-31</string> 
      </object> 
     </object> 
@@ -123,7 +123,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
       <string>1999</string> 
      </object> 
     </object> 
@@ -133,7 +133,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
       <string>--02-13</string> 
      </object> 
     </object> 

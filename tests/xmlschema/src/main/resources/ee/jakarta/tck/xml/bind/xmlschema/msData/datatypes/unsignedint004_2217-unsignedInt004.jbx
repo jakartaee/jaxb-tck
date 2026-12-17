@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.unsignedint.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.unsignedint.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.unsignedint.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.unsignedint.ComplexfooType"> 
     <void property="compFoo"> 
      <long>1</long> 
     </void> 

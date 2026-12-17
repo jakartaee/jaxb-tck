@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding;
+package ee.jakarta.tck.xml.bind.api.Binder.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.Address;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.Items;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.List;
-import javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding.PurchaseOrder;
+import ee.jakarta.tck.xml.bind.api.Binder.binding.Address;
+import ee.jakarta.tck.xml.bind.api.Binder.binding.Items;
+import ee.jakarta.tck.xml.bind.api.Binder.binding.List;
+import ee.jakarta.tck.xml.bind.api.Binder.binding.PurchaseOrder;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
@@ -30,7 +30,7 @@ import javax.xml.namespace.QName;
 /**
  * This object contains factory methods for each
  * Java content interface and Java element interface
- * generated in the javasoft.sqe.tests.api.jakarta.xml.bind.Binder package.
+ * generated in the ee.jakarta.tck.xml.bind.api.Binder package.
  * <p>An ObjectFactory allows you to programatically
  * construct new instances of the Java representation
  * for XML content. The Java representation of XML
@@ -47,7 +47,7 @@ public class ObjectFactory {
     private final static QName _PurchaseOrder_QNAME = new QName("jck-jaxb-test/Binder", "purchaseOrder");
 
     /**
-     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: javasoft.sqe.tests.api.jakarta.xml.bind.Binder
+     * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: ee.jakarta.tck.xml.bind.api.Binder
      *
      */
     public ObjectFactory() {

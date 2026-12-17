@@ -24,9 +24,9 @@
    <string>final</string> 
    <string>b</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.final_.final00101m.final00101m3.B</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.final_.final00101m.final00101m3.B</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.final_.final00101m.final00101m3.B"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.final_.final00101m.final00101m3.B"> 
    <void property="c"> 
     <string>1</string> 
    </void> 

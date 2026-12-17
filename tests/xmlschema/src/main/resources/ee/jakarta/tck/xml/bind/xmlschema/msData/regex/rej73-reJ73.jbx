@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.rej73.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.rej73.Doc"> 
   <void property="elem"> 
    <void method="add"> 
     <string>	</string> 

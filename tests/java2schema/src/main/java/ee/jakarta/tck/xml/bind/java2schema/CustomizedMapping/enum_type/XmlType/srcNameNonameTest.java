@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.enum_type.XmlType;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.enum_type.XmlType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlType
@@ -36,10 +36,10 @@ public class srcNameNonameTest extends J2XTestSupport {
 
     public srcNameNonameTest() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.enum_type.XmlType.srcNameNoname.src",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.enum_type.XmlType.srcNameNoname.src$Card"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.enum_type.XmlType.srcNameNoname.src",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.enum_type.XmlType.srcNameNoname.src$Card"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/enum_type/XmlType/srcNameNoname/srcNameNoname.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/enum_type/XmlType/srcNameNoname/srcNameNoname.java"
             });
     }
 

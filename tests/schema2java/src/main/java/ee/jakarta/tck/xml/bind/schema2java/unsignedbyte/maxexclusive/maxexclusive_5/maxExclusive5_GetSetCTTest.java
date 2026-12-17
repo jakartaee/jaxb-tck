@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.unsignedbyte.maxexclusive.maxexclusive_5;
+package ee.jakarta.tck.xml.bind.schema2java.unsignedbyte.maxexclusive.maxexclusive_5;
 
 import jakarta.xml.bind.*;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * maxExclusive5 GetSet Tree Content tests
@@ -39,7 +39,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class maxExclusive5_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public maxExclusive5_GetSetCTTest() {
-        super("javasoft.sqe.tests.unsignedbyte.maxexclusive.maxexclusive_5", "maxExclusive-5.xsd", "maxExclusive-5.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.unsignedbyte.maxexclusive.maxexclusive_5", "maxExclusive-5.xsd", "maxExclusive-5.xsd");
     }
 
     /**

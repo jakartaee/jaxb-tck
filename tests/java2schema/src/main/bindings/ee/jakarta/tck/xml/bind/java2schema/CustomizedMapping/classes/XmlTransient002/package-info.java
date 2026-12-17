@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/XmlTransient") }
           )   
 @XmlAccessorType(FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlTransient002;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlTransient002;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

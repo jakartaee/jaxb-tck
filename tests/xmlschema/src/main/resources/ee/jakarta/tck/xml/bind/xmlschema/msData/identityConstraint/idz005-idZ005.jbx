@@ -24,19 +24,19 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.identityconstraint.idz005.RType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz005.RType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.identityconstraint.idz005.RType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz005.RType"> 
    <void property="a"> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.identityconstraint.idz005.AType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz005.AType"> 
       <void property="attA"> 
        <string>a</string> 
       </void> 
       <void property="bs"> 
-       <object class="javasoft.sqe.tests.identityconstraint.idz005.BsType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz005.BsType"> 
         <void property="b"> 
-         <object class="javasoft.sqe.tests.identityconstraint.idz005.BType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz005.BType"> 
           <void property="attB"> 
            <string>a</string> 
           </void> 
@@ -46,7 +46,7 @@
       </void> 
       <void property="c"> 
        <void method="add"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <null/> 
          <string>c</string> 
          <string></string> 

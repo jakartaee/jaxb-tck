@@ -24,9 +24,9 @@
    <string></string> 
    <string>Employees</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.test95960_1.Employees</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test95960_1.Employees</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.test95960_1.Employees"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test95960_1.Employees"> 
    <void property="employee"> 
     <int>1</int> 
    </void> 

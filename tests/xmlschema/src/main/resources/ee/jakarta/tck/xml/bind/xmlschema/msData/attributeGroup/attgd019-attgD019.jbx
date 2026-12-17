@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.attributegroup.attgd019.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgd019.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.attributegroup.attgd019.AttgRef"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgd019.AttgRef"> 
      <void property="att1"> 
       <int>123</int> 
      </void> 

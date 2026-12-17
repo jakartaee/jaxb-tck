@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.sunData.ElemDecl.name.name008.name00804;
+package ee.jakarta.tck.xml.bind.xmlschema.sunData.ElemDecl.name.name008.name00804;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/ElemDecl/name/name008/name00804/jaxb}.
@@ -30,7 +30,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class Name00804Test extends MultiSchemaTestSupport {
 
     public Name00804Test() {
-        super("javasoft.sqe.tests.elemdecl.name.name008.name00804");
+        super("ee.jakarta.tck.xml.bind.xmlschema.elemdecl.name.name008.name00804");
     }
 
     /**

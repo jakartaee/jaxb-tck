@@ -24,9 +24,9 @@
    <string>ElemDecl/typeDef</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.name.typedef00402m_bind1.ComplexType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind1.ComplexType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.name.typedef00402m_bind1.ComplexType"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind1.ComplexType"> 
    <void property="local"> 
     <object class="java.math.BigDecimal"> 
      <string>1.1</string> 

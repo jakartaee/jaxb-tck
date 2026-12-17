@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.base64binary002.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.base64binary002.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.base64binary002.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.base64binary002.ComplexfooType"> 
     <void property="compFoo"> 
      <void method="add"> 
       <array class="byte" length="3"> 

@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-NCName-enumeration-3-NS</string> 
    <string>NISTSchema-SV-IV-atomic-NCName-enumeration-3</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.ncname.schema_instance.nistschema_sv_iv_atomic_ncname_enumeration_3.NISTSchemaSVIVAtomicNCNameEnumeration3Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.ncname.schema_instance.nistschema_sv_iv_atomic_ncname_enumeration_3.NISTSchemaSVIVAtomicNCNameEnumeration3Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.ncname.schema_instance.nistschema_sv_iv_atomic_ncname_enumeration_3.NISTSchemaSVIVAtomicNCNameEnumeration3Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.ncname.schema_instance.nistschema_sv_iv_atomic_ncname_enumeration_3.NISTSchemaSVIVAtomicNCNameEnumeration3Type" method="valueOf"> 
    <string>COF_ISSUES_INCLUDES_USED_20_THE_E_WE_TO_MANUAL_TO</string> 
   </object> 
  </object> 

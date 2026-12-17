@@ -16,7 +16,7 @@
  */
 
 /**
- * Binding classes of the tests in {@code javasoft.sqe.tests.api.jakarta.xml.bind.Binder}.
+ * Binding classes of the tests in {@code ee.jakarta.tck.xml.bind.api.Binder}.
  */
 @jakarta.xml.bind.annotation.XmlSchema(namespace = "jck-jaxb-test/Binder")
-package javasoft.sqe.tests.api.jakarta.xml.bind.Binder.binding;
+package ee.jakarta.tck.xml.bind.api.Binder.binding;

@@ -25,4 +25,4 @@
 			      @jakarta.xml.bind.annotation.XmlNs(prefix="xs",
                    namespaceURI="http://www.w3.org/2001/XMLSchema") }
 )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.xmlns.src;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchema.xmlns.src;

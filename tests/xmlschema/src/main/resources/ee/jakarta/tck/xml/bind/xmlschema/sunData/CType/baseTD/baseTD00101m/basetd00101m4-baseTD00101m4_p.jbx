@@ -24,9 +24,9 @@
    <string>baseTD</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.basetd.basetd00101m.basetd00101m4.Test</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.basetd.basetd00101m.basetd00101m4.Test</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.basetd.basetd00101m.basetd00101m4.Test"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.basetd.basetd00101m.basetd00101m4.Test"> 
    <void property="abc"> 
     <void method="add"> 
      <string>123</string> 

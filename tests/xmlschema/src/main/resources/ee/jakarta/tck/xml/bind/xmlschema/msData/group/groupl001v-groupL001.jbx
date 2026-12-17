@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.group.groupl001.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupl001.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.group.groupl001.Elem"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupl001.Elem"/> 
   </void> 
  </object> 
 </java> 

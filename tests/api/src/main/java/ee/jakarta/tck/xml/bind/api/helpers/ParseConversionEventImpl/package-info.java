@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for ParseConversionEventImpl tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.ParseConversionEventImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.ParseConversionEventImpl;

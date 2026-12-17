@@ -14,12 +14,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.nistData.atomic.long_.Schema_Instance;
+package ee.jakarta.tck.xml.bind.xmlschema.nistData.atomic.long_.Schema_Instance;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/nistData/atomic/long/Schema+Instance/jaxb}.
@@ -29,7 +29,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class Atomic_1Test extends MultiSchemaTestSupport {
 
     public Atomic_1Test() {
-        super("javasoft.sqe.tests.atomic.long_.schema_instance");
+        super("ee.jakarta.tck.xml.bind.xmlschema.atomic.long_.schema_instance");
     }
 
     /**

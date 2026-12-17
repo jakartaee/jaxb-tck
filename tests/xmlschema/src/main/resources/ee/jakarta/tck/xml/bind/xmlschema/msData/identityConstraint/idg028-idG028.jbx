@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.identityconstraint.idg028.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Root"> 
   <void property="t"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype"> 
      <void property="c"> 
-      <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype$C"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype$C"> 
        <void property="content"> 
         <string> 1 </string> 
        </void> 
@@ -39,9 +39,9 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype"> 
      <void property="c"> 
-      <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype$C"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype$C"> 
        <void property="content"> 
         <string> 2 </string> 
        </void> 
@@ -56,9 +56,9 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype"> 
      <void property="c"> 
-      <object class="javasoft.sqe.tests.identityconstraint.idg028.Tabletype$C"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idg028.Tabletype$C"> 
        <void property="content"> 
         <string> 3 </string> 
        </void> 

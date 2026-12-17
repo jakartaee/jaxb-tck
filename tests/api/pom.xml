@@ -132,7 +132,7 @@
                                     <release>${maven.compiler.release}</release>
                                     <version>${project.version}</version>
                                     <attach>false</attach>
-                                    <sigfile>${project.basedir}/src/main/resources/javasoft/sqe/tests/api/signaturetest/jakarta.xml.bind.sig</sigfile>
+                                    <sigfile>${project.basedir}/src/main/resources/ee/jakarta/tck/xml/bind/api/signaturetest/jakarta.xml.bind.sig</sigfile>
                                 </configuration>
                             </execution>
                         </executions>

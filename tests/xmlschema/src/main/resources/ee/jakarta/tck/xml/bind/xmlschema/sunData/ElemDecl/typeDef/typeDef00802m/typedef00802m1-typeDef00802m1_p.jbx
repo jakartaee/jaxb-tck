@@ -19,5 +19,5 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.typedef.typedef00802m.typedef00802m1.Root"/> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00802m.typedef00802m1.Root"/> 
 </java> 

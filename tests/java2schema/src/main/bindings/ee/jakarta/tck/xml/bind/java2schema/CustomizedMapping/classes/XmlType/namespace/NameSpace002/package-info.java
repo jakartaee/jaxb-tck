@@ -16,4 +16,4 @@
  */
 
 @jakarta.xml.bind.annotation.XmlSchema(namespace="")
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace002;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace002;

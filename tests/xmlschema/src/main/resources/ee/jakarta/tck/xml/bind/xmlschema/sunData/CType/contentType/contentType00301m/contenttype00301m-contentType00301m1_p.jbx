@@ -24,11 +24,11 @@
    <string>contentType</string> 
    <string>a</string> 
   </object> 
-  <class>javasoft.sqe.tests.ctype.contenttype.contenttype00301m.contenttype00301m.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.ctype.contenttype.contenttype00301m.contenttype00301m.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ctype.contenttype.contenttype00301m.contenttype00301m.A"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.ctype.contenttype.contenttype00301m.contenttype00301m.A"> 
    <void property="b"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>2002-04-12</string> 
     </object> 
    </void> 

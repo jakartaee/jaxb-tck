@@ -24,9 +24,9 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.attribute.attz015.Derived</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.attribute.attz015.Derived</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.attribute.attz015.Derived"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.attribute.attz015.Derived"> 
    <void property="a"> 
     <string>a</string> 
    </void> 

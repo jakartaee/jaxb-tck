@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.simpletype.stg001.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.simpletype.stg001.Root"> 
   <void property="fooTest"> 
    <void method="add"> 
     <object class="java.math.BigInteger"> 

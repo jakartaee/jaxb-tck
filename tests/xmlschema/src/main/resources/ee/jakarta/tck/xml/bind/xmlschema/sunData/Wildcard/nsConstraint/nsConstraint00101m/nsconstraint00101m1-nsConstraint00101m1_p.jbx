@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.wildcard.nsconstraint.nsconstraint00101m.nsconstraint00101m1.A"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcard.nsconstraint.nsconstraint00101m.nsconstraint00101m1.A"> 
   <void property="any"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <null/> 
     <string>date</string> 
     <string>2002-04-29</string> 

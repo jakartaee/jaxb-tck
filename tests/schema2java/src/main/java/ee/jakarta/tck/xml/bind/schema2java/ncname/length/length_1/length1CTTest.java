@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.ncname.length.length_1;
+package ee.jakarta.tck.xml.bind.schema2java.ncname.length.length_1;
 
 import jakarta.xml.bind.JAXBElement;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * Content Tree tests
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class length1CTTest extends GeneratedCodeTestSupport {
 
     public length1CTTest() {
-        super("javasoft.sqe.tests.ncname.length.length_1", "length-1.xsd", "length-1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.ncname.length.length_1", "length-1.xsd", "length-1.xsd");
     }
 
     /**

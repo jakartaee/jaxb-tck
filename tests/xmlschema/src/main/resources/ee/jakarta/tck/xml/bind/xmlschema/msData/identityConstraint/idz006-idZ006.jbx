@@ -24,29 +24,29 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.identityconstraint.idz006.RType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.RType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.identityconstraint.idz006.RType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.RType"> 
    <void property="a"> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.identityconstraint.idz006.AType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.AType"> 
       <void property="attA"> 
        <string>a</string> 
       </void> 
       <void property="bs"> 
        <void method="add"> 
-        <object class="javasoft.sqe.tests.identityconstraint.idz006.BsType"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BsType"> 
          <void property="b"> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>a</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>c</string> 
                  </void> 
@@ -58,15 +58,15 @@
            </object> 
           </void> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>aa</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>cc</string> 
                  </void> 
@@ -81,18 +81,18 @@
         </object> 
        </void> 
        <void method="add"> 
-        <object class="javasoft.sqe.tests.identityconstraint.idz006.BsType"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BsType"> 
          <void property="b"> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>a</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>c</string> 
                  </void> 
@@ -104,15 +104,15 @@
            </object> 
           </void> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>aa</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>cc</string> 
                  </void> 
@@ -128,9 +128,9 @@
        </void> 
       </void> 
       <void property="cs"> 
-       <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
         <void property="c"> 
-         <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
           <void property="attC"> 
            <string>c</string> 
           </void> 
@@ -141,24 +141,24 @@
      </object> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.identityconstraint.idz006.AType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.AType"> 
       <void property="attA"> 
        <string>a</string> 
       </void> 
       <void property="bs"> 
        <void method="add"> 
-        <object class="javasoft.sqe.tests.identityconstraint.idz006.BsType"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BsType"> 
          <void property="b"> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>a</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>c</string> 
                  </void> 
@@ -170,15 +170,15 @@
            </object> 
           </void> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>aa</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>cc</string> 
                  </void> 
@@ -193,18 +193,18 @@
         </object> 
        </void> 
        <void method="add"> 
-        <object class="javasoft.sqe.tests.identityconstraint.idz006.BsType"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BsType"> 
          <void property="b"> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>a</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>c</string> 
                  </void> 
@@ -216,15 +216,15 @@
            </object> 
           </void> 
           <void method="add"> 
-           <object class="javasoft.sqe.tests.identityconstraint.idz006.BType"> 
+           <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.BType"> 
             <void property="attB"> 
              <string>aa</string> 
             </void> 
             <void property="cs"> 
              <void method="add"> 
-              <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+              <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
                <void property="c"> 
-                <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+                <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
                  <void property="attC"> 
                   <string>cc</string> 
                  </void> 
@@ -240,9 +240,9 @@
        </void> 
       </void> 
       <void property="cs"> 
-       <object class="javasoft.sqe.tests.identityconstraint.idz006.CsType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CsType"> 
         <void property="c"> 
-         <object class="javasoft.sqe.tests.identityconstraint.idz006.CType"> 
+         <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idz006.CType"> 
           <void property="attC"> 
            <string>c</string> 
           </void> 

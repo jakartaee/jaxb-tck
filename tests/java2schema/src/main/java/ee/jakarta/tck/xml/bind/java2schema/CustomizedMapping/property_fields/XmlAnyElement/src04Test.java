@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlAnyElement;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlAnyElement;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlAnyElement
@@ -35,10 +35,10 @@ public class src04Test extends J2XTestSupport {
 
     public src04Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlAnyElement.src04.src",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlAnyElement.src04.AnyInteger"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlAnyElement.src04.src",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlAnyElement.src04.AnyInteger"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlAnyElement/src04/src04.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/property_fields/XmlAnyElement/src04/src04.java"
             });
     }
 

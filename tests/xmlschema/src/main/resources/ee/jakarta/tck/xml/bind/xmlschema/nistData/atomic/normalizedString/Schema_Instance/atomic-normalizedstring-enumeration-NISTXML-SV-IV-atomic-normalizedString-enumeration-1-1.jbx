@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-normalizedString-enumeration-1-NS</string> 
    <string>NISTSchema-SV-IV-atomic-normalizedString-enumeration-1</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.normalizedstring.schema_instance.nistschema_sv_iv_atomic_normalizedstring_enumeration_1.NISTSchemaSVIVAtomicNormalizedStringEnumeration1Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.normalizedstring.schema_instance.nistschema_sv_iv_atomic_normalizedstring_enumeration_1.NISTSchemaSVIVAtomicNormalizedStringEnumeration1Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.normalizedstring.schema_instance.nistschema_sv_iv_atomic_normalizedstring_enumeration_1.NISTSchemaSVIVAtomicNormalizedStringEnumeration1Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.normalizedstring.schema_instance.nistschema_sv_iv_atomic_normalizedstring_enumeration_1.NISTSchemaSVIVAtomicNormalizedStringEnumeration1Type" method="valueOf"> 
    <string>AND</string> 
   </object> 
  </object> 

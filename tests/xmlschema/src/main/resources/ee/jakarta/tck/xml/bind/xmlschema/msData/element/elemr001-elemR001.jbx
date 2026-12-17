@@ -24,11 +24,11 @@
    <string>testNS</string> 
    <string>purchaseOrder</string> 
   </object> 
-  <class>javasoft.sqe.tests.element.elemr001.PurchaseOrderType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemr001.PurchaseOrderType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.element.elemr001.PurchaseOrderType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemr001.PurchaseOrderType"> 
    <void property="billTo"> 
-    <object class="javasoft.sqe.tests.element.elemr001.USAddress"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemr001.USAddress"> 
      <void property="country"> 
       <string>US</string> 
      </void> 
@@ -44,7 +44,7 @@
     <string>Hurry, my lawn is going wild!</string> 
    </void> 
    <void property="shipTo"> 
-    <object class="javasoft.sqe.tests.element.elemr001.USAddress"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemr001.USAddress"> 
      <void property="country"> 
       <string>US</string> 
      </void> 

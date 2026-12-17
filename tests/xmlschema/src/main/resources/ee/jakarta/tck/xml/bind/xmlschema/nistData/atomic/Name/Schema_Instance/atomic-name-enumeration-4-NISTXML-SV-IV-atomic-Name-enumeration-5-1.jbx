@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-Name-enumeration-5-NS</string> 
    <string>NISTSchema-SV-IV-atomic-Name-enumeration-5</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_5.NISTSchemaSVIVAtomicNameEnumeration5Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_5.NISTSchemaSVIVAtomicNameEnumeration5Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_5.NISTSchemaSVIVAtomicNameEnumeration5Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_5.NISTSchemaSVIVAtomicNameEnumeration5Type" method="valueOf"> 
    <string>PAPPLICATION_THE_OBJECT_OBJECT_COMPUTING_CAN</string> 
   </object> 
  </object> 

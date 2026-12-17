@@ -26,6 +26,6 @@
   </object> 
   <class>java.lang.Object</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elemdecl.typedef.typedef00701m.typedef00701m.Boolean"/> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00701m.typedef00701m.Boolean"/> 
  </object> 
 </java> 

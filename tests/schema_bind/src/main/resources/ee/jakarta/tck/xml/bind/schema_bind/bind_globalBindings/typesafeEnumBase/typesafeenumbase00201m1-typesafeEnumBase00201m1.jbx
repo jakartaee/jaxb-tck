@@ -24,9 +24,9 @@
    <string>globalBindings/typesafeEnumBase</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.typesafeenumbase.typesafeenumbase00201m1.EnumType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.typesafeenumbase.typesafeenumbase00201m1.EnumType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.typesafeenumbase.typesafeenumbase00201m1.EnumType" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.typesafeenumbase.typesafeenumbase00201m1.EnumType" method="valueOf"> 
    <string>VALUE_1</string> 
   </object> 
  </object> 

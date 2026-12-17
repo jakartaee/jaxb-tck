@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for ValidationEventCollector tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.ValidationEventCollector;
+package ee.jakarta.tck.xml.bind.api.util.ValidationEventCollector;

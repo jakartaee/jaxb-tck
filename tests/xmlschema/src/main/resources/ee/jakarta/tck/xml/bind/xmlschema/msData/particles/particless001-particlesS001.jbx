@@ -19,27 +19,27 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particless001.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particless001.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particless001.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particless001.R"> 
     <void property="e1"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>e1</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="e2"> 
-     <object class="javasoft.sqe.tests.particles.particless001.Address"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particless001.Address"> 
       <void property="street"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>street</string> 
         <string></string> 
        </object> 
       </void> 
       <void property="zip"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>zip</string> 
         <string></string> 
@@ -48,7 +48,7 @@
      </object> 
     </void> 
     <void property="e3"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>http://xsdtesting</string> 
       <string>a:e3</string> 
       <string></string> 

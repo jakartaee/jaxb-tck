@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesjj001.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesjj001.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesjj001.R"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesjj001.R"/> 
   </void> 
  </object> 
 </java> 

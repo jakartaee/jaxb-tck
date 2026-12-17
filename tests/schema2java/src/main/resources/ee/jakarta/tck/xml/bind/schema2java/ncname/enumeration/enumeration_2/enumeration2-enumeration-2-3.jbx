@@ -24,9 +24,9 @@
    <string>NISTSchema-NCName-enumeration-2-NS</string> 
    <string>NISTSchema-NCName-enumeration-2</string> 
   </object> 
-  <class>javasoft.sqe.tests.ncname.enumeration.enumeration_2.NISTSchemaNCNameEnumeration2Type</class> 
+  <class>ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_2.NISTSchemaNCNameEnumeration2Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ncname.enumeration.enumeration_2.NISTSchemaNCNameEnumeration2Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_2.NISTSchemaNCNameEnumeration2Type" method="valueOf"> 
    <string>VKNOWN_G</string> 
   </object> 
  </object> 

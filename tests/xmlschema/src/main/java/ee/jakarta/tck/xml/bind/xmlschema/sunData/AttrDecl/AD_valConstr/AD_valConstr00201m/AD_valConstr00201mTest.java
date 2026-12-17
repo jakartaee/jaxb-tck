@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.sunData.AttrDecl.AD_valConstr.AD_valConstr00201m;
+package ee.jakarta.tck.xml.bind.xmlschema.sunData.AttrDecl.AD_valConstr.AD_valConstr00201m;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/AttrDecl/AD_valConstr/AD_valConstr00201m/jaxb}.
@@ -30,7 +30,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class AD_valConstr00201mTest extends MultiSchemaTestSupport {
 
     public AD_valConstr00201mTest() {
-        super("javasoft.sqe.tests.attrdecl.ad_valconstr.ad_valconstr00201m");
+        super("ee.jakarta.tck.xml.bind.xmlschema.attrdecl.ad_valconstr.ad_valconstr00201m");
     }
 
     /**

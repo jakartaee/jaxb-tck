@@ -23,4 +23,4 @@
  *     information necessary to implement the Jakarta XML Binding binding framework operations: unmarshal,
  *     marshal and validate.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext;
+package ee.jakarta.tck.xml.bind.api.JAXBContext;

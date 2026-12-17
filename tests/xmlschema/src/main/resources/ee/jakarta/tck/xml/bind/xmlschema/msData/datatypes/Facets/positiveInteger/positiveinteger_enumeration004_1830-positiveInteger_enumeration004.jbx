@@ -24,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.positiveinteger.positiveinteger_enumeration004.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.positiveinteger.positiveinteger_enumeration004.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.positiveinteger.positiveinteger_enumeration004.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.positiveinteger.positiveinteger_enumeration004.FooType"> 
    <void property="foo"> 
     <object class="java.math.BigInteger"> 
      <string>567</string> 

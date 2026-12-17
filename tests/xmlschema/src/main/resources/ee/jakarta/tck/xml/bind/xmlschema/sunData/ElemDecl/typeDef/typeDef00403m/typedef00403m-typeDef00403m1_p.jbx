@@ -24,9 +24,9 @@
    <string>ElemDecl/typeDef</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.elemdecl.typedef.typedef00403m.typedef00403m.ComplexType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00403m.typedef00403m.ComplexType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elemdecl.typedef.typedef00403m.typedef00403m.ComplexType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00403m.typedef00403m.ComplexType"> 
    <void property="global"> 
     <boolean>true</boolean> 
    </void> 

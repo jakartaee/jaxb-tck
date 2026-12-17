@@ -17,7 +17,7 @@
 
 @XmlAccessorType(PUBLIC_MEMBER)
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.constraints;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.constraints;
 
 import jakarta.xml.bind.annotation.XmlAccessorOrder;
 import jakarta.xml.bind.annotation.XmlAccessorType;

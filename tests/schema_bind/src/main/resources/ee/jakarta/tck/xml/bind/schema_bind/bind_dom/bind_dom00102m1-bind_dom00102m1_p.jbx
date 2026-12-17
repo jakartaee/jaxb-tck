@@ -24,33 +24,33 @@
    <string>clazz/bind_dom</string> 
    <string>USAddress</string> 
   </object> 
-  <class>javasoft.sqe.tests.bind_dom00102m1.USAddressType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.bind_dom00102m1.USAddressType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.bind_dom00102m1.USAddressType"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.bind_dom00102m1.USAddressType"> 
    <void property="streetAndCityAndState"> 
     <void method="add"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>street</string> 
       <string>21st</string> 
      </object> 
     </void> 
     <void method="add"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>city</string> 
       <string>New York</string> 
      </object> 
     </void> 
     <void method="add"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>state</string> 
       <string>NY</string> 
      </object> 
     </void> 
     <void method="add"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>zip</string> 
       <string>10001</string> 

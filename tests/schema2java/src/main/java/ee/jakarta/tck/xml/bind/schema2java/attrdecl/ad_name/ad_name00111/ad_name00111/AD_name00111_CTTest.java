@@ -15,13 +15,13 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.attrdecl.ad_name.ad_name00111.ad_name00111;
+package ee.jakarta.tck.xml.bind.schema2java.attrdecl.ad_name.ad_name00111.ad_name00111;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * Attribute names contain several punctuation characters. (content tree test)
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class AD_name00111_CTTest extends GeneratedCodeTestSupport {
 
     public AD_name00111_CTTest() {
-        super("javasoft.sqe.tests.attrdecl.ad_name.ad_name00111.ad_name00111", "AD_name00111.xsd", "AD_name00111.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.attrdecl.ad_name.ad_name00111.ad_name00111", "AD_name00111.xsd", "AD_name00111.xsd");
     }
 
     /**

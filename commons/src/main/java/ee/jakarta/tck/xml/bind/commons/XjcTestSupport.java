@@ -15,9 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind;
-
-import com.sun.jaxb_tck.lib.persistence.Comparator;
+package ee.jakarta.tck.xml.bind.commons;
 
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
@@ -172,7 +170,7 @@ public abstract class XjcTestSupport extends CTTestSupport {
         boolean defaultMode = isDefaultMode();
         SchemaCompilation c = compileSuccessfully();
         List<String> args = new ArrayList<>(Arrays.asList(
-                "-Plugin", "com.sun.jaxb_tck.sigtest.JaxbPlugin",
+                "-Plugin", "ee.jakarta.tck.xml.bind.sigtest.JaxbPlugin",
                 "-FileName", path(getDocumentURL(signatureFile)).toString(),
                 "-PackageWithoutSubpackages", packageName));
         // TODO: additional classes aren't reported. Kept for now to have the same behaviour as the JavaTest

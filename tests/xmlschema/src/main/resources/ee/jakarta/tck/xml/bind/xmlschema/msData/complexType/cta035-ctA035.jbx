@@ -24,9 +24,9 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.complextype.cta035.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.cta035.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.complextype.cta035.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.cta035.FooType"> 
    <void property="content"> 
     <string>test</string> 
    </void> 

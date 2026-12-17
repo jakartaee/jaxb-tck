@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.identity.idc001.idc001.nogen.BookCatalogue"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc001.idc001.nogen.BookCatalogue"> 
   <void property="book"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
      <void property="ISBN"> 
       <string>94303-12021-43892</string> 
      </void> 
@@ -41,7 +41,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
      <void property="ISBN"> 
       <string>0-440-34319-4</string> 
      </void> 
@@ -60,7 +60,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc001.idc001.nogen.BookCatalogue$Book"> 
      <void property="ISBN"> 
       <string>0-06-064831-7</string> 
      </void> 

@@ -24,11 +24,11 @@
    <string>http://www.example.com/IPO</string> 
    <string>purchaseOrder</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.ipo.PurchaseOrderType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.PurchaseOrderType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.ipo.PurchaseOrderType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.PurchaseOrderType"> 
    <void property="billTo"> 
-    <object class="javasoft.sqe.tests.additional.ipo.USAddress"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.USAddress"> 
      <void property="city"> 
       <string>Old Town</string> 
      </void> 
@@ -36,7 +36,7 @@
       <string>Robert Smith</string> 
      </void> 
      <void property="state"> 
-      <object class="javasoft.sqe.tests.additional.ipo.USState" method="valueOf"> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.USState" method="valueOf"> 
        <string>PA</string> 
       </object> 
      </void> 
@@ -51,10 +51,10 @@
     </object> 
    </void> 
    <void property="items"> 
-    <object class="javasoft.sqe.tests.additional.ipo.Items"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.Items"> 
      <void property="item"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.ipo.Items$Item"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.Items$Item"> 
         <void property="USPrice"> 
          <object class="java.math.BigDecimal"> 
           <string>99.95</string> 
@@ -73,7 +73,7 @@
          <int>1</int> 
         </void> 
         <void property="shipDate"> 
-         <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+         <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
           <string>1999-12-05</string> 
          </object> 
         </void> 
@@ -83,12 +83,12 @@
     </object> 
    </void> 
    <void property="orderDate"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
      <string>1999-12-01</string> 
     </object> 
    </void> 
    <void property="shipTo"> 
-    <object class="javasoft.sqe.tests.additional.ipo.UKAddress"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.ipo.UKAddress"> 
      <void property="city"> 
       <string>Cambridge</string> 
      </void> 

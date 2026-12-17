@@ -24,14 +24,14 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgq006.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgq006.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgq006.Foo"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgq006.Foo"> 
    <void property="e1"> 
     <string>yo</string> 
    </void> 
    <void property="e2"> 
-    <object class="javasoft.sqe.tests.modelgroups.mgq006.Bar"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgq006.Bar"> 
      <void property="e1"> 
       <string>This is different</string> 
      </void> 

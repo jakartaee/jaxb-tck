@@ -19,27 +19,27 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.bind_dom00103m1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.bind_dom00103m1.Root"> 
   <void property="kidAndPets"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <null/> 
      <string>kid</string> 
      <string>Anna Smith</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.bind_dom00103m1.Root$Pets"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.bind_dom00103m1.Root$Pets"> 
      <void property="dogOrCat"> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>dog</string> 
         <string>Spike</string> 
        </object> 
       </void> 
       <void method="add"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <null/> 
         <string>dog</string> 
         <string>Zorg</string> 

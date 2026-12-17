@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.reh9.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.reh9.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.regex.reh9.Regex"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.reh9.Regex"> 
      <void property="att"> 
       <string>[]</string> 
      </void> 

@@ -24,9 +24,9 @@
    <string>NISTSchema-string-enumeration-4-NS</string> 
    <string>NISTSchema-string-enumeration-4</string> 
   </object> 
-  <class>javasoft.sqe.tests.string.enumeration.enumeration_4_bind.NISTSchemaStringEnumeration4Type</class> 
+  <class>ee.jakarta.tck.xml.bind.schema2java.string.enumeration.enumeration_4_bind.NISTSchemaStringEnumeration4Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.string.enumeration.enumeration_4_bind.NISTSchemaStringEnumeration4Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema2java.string.enumeration.enumeration_4_bind.NISTSchemaStringEnumeration4Type" method="valueOf"> 
    <string>Xml</string> 
   </object> 
  </object> 

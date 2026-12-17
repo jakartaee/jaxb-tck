@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchemaType;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * @XmlSchemaType
@@ -39,10 +39,10 @@ public class XmlSchemaType004Test extends J2XTestSupport {
 
     public XmlSchemaType004Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchemaType004.XmlSchemaType004"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType004.XmlSchemaType004"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlSchemaType004/package-info.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlSchemaType004/XmlSchemaType004.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlSchemaType004/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlSchemaType004/XmlSchemaType004.java"
             });
     }
 

@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/BaseType") }
           ) 
 @XmlAccessorType(PUBLIC_MEMBER)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.basetype;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.basetype;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

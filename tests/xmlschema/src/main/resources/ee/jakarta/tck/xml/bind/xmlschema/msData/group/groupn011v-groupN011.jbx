@@ -19,25 +19,25 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.group.groupn011.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupn011.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.group.groupn011.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupn011.Elem"> 
     <void property="a1"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a1</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="a2"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a2</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="a3"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a3</string> 
       <string>
@@ -45,14 +45,14 @@
      </object> 
     </void> 
     <void property="a4"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a4</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="a5"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a5</string> 
       <string></string> 

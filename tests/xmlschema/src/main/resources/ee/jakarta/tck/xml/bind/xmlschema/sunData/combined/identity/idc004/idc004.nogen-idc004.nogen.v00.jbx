@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Root"> 
   <void property="state"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.State"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.State"> 
      <void property="code"> 
       <void method="add"> 
        <string>CA</string> 
@@ -30,10 +30,10 @@
      </void> 
      <void property="person"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Person"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Person"> 
         <void property="car"> 
          <void method="add"> 
-          <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Person$Car"> 
+          <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Person$Car"> 
            <void property="regPlate"> 
             <object class="java.math.BigInteger"> 
              <string>123</string> 
@@ -45,7 +45,7 @@
           </object> 
          </void> 
          <void method="add"> 
-          <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Person$Car"> 
+          <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Person$Car"> 
            <void property="regPlate"> 
             <object class="java.math.BigInteger"> 
              <string>123</string> 
@@ -62,7 +62,7 @@
      </void> 
      <void property="vehicle"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Vehicle"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Vehicle"> 
         <void property="plateNumber"> 
          <object class="java.math.BigInteger"> 
           <string>123</string> 
@@ -74,7 +74,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Vehicle"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Vehicle"> 
         <void property="plateNumber"> 
          <object class="java.math.BigInteger"> 
           <string>456</string> 
@@ -89,7 +89,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.State"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.State"> 
      <void property="code"> 
       <void method="add"> 
        <string>NY</string> 
@@ -97,7 +97,7 @@
      </void> 
      <void property="vehicle"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.combined.identity.idc004.idc004.nogen.Vehicle"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.idc004.idc004.nogen.Vehicle"> 
         <void property="plateNumber"> 
          <object class="java.math.BigInteger"> 
           <string>123</string> 

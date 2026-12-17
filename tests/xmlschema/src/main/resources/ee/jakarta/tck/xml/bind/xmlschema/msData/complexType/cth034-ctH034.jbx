@@ -24,9 +24,9 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.complextype.cth034.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.cth034.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.complextype.cth034.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.cth034.FooType"> 
    <void property="attr1"> 
     <string>group1 attribute</string> 
    </void> 

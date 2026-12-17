@@ -24,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.hexbinary.hexbinary_length002.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.hexbinary.hexbinary_length002.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.hexbinary.hexbinary_length002.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.hexbinary.hexbinary_length002.FooType"> 
    <void property="foo"> 
     <array class="byte" length="5"> 
      <void index="0"> 

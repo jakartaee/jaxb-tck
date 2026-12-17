@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.decimal.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.decimal.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.decimal.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.decimal.ComplexfooType"> 
     <void property="compFoo"> 
      <object class="java.math.BigDecimal"> 
       <string>3.14159</string> 

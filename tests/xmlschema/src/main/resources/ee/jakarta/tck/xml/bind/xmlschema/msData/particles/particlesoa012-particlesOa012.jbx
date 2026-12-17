@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesoa012.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesoa012.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesoa012.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesoa012.R"> 
     <void property="any"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
@@ -31,7 +31,7 @@
        </object> 
        <class>java.lang.Object</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>http://xsdtesting</string> 
         <string>a:foo</string> 
         <string></string> 
@@ -43,7 +43,7 @@
        <object idref="QName0"/> 
        <class>java.lang.Object</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>http://xsdtesting</string> 
         <string>a:foo</string> 
         <string></string> 
@@ -55,7 +55,7 @@
        <object idref="QName0"/> 
        <class>java.lang.Object</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>http://xsdtesting</string> 
         <string>a:foo</string> 
         <string></string> 

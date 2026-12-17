@@ -19,15 +19,15 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.stype.st_facets.st_facets00608.st_facets00608.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00608.st_facets00608.Root"> 
   <void property="val"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00608.st_facets00608.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00608.st_facets00608.S" method="valueOf"> 
      <string>A_ƻ_A</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00608.st_facets00608.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00608.st_facets00608.S" method="valueOf"> 
      <string>B_ƻ_B</string> 
     </object> 
    </void> 

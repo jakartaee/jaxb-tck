@@ -21,4 +21,4 @@
  * This exception indicates that an error has occured while
  *     performing a marshal operation that the provider is unable to recover from.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.MarshalException;
+package ee.jakarta.tck.xml.bind.api.MarshalException;

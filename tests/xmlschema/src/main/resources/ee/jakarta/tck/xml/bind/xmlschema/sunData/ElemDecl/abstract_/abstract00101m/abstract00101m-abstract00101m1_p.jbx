@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.abstract_.abstract00101m.abstract00101m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.abstract_.abstract00101m.abstract00101m.Root"> 
   <void property="head"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,18 +27,18 @@
       <string>ElemDecl/abstract</string> 
       <string>Member1</string> 
      </object> 
-     <class>javasoft.sqe.tests.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType"> 
       <void property="ear"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>ElemDecl/abstract</string> 
         <string>Ear</string> 
         <string></string> 
        </object> 
       </void> 
       <void property="eye"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>ElemDecl/abstract</string> 
         <string>Eye</string> 
         <string></string> 
@@ -50,18 +50,18 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.abstract_.abstract00101m.abstract00101m.HeadType"> 
       <void property="ear"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>ElemDecl/abstract</string> 
         <string>Ear</string> 
         <string></string> 
        </object> 
       </void> 
       <void property="eye"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>ElemDecl/abstract</string> 
         <string>Eye</string> 
         <string></string> 

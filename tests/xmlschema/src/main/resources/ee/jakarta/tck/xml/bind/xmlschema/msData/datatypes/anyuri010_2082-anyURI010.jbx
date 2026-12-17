@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.anyuri.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.anyuri.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.anyuri.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.anyuri.ComplexfooType"> 
     <void property="compFoo"> 
      <string>C:/TestSuites/XSD%20Spec/CR-xmlschema-2-20001024.htm#dc-minInclusive</string> 
     </void> 

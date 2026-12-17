@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_javaType;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_javaType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization using javaType declaration. (valid schema with
@@ -38,7 +38,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class javaType00101m4Test extends XjcTestSupport {
 
     public javaType00101m4Test() {
-        super("javasoft.sqe.tests.javatype00101m4", "javaType00101m4.xsd", "javaType00101m4.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.javatype00101m4", "javaType00101m4.xsd", "javaType00101m4.xsd");
     }
 
     /**

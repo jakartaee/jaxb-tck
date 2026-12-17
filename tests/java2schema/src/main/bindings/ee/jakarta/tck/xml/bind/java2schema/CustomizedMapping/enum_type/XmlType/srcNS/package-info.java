@@ -16,5 +16,5 @@
  */
 
 @jakarta.xml.bind.annotation.XmlSchema (namespace="http://the.namespace")
-package javasoft.sqe.tests.java2schema.CustomizedMapping.enum_type.XmlType.srcNS;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.enum_type.XmlType.srcNS;
 

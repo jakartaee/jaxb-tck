@@ -19,31 +19,31 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.identityconstraint.idh025.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Root"> 
   <void property="kid"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Kid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Kid"> 
      <void property="val"> 
       <string>1</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Kid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Kid"> 
      <void property="val"> 
       <string>11</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Kid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Kid"> 
      <void property="val"> 
       <string>111</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Kid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Kid"> 
      <void property="val"> 
       <string>1.0</string> 
      </void> 
@@ -52,28 +52,28 @@
   </void> 
   <void property="uid"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Uidtype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Uidtype"> 
      <void property="iid"> 
       <string>1</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Uidtype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Uidtype"> 
      <void property="iid"> 
       <string>11</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Uidtype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Uidtype"> 
      <void property="iid"> 
       <string>111</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idh025.Uidtype"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idh025.Uidtype"> 
      <void property="iid"> 
       <string>1.0</string> 
      </void> 
