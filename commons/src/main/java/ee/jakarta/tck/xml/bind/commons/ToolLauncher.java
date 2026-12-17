@@ -22,7 +22,6 @@ import java.io.PrintStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 /**
@@ -68,7 +67,7 @@ final class ToolLauncher {
     }
 
     private static Result runCommand(String tool, List<String> args) throws IOException, InterruptedException {
-        List<String> command = new ArrayList<>(Arrays.asList(tool.split("\\s+")));
+        List<String> command = split(tool);
         command.addAll(args);
         // into a file: waiting for the process ends when the test times out (interrupt), reading its output doesn't
         Path log = TempFiles.createFile("jaxb-tck-tool-", ".log");
@@ -94,6 +93,50 @@ final class ToolLauncher {
             throw new IllegalStateException("Cannot start " + command + " (exit code " + rc + "): " + output);
         }
         return new Result(rc, command + "\n" + output);
+    }
+
+    /**
+     * Splits a command into its words, at white space outside of quotes. Text in double or single quotes is
+     * part of a word, without the quotes, so that paths with spaces can be quoted: {@code /bin/sh "/opt/My
+     * JAXB/bin/xjc.sh"}. A quote can't be escaped: inside double quotes a single quote is an ordinary
+     * character, and the other way round. A backslash is always an ordinary character, as in Windows paths.
+     *
+     * @throws IllegalStateException if a quote isn't closed
+     */
+    static List<String> split(String command) {
+        List<String> words = new ArrayList<>();
+        StringBuilder word = new StringBuilder();
+        boolean inWord = false;
+        char quote = 0;
+        for (int i = 0; i < command.length(); i++) {
+            char c = command.charAt(i);
+            if (quote != 0) {
+                if (c == quote) {
+                    quote = 0;
+                } else {
+                    word.append(c);
+                }
+            } else if (c == '"' || c == '\'') {
+                quote = c;
+                inWord = true;
+            } else if (Character.isWhitespace(c)) {
+                if (inWord) {
+                    words.add(word.toString());
+                    word.setLength(0);
+                    inWord = false;
+                }
+            } else {
+                word.append(c);
+                inWord = true;
+            }
+        }
+        if (quote != 0) {
+            throw new IllegalStateException("Unclosed quote (" + quote + ") in the command: " + command);
+        }
+        if (inWord) {
+            words.add(word.toString());
+        }
+        return words;
     }
 
     private static Result runClass(String className, InVm inVm) {

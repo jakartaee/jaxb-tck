@@ -67,7 +67,8 @@
 
         <!-- Tools, set by the profile. Schema compiler: exactly one of xjc (a command) and xjc.class (a class
              that runs it in the test JVM). Schema generator: the same for schemagen and schemagen.class,
-             unless the tests tagged "optional-schemagen" are excluded. -->
+             unless the tests tagged "optional-schemagen" are excluded. A command is split into words at white
+             space; a word with spaces goes in double or single quotes, e.g. /bin/sh "/opt/My JAXB/bin/xjc.sh". -->
         <jakarta.xml.bind.tck.xjc></jakarta.xml.bind.tck.xjc>
         <jakarta.xml.bind.tck.xjc.class></jakarta.xml.bind.tck.xjc.class>
         <!-- false: the generated classes may have an additional API -->
@@ -265,9 +266,9 @@
                 <xml.bind-jxc.groupId>\${xml.bind-api.groupId}</xml.bind-jxc.groupId>
                 <xml.bind-jxc.artifactId>\${xml.bind-api.artifactId}</xml.bind-jxc.artifactId>
                 <xml.bind-jxc.version>\${xml.bind-api.version}</xml.bind-jxc.version>
-                <jakarta.xml.bind.tck.xjc>/bin/sh \${tck.tested-dist}/jaxb-ri/bin/xjc.sh</jakarta.xml.bind.tck.xjc>
+                <jakarta.xml.bind.tck.xjc>/bin/sh "\${tck.tested-dist}/jaxb-ri/bin/xjc.sh"</jakarta.xml.bind.tck.xjc>
                 <!-- -cp: the class path of the sources, one of them uses jakarta.activation -->
-                <jakarta.xml.bind.tck.schemagen>/bin/sh \${tck.tested-dist}/jaxb-ri/bin/schemagen.sh -cp \${tck.tested-dist}/jaxb-ri/mod/jakarta.activation-api.jar</jakarta.xml.bind.tck.schemagen>
+                <jakarta.xml.bind.tck.schemagen>/bin/sh "\${tck.tested-dist}/jaxb-ri/bin/schemagen.sh" -cp "\${tck.tested-dist}/jaxb-ri/mod/jakarta.activation-api.jar"</jakarta.xml.bind.tck.schemagen>
             </properties>
             <build>
                 <plugins>
@@ -367,7 +368,7 @@
                 <xml.bind-jxc.groupId>\${xml.bind-api.groupId}</xml.bind-jxc.groupId>
                 <xml.bind-jxc.artifactId>\${xml.bind-api.artifactId}</xml.bind-jxc.artifactId>
                 <xml.bind-jxc.version>\${xml.bind-api.version}</xml.bind-jxc.version>
-                <jakarta.xml.bind.tck.xjc>/bin/sh \${tck.tested-dist}/moxy/bin/jaxb-compiler.sh</jakarta.xml.bind.tck.xjc>
+                <jakarta.xml.bind.tck.xjc>/bin/sh "\${tck.tested-dist}/moxy/bin/jaxb-compiler.sh"</jakarta.xml.bind.tck.xjc>
                 <tck.excludedGroups>optional-schemagen</tck.excludedGroups>
             </properties>
             <build>
