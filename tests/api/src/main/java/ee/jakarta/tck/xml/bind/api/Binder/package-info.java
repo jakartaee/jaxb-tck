@@ -17,4 +17,4 @@
 /**
  * Binder setXXX getXXX tests.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.Binder;
+package ee.jakarta.tck.xml.bind.api.Binder;

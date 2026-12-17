@@ -26,7 +26,7 @@
   </object> 
   <class>java.lang.Object</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elemdecl.valueconstraint.valueconstraint00801m.valueconstraint00801m1.Text"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.valueconstraint.valueconstraint00801m.valueconstraint00801m1.Text"> 
    <void property="content"> 
     <string>alpha beta</string> 
    </void> 

@@ -24,9 +24,9 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.attributegroup.attgc038.Test</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgc038.Test</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.attributegroup.attgc038.Test"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgc038.Test"> 
    <void property="att1"> 
     <string>123</string> 
    </void> 

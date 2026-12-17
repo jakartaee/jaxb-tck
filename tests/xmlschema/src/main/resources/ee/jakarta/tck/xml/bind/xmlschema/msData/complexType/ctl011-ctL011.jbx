@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype.ctl011.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl011.Root"> 
   <void property="fooTest"> 
-   <object class="javasoft.sqe.tests.complextype.ctl011.FooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl011.FooType"> 
     <void property="content"> 
      <void method="add"> 
       <string>
@@ -35,7 +35,7 @@
         <string>child_1</string> 
        </object> 
        <class>java.lang.String</class> 
-       <class>javasoft.sqe.tests.complextype.ctl011.FooType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl011.FooType</class> 
        <string>info</string> 
       </object> 
      </void> 
@@ -51,7 +51,7 @@
         <string>child_2</string> 
        </object> 
        <class>java.math.BigInteger</class> 
-       <class>javasoft.sqe.tests.complextype.ctl011.FooType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl011.FooType</class> 
        <object class="java.math.BigInteger"> 
         <string>3</string> 
        </object> 

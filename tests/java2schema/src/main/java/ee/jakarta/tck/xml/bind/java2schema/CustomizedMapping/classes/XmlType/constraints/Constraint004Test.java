@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.constraints;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.constraints;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElement
@@ -41,7 +41,7 @@ public class Constraint004Test extends J2XTestSupport {
         super(new String[] {
                 "CustomizedMapping.classes.XmlType.constraint.Constraint004"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/constraints/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/constraints/package-info.java",
                 "CustomizedMapping/classes/XmlType/constraint/Constraint004.java"
             });
     }

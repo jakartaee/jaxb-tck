@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd011.xsd011.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd011.xsd011.Root"> 
   <void property="nonNillableOrNillable1OrNillable2"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd011.xsd011.NonNillable"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd011.xsd011.NonNillable"> 
      <void property="x"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>x</string> 
        <string></string> 
@@ -38,11 +38,11 @@
       <string>foo</string> 
       <string>nillable1</string> 
      </object> 
-     <class>javasoft.sqe.tests.combined.xsd011.xsd011.Nillable1</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd011.xsd011.Nillable1</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.combined.xsd011.xsd011.Nillable1"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd011.xsd011.Nillable1"> 
       <void property="x"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
         <string>foo</string> 
         <string>x</string> 
         <string></string> 
@@ -54,7 +54,7 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined.xsd011.xsd011.Nillable1</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd011.xsd011.Nillable1</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
      <null/> 
     </object> 

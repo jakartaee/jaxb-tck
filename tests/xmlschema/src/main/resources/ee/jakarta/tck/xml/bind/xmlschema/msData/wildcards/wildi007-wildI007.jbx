@@ -19,17 +19,17 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.wildcards.wildi007.Foo"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildi007.Foo"> 
   <void property="anyOrAny"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>a</string> 
      <string>a:b</string> 
      <string>test</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>b</string> 
      <string>a:b</string> 
      <string>test</string> 
@@ -43,7 +43,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>http://xsdtesting</string> 
       <string>a:bar</string> 
       <string>test</string> 
@@ -51,21 +51,21 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>other</string> 
      <string>local</string> 
      <string></string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>a</string> 
      <string>a:b</string> 
      <string>test</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>b</string> 
      <string>a:b</string> 
      <string>test</string> 
@@ -76,7 +76,7 @@
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>http://xsdtesting</string> 
       <string>a:bar</string> 
       <string>test</string> 
@@ -84,7 +84,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>other</string> 
      <string>local</string> 
      <string></string> 

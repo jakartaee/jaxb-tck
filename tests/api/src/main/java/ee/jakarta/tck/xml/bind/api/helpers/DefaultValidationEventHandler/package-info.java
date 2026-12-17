@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for DefaultValidationEventHandler tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.DefaultValidationEventHandler;
+package ee.jakarta.tck.xml.bind.api.helpers.DefaultValidationEventHandler;

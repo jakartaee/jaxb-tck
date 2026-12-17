@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.identity.identitytestsuite._002.test.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._002.test.Root"> 
   <void property="keyOrRef"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,7 +28,7 @@
       <string>key</string> 
      </object> 
      <class>javax.xml.namespace.QName</class> 
-     <class>javasoft.sqe.tests.combined.identity.identitytestsuite._002.test.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._002.test.Root</class> 
      <object class="javax.xml.namespace.QName"> 
       <string></string> 
       <string>joe</string> 
@@ -42,7 +42,7 @@
       <string>ref</string> 
      </object> 
      <class>javax.xml.namespace.QName</class> 
-     <class>javasoft.sqe.tests.combined.identity.identitytestsuite._002.test.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._002.test.Root</class> 
      <object class="javax.xml.namespace.QName"> 
       <string></string> 
       <string>joe</string> 

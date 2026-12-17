@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_globalBindings.enableJavaNamingConventions;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_globalBindings.enableJavaNamingConventions;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Global customization of enableJavaNamingConventions. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class AD_valConstr00101m_Bind2Test extends XjcTestSupport {
 
     public AD_valConstr00101m_Bind2Test() {
-        super("javasoft.sqe.tests.enablejavanamingconventions.ad_valconstr00101m_bind2", "AD_valConstr00101m_Bind2.bind.xsd", "AD_valConstr00101m_Bind2.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.enablejavanamingconventions.ad_valconstr00101m_bind2", "AD_valConstr00101m_Bind2.bind.xsd", "AD_valConstr00101m_Bind2.bind.xsd");
     }
 
     /**

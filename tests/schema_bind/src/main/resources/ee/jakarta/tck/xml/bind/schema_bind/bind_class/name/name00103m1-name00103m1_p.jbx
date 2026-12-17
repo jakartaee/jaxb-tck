@@ -24,9 +24,9 @@
    <string>clazz/name</string> 
    <string>USAddress</string> 
   </object> 
-  <class>javasoft.sqe.tests.name.name00103m1.TestAddress</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.name.name00103m1.TestAddress</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.name.name00103m1.TestAddress"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.name.name00103m1.TestAddress"> 
    <void property="city"> 
     <string>New York</string> 
    </void> 

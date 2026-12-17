@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.stype.st_facets.st_facets00604.st_facets00604;
+package ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00604.st_facets00604;
 
 import java.util.List;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * Enumeration values contain lower case and upper case letters and non-letter characters. (content tree test)
@@ -47,7 +47,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class ST_facets00604_CTTest extends GeneratedCodeTestSupport {
 
     public ST_facets00604_CTTest() {
-        super("javasoft.sqe.tests.stype.st_facets.st_facets00604.st_facets00604", "ST_facets00604.xsd", "ST_facets00604.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00604.st_facets00604", "ST_facets00604.xsd", "ST_facets00604.xsd");
     }
 
     /**

@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlAccessorType
@@ -35,12 +35,12 @@ public class XmlAccessorType002Test extends J2XTestSupport {
 
     public XmlAccessorType002Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002a",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002b"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002a",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType002.XmlAccessorType002b"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorType002/XmlAccessorType002.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorType002/package-info.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlAccessorType002/XmlAccessorType002.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlAccessorType002/package-info.java"
             });
     }
 

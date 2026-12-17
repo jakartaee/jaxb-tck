@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.nonpositiveinteger.minexclusive.minexclusive_4;
+package ee.jakarta.tck.xml.bind.schema2java.nonpositiveinteger.minexclusive.minexclusive_4;
 
 import jakarta.xml.bind.*;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * minExclusive4 GetSet Tree Content tests
@@ -39,7 +39,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class minExclusive4_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public minExclusive4_GetSetCTTest() {
-        super("javasoft.sqe.tests.nonpositiveinteger.minexclusive.minexclusive_4", "minExclusive-4.xsd", "minExclusive-4.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.nonpositiveinteger.minexclusive.minexclusive_4", "minExclusive-4.xsd", "minExclusive-4.xsd");
     }
 
     /**

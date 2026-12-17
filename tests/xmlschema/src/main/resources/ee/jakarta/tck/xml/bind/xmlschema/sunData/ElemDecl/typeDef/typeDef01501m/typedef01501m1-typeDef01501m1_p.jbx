@@ -24,9 +24,9 @@
    <string>ElemDecl/typeDef</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.elemdecl.typedef.typedef01501m.typedef01501m1.Text</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef01501m.typedef01501m1.Text</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elemdecl.typedef.typedef01501m.typedef01501m1.Text"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef01501m.typedef01501m1.Text"> 
    <void property="ID"> 
     <string>a1</string> 
    </void> 
@@ -47,8 +47,8 @@ XML Namespace facility
        <string>dot</string> 
       </object> 
       <class>java.lang.Object</class> 
-      <class>javasoft.sqe.tests.elemdecl.typedef.typedef01501m.typedef01501m1.Text</class> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef01501m.typedef01501m1.Text</class> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>dot</string> 
        <string></string> 

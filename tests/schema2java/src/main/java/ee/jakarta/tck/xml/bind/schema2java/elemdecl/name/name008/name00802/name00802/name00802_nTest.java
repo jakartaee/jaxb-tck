@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.elemdecl.name.name008.name00802.name00802;
+package ee.jakarta.tck.xml.bind.schema2java.elemdecl.name.name008.name00802.name00802;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Element name contains 7 punctuation characters. (invalid schema)
@@ -41,7 +41,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class name00802_nTest extends XjcTestSupport {
 
     public name00802_nTest() {
-        super("javasoft.sqe.tests.elemdecl.name.name008.name00802.name00802", "name00802.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.elemdecl.name.name008.name00802.name00802", "name00802.xsd");
     }
 
     /**

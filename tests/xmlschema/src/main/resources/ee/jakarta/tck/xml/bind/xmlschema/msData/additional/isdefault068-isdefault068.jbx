@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.isdefault062.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault062.Root"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.additional.isdefault062.Root$Elem"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault062.Root$Elem"/> 
   </void> 
  </object> 
 </java> 

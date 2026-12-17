@@ -24,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.byte_.byte_totaldigits003.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.byte_.byte_totaldigits003.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.byte_.byte_totaldigits003.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.byte_.byte_totaldigits003.FooType"> 
    <void property="foo"> 
     <byte>123</byte> 
    </void> 

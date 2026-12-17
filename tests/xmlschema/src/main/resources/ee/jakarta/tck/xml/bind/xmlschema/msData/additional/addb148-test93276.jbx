@@ -24,11 +24,11 @@
    <string>foo</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.test93276.T0020V1Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test93276.T0020V1Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.test93276.T0020V1Type"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test93276.T0020V1Type"> 
    <void property="e"> 
-    <object class="javasoft.sqe.tests.additional.test93276.GlobalAddressTypeValues" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test93276.GlobalAddressTypeValues" method="valueOf"> 
      <string>MA</string> 
     </object> 
    </void> 

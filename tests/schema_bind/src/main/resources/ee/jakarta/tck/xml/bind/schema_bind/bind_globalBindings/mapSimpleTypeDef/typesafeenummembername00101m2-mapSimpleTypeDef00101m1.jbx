@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.mapsimpletypedef.mapsimpletypedef00101m1.Bill"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.mapsimpletypedef.mapsimpletypedef00101m1.Bill"> 
   <void property="product"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
      <void property="name"> 
       <string>hotdog</string> 
      </void> 
@@ -32,7 +32,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
      <void property="name"> 
       <string>peanuts</string> 
      </void> 
@@ -42,7 +42,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
      <void property="name"> 
       <string>popcorn</string> 
      </void> 
@@ -52,7 +52,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.mapsimpletypedef.mapsimpletypedef00101m1.Product"> 
      <void property="name"> 
       <string>sushi</string> 
      </void> 

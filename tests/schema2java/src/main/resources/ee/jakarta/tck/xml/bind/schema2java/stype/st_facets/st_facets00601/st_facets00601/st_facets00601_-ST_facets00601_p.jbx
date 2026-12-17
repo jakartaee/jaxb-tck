@@ -19,40 +19,40 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.Root"> 
   <void property="val"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>A_A</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>B_B</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>C_C</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>D_D</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>E_E</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>F_F</string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.schema2java.stype.st_facets.st_facets00601.st_facets00601.S" method="valueOf"> 
      <string>G_G</string> 
     </object> 
    </void> 

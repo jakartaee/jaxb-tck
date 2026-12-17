@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elems003.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elems003.Root"> 
   <void property="feValid"> 
    <object class="jakarta.xml.bind.JAXBElement">
     <object class="javax.xml.namespace.QName"> 

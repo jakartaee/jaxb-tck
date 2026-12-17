@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for ValidationEventImpl tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.ValidationEventImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.ValidationEventImpl;

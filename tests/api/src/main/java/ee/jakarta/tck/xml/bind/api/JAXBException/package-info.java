@@ -20,4 +20,4 @@
  *
  * This is the root exception class for all Jakarta XML Binding exceptions.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBException;
+package ee.jakarta.tck.xml.bind.api.JAXBException;

@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.mgroup.particles.particles00304m.particles00304m1.A"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.mgroup.particles.particles00304m.particles00304m1.A"> 
   <void property="date"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
     <string>2002-04-25</string> 
    </object> 
   </void> 

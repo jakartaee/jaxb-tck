@@ -24,9 +24,9 @@
    <string>urn:foo</string> 
    <string>base</string> 
   </object> 
-  <class>javasoft.sqe.tests.combined._009.test.Base</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.combined._009.test.Base</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.combined._009.test.Base"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._009.test.Base"> 
    <void property="a"> 
     <string>xxx</string> 
    </void> 

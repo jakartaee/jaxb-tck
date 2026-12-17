@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.Marshaller;
+package ee.jakarta.tck.xml.bind.api.Marshaller;
 
 import jakarta.xml.bind.Marshaller;
 import javax.xml.transform.Result;
@@ -38,16 +38,16 @@ import java.io.StringWriter;
 import javax.xml.transform.dom.DOMResult;
 import javax.xml.transform.sax.SAXResult;
 import javax.xml.transform.stream.StreamResult;
-import javasoft.sqe.tests.api.jakarta.xml.bind.ErrorCollector;
+import ee.jakarta.tck.xml.bind.commons.ErrorCollector;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
+import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.Marshaller.binding.*;
+import ee.jakarta.tck.xml.bind.api.Marshaller.binding.*;
 
 /**
  * Providers Marshaller implementation tests. (content tree test)

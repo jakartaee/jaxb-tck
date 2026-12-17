@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/NSpace") }
           ) 
 @XmlAccessorType(PUBLIC_MEMBER)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.namespace;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.typedef.typedef00205m.typedef00205m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00205m.typedef00205m.Root"> 
   <void property="defaultTypeElement"> 
    <object class="jakarta.xml.bind.JAXBElement">
     <object class="javax.xml.namespace.QName"> 
@@ -28,7 +28,7 @@
     </object> 
     <class>java.lang.Object</class> 
     <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>ElemDecl/typeDef</string> 
      <string>AnyTypeElement</string> 
      <string></string> 

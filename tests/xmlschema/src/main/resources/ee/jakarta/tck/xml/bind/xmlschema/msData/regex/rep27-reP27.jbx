@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.rep27.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.rep27.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.regex.rep27.Regex"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.rep27.Regex"> 
      <void property="att"> 
       <string> a  &#13;</string> 
      </void> 

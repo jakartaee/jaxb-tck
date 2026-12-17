@@ -24,9 +24,9 @@
    <string></string> 
    <string>t1</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.decimal.decimal_totaldigits004.T1</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.decimal.decimal_totaldigits004.T1</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.decimal.decimal_totaldigits004.T1"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.decimal.decimal_totaldigits004.T1"> 
    <void property="att9"> 
     <object class="java.math.BigDecimal"> 
      <string>0.12345</string> 

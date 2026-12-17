@@ -24,9 +24,9 @@
    <string>modelGroup</string> 
    <string>a</string> 
   </object> 
-  <class>javasoft.sqe.tests.mgroupdef.modelgroup.modelgroup00101m.modelgroup00101m2.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.mgroupdef.modelgroup.modelgroup00101m.modelgroup00101m2.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.mgroupdef.modelgroup.modelgroup00101m.modelgroup00101m2.A"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.mgroupdef.modelgroup.modelgroup00101m.modelgroup00101m2.A"> 
    <void property="c"> 
     <int>16</int> 
    </void> 

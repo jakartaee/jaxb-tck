@@ -19,26 +19,26 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Root"> 
   <void property="item"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Base"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Base"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="b"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>b</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
@@ -47,16 +47,16 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Base"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Base"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
@@ -65,16 +65,16 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Rst"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Rst"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
@@ -83,16 +83,16 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Rst"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Rst"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
@@ -101,37 +101,37 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Ext"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Ext"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="b"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>b</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="d"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>d</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="e"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>e</string> 
        <string></string> 
@@ -140,30 +140,30 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd005.xsd005.Ext"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd005.xsd005.Ext"> 
      <void property="a"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>a</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="c"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>c</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="d"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>d</string> 
        <string></string> 
       </object> 
      </void> 
      <void property="e"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <string>foo</string> 
        <string>e</string> 
        <string></string> 

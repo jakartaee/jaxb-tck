@@ -19,14 +19,14 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesij002.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesij002.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.particles.particlesij002.R"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesij002.R"> 
     <void property="c1"> 
-     <object class="javasoft.sqe.tests.particles.particlesij002.Foo"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesij002.Foo"> 
       <void property="f1"> 
        <void method="add"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>http://xsdtesting</string> 
          <string>a:f1</string> 
          <string>
@@ -34,7 +34,7 @@
         </object> 
        </void> 
        <void method="add"> 
-        <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+        <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
          <string>http://xsdtesting</string> 
          <string>a:f1</string> 
          <string></string> 

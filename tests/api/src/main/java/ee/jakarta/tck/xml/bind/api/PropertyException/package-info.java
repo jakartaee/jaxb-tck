@@ -21,4 +21,4 @@
  * This exception indicates that an error was encountered while
  *     getting or setting a property.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.PropertyException;
+package ee.jakarta.tck.xml.bind.api.PropertyException;

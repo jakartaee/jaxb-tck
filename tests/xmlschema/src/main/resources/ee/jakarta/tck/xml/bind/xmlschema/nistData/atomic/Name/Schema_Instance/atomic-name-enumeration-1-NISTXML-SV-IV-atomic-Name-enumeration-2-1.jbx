@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-Name-enumeration-2-NS</string> 
    <string>NISTSchema-SV-IV-atomic-Name-enumeration-2</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_2.NISTSchemaSVIVAtomicNameEnumeration2Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_2.NISTSchemaSVIVAtomicNameEnumeration2Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_2.NISTSchemaSVIVAtomicNameEnumeration2Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.name.schema_instance.nistschema_sv_iv_atomic_name_enumeration_2.NISTSchemaSVIVAtomicNameEnumeration2Type" method="valueOf"> 
    <string>RA_THE_PARTNERS_THAT_PERVASIVE_BY_CHALLENGES_DISCOVER</string> 
   </object> 
  </object> 

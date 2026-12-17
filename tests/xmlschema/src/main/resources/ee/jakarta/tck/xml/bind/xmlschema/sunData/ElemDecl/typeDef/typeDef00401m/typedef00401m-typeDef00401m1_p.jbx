@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.typedef.typedef00401m.typedef00401m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.typedef.typedef00401m.typedef00401m.Root"> 
   <void property="global"> 
    <boolean>true</boolean> 
   </void> 

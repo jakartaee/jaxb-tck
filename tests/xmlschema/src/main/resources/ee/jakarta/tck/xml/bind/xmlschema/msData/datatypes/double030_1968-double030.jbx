@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.double030.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.double030.Root"> 
   <void property="complexTest"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.datatypes.double030.ComplexfooType"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.double030.ComplexfooType"> 
      <void property="compFoo"> 
       <void method="add"> 
        <double>1.0</double> 

@@ -24,9 +24,9 @@
    <string>NISTSchema-SV-IV-atomic-NMTOKEN-enumeration-4-NS</string> 
    <string>NISTSchema-SV-IV-atomic-NMTOKEN-enumeration-4</string> 
   </object> 
-  <class>javasoft.sqe.tests.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_4.NISTSchemaSVIVAtomicNMTOKENEnumeration4Type</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_4.NISTSchemaSVIVAtomicNMTOKENEnumeration4Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_4.NISTSchemaSVIVAtomicNMTOKENEnumeration4Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.atomic.nmtoken.schema_instance.nistschema_sv_iv_atomic_nmtoken_enumeration_4.NISTSchemaSVIVAtomicNMTOKENEnumeration4Type" method="valueOf"> 
    <string>THAT_PROFILES_DEFI</string> 
   </object> 
  </object> 

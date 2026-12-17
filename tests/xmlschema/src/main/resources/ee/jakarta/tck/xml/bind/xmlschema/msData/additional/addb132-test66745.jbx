@@ -24,11 +24,11 @@
    <string>foo</string> 
    <string>foo</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.test66745_a.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.test66745_a.Foo"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Foo"> 
    <void property="any"> 
-    <object class="javasoft.sqe.tests.additional.test66745_a.Bar"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Bar"> 
      <void property="fooOrBar"> 
       <void method="add"> 
        <object class="jakarta.xml.bind.JAXBElement">
@@ -36,11 +36,11 @@
          <string>foo1</string> 
          <string>foo1</string> 
         </object> 
-        <class>javasoft.sqe.tests.additional.test66745_a.Foo1</class> 
+        <class>ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Foo1</class> 
         <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-        <object class="javasoft.sqe.tests.additional.test66745_a.Foo1"> 
+        <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Foo1"> 
          <void property="any"> 
-          <object class="javasoft.sqe.tests.additional.test66745_a.Bar"/> 
+          <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test66745_a.Bar"/> 
          </void> 
          <void property="x"> 
           <int>1</int> 

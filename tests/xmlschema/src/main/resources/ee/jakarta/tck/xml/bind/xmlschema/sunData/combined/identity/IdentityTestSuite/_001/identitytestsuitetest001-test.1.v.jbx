@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.identity.identitytestsuite._001.test.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._001.test.Root"> 
   <void property="keyOrRef"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,7 +28,7 @@
       <string>key</string> 
      </object> 
      <class>java.math.BigDecimal</class> 
-     <class>javasoft.sqe.tests.combined.identity.identitytestsuite._001.test.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._001.test.Root</class> 
      <object class="java.math.BigDecimal"> 
       <string>5</string> 
      </object> 
@@ -41,7 +41,7 @@
       <string>ref</string> 
      </object> 
      <class>java.math.BigDecimal</class> 
-     <class>javasoft.sqe.tests.combined.identity.identitytestsuite._001.test.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined.identity.identitytestsuite._001.test.Root</class> 
      <object class="java.math.BigDecimal"> 
       <string>5.0</string> 
      </object> 

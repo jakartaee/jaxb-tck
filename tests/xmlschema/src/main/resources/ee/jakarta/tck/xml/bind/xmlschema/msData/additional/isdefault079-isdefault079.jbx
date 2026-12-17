@@ -24,9 +24,9 @@
    <string></string> 
    <string>regvaluemodopset</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.isdefault079.RegistryValueModOpSetType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault079.RegistryValueModOpSetType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.isdefault079.RegistryValueModOpSetType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault079.RegistryValueModOpSetType"> 
    <void property="content"> 
     <void method="add"> 
      <object class="jakarta.xml.bind.JAXBElement">
@@ -35,7 +35,7 @@
        <string>regvalueop</string> 
       </object> 
       <class>java.lang.String</class> 
-      <class>javasoft.sqe.tests.additional.isdefault079.RegistryValueModOpSetType</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault079.RegistryValueModOpSetType</class> 
       <string>reg_value_delete</string> 
      </object> 
     </void> 
@@ -43,7 +43,7 @@
      <object class="jakarta.xml.bind.JAXBElement">
       <object idref="QName0"/> 
       <class>java.lang.String</class> 
-      <class>javasoft.sqe.tests.additional.isdefault079.RegistryValueModOpSetType</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault079.RegistryValueModOpSetType</class> 
       <string>reg_value_write</string> 
      </object> 
     </void> 

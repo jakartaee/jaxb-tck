@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.sunData.SType.ST_annotation.ST_annotation00101m;
+package ee.jakarta.tck.xml.bind.xmlschema.sunData.SType.ST_annotation.ST_annotation00101m;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/SType/ST_annotation/ST_annotation00101m/jaxb}.
@@ -30,7 +30,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class ST_annotation00101mTest extends MultiSchemaTestSupport {
 
     public ST_annotation00101mTest() {
-        super("javasoft.sqe.tests.stype.st_annotation.st_annotation00101m");
+        super("ee.jakarta.tck.xml.bind.xmlschema.stype.st_annotation.st_annotation00101m");
     }
 
     /**

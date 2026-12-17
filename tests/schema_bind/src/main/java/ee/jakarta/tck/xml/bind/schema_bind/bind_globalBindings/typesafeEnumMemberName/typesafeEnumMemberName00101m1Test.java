@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_globalBindings.typesafeEnumMemberName;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_globalBindings.typesafeEnumMemberName;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Global customization of typesafeEnumMemberName. (valid schema with
@@ -38,7 +38,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class typesafeEnumMemberName00101m1Test extends XjcTestSupport {
 
     public typesafeEnumMemberName00101m1Test() {
-        super("javasoft.sqe.tests.typesafeenummembername.typesafeenummembername00101m1", "typesafeEnumMemberName00101m1.xsd", "typesafeEnumMemberName00101m1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.typesafeenummembername.typesafeenummembername00101m1", "typesafeEnumMemberName00101m1.xsd", "typesafeEnumMemberName00101m1.xsd");
     }
 
     /**

@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined._005.test.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root"> 
   <void property="item1OrItem2"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,11 +27,11 @@
       <string>foo</string> 
       <string>item1</string> 
      </object> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.B"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -39,11 +39,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.B"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -51,11 +51,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Dr"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Dr"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -63,11 +63,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.De"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.De"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -75,11 +75,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Drr"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Drr"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -87,11 +87,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Dre"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Dre"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -99,11 +99,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Der"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Der"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -111,11 +111,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Dee"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Dee"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -126,11 +126,11 @@
       <string>foo</string> 
       <string>item2</string> 
      </object> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.B"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -138,11 +138,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName1"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.B"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -150,11 +150,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName1"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Dr"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Dr"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 
@@ -162,11 +162,11 @@
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName1"/> 
-     <class>javasoft.sqe.tests.combined._005.test.B</class> 
-     <class>javasoft.sqe.tests.combined._005.test.Root</class> 
-     <object class="javasoft.sqe.tests.combined._005.test.Drr"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.B</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Drr"> 
       <void property="foo"> 
-       <object class="javasoft.sqe.tests.combined._005.test.Empty"/> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._005.test.Empty"/> 
       </void> 
      </object> 
     </object> 

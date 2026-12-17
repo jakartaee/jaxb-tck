@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.identityconstraint.idk014.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk014.Root"> 
   <void property="uid"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idk014.Uid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk014.Uid"> 
      <void property="pid"> 
       <void method="add"> 
        <object class="jakarta.xml.bind.JAXBElement">
@@ -31,7 +31,7 @@
          <string>pid</string> 
         </object> 
         <class>java.util.List</class> 
-        <class>javasoft.sqe.tests.identityconstraint.idk014.Uid</class> 
+        <class>ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk014.Uid</class> 
         <object class="java.util.ArrayList"> 
          <void method="add"> 
           <string>abc</string> 

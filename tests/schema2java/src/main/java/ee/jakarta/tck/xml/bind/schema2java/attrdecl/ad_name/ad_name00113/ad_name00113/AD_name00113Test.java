@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.attrdecl.ad_name.ad_name00113.ad_name00113;
+package ee.jakarta.tck.xml.bind.schema2java.attrdecl.ad_name.ad_name00113.ad_name00113;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Attribute names contain digits followed by a non-digit characters. (valid schema)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class AD_name00113Test extends XjcTestSupport {
 
     public AD_name00113Test() {
-        super("javasoft.sqe.tests.attrdecl.ad_name.ad_name00113.ad_name00113", "AD_name00113.xsd", "AD_name00113.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.attrdecl.ad_name.ad_name00113.ad_name00113", "AD_name00113.xsd", "AD_name00113.xsd");
     }
 
     /**

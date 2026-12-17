@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.attributegroup.attgd036.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgd036.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.attributegroup.attgd036.AttRef"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgd036.AttRef"/> 
   </void> 
  </object> 
 </java> 

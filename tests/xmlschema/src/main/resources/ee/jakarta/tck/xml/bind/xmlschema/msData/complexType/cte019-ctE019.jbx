@@ -24,9 +24,9 @@
    <string>a</string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.complextype.cte019_a.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.cte019_a.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.complextype.cte019_a.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.cte019_a.FooType"> 
    <void property="attrTest1"> 
     <int>1</int> 
    </void> 

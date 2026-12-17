@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_dom;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_dom;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * dom declaration to customize the binding of a schema component to DOM java representation.
@@ -34,7 +34,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class bind_dom00104m1Test extends XjcTestSupport {
 
     public bind_dom00104m1Test() {
-        super("javasoft.sqe.tests.bind_dom00104m1", "bind_dom00104m1.xsd", "bind_dom00104m1.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.bind_dom00104m1", "bind_dom00104m1.xsd", "bind_dom00104m1.xsd");
     }
 
     /**

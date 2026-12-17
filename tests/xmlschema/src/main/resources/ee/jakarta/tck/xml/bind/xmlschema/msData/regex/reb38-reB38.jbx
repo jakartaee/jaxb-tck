@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.reb38.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.reb38.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.regex.reb38.Regex"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.reb38.Regex"> 
      <void property="att"> 
       <string>ab</string> 
      </void> 

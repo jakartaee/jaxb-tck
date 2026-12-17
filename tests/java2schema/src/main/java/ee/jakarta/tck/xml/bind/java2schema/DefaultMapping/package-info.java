@@ -19,4 +19,4 @@
  * Jakarta XML Binding java-to-schema generator tests
  * This part contains tests on default mapping
  */
-package javasoft.sqe.tests.java2schema.DefaultMapping;
+package ee.jakarta.tck.xml.bind.java2schema.DefaultMapping;

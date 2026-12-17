@@ -24,24 +24,24 @@
    <string>foo</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType"> 
    <void property="GAtt"> 
     <string>anything</string> 
    </void> 
    <void property="root"> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType"/> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType"/> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType"/> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.combined.xsd003a.xsd003a.ComplexType"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd003a.xsd003a.ComplexType"/> 
     </void> 
    </void> 
   </object> 

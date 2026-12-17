@@ -24,9 +24,9 @@
    <string>clazz/name</string> 
    <string>SKU</string> 
   </object> 
-  <class>javasoft.sqe.tests.name.name00104m1.TestSKU</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.name.name00104m1.TestSKU</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.name.name00104m1.TestSKU"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.name.name00104m1.TestSKU"> 
    <void property="value"> 
     <string>926-AA</string> 
    </void> 

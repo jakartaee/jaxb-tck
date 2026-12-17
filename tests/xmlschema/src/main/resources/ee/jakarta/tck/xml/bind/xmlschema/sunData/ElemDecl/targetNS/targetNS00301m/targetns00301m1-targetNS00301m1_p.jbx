@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.targetns.targetns00301m.targetns00301m1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.targetns.targetns00301m.targetns00301m1.Root"> 
   <void property="local"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <string>ElemDecl/targetNS</string> 
     <string>test:Local</string> 
     <string></string> 

@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.attrdecl.ad_type.ad_type00102m.ad_type00102m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.attrdecl.ad_type.ad_type00102m.ad_type00102m.Root"> 
   <void property="elementWithAttr"> 
-   <object class="javasoft.sqe.tests.attrdecl.ad_type.ad_type00102m.ad_type00102m.ElementWithAttr"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.attrdecl.ad_type.ad_type00102m.ad_type00102m.ElementWithAttr"> 
     <void property="number"> 
      <int>11</int> 
     </void> 

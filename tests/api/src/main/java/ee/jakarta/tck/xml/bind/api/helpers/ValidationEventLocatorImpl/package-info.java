@@ -20,4 +20,4 @@
  *
  * Default implementation of the ValidationEventLocator interface.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.ValidationEventLocatorImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.ValidationEventLocatorImpl;

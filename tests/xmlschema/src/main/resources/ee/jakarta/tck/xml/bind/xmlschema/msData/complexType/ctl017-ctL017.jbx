@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype.ctl017.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl017.Root"> 
   <void property="fooTest"> 
-   <object class="javasoft.sqe.tests.complextype.ctl017.FooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctl017.FooType"> 
     <void property="child1"> 
      <string>info</string> 
     </void> 

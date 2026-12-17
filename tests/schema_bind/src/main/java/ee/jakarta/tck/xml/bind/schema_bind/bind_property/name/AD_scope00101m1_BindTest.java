@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_property.name;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_property.name;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization of attribute name property. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class AD_scope00101m1_BindTest extends XjcTestSupport {
 
     public AD_scope00101m1_BindTest() {
-        super("javasoft.sqe.tests.name.ad_scope00101m1_bind", "AD_scope00101m1_Bind.bind.xsd", "AD_scope00101m1_Bind.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.name.ad_scope00101m1_bind", "AD_scope00101m1_Bind.bind.xsd", "AD_scope00101m1_Bind.bind.xsd");
     }
 
     /**

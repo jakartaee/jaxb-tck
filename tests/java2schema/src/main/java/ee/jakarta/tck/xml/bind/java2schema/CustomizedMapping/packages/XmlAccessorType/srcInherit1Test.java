@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlAccessorType
@@ -35,10 +35,10 @@ public class srcInherit1Test extends J2XTestSupport {
 
     public srcInherit1Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit1.src"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit1.src"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit1/srcInherit1.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit1/package-info.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit1/srcInherit1.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/packages/XmlAccessorType/srcInherit1/package-info.java"
             });
     }
 

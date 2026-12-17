@@ -24,9 +24,9 @@
    <string>name</string> 
    <string>a</string> 
   </object> 
-  <class>javasoft.sqe.tests.mgroupdef.name.name00101m.name00101m1.A</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.mgroupdef.name.name00101m.name00101m1.A</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.mgroupdef.name.name00101m.name00101m1.A"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.mgroupdef.name.name00101m.name00101m1.A"> 
    <void property="c"> 
     <int>1</int> 
    </void> 

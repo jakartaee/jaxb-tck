@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.sunData.CType.attributeUses.attributeUses00101m;
+package ee.jakarta.tck.xml.bind.xmlschema.sunData.CType.attributeUses.attributeUses00101m;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/sunData/CType/attributeUses/attributeUses00101m/jaxb}.
@@ -30,7 +30,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class AttributeUses00101mTest extends MultiSchemaTestSupport {
 
     public AttributeUses00101mTest() {
-        super("javasoft.sqe.tests.ctype.attributeuses.attributeuses00101m");
+        super("ee.jakarta.tck.xml.bind.xmlschema.ctype.attributeuses.attributeuses00101m");
     }
 
     /**

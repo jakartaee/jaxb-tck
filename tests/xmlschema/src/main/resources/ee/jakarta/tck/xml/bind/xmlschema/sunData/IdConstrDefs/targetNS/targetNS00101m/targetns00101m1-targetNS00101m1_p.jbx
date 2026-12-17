@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.idconstrdefs.targetns.targetns00101m.targetns00101m1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.idconstrdefs.targetns.targetns00101m.targetns00101m1.Root"> 
   <void property="person"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.idconstrdefs.targetns.targetns00101m.targetns00101m1.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.idconstrdefs.targetns.targetns00101m.targetns00101m1.Root$Person"> 
      <void property="value"> 
       <string>William Smith</string> 
      </void> 

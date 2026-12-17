@@ -22,4 +22,4 @@
  *     performing an unmarshal operation that prevents the Jakarta XML Binding Provider from completing
  *     the operation.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.UnmarshalException;
+package ee.jakarta.tck.xml.bind.api.UnmarshalException;

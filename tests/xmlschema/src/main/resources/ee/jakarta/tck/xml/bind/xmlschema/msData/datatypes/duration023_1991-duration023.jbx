@@ -19,18 +19,18 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.duration.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.duration.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.duration.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.duration.ComplexfooType"> 
     <void property="compFoo"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
       <string>P1Y2M32DT12H30M</string> 
      </object> 
     </void> 
    </object> 
   </void> 
   <void property="simpleTest"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
     <string>P1Y2M32DT12H30M</string> 
    </object> 
   </void> 

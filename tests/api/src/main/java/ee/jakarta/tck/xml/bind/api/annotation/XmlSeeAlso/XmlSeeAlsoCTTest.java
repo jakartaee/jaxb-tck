@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.annotation.XmlSeeAlso;
+package ee.jakarta.tck.xml.bind.api.annotation.XmlSeeAlso;
 
 import java.io.File;
 import java.io.IOException;
@@ -32,12 +32,12 @@ import javax.xml.validation.SchemaFactory;
 import org.w3c.dom.Document;
 import org.w3c.dom.Node;
 import org.xml.sax.SAXException;
-import javasoft.sqe.tests.api.jakarta.xml.bind.ErrorCollector;
+import ee.jakarta.tck.xml.bind.commons.ErrorCollector;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
+import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -98,7 +98,7 @@ public class XmlSeeAlsoCTTest extends CTTestSupport {
     public void TestCase001() throws Exception {
         ErrorCollector eh = new ErrorCollector();
         try {
-          JAXBContext jc = JAXBContext.newInstance( javasoft.sqe.tests.api.jakarta.xml.bind.annotation.XmlSeeAlso.data001.XmlSeeAlso001a.class );
+          JAXBContext jc = JAXBContext.newInstance( ee.jakarta.tck.xml.bind.api.annotation.XmlSeeAlso.data001.XmlSeeAlso001a.class );
           if (jc == null)
             throw new AssertionFailedError("JAXBContext is null for XmlSeeAlso001a.class");
 

@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.DefaultMapping;
+package ee.jakarta.tck.xml.bind.java2schema.DefaultMapping;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.SchemaGenTestSupport;
+import ee.jakarta.tck.xml.bind.commons.SchemaGenTestSupport;
 
 /**
  * Tests to check default mapping

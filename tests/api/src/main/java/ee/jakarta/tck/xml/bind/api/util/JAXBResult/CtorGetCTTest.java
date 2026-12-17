@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult;
+package ee.jakarta.tck.xml.bind.api.util.JAXBResult;
 
 import jakarta.xml.bind.util.JAXBResult;
 import jakarta.xml.bind.JAXBContext;
@@ -27,7 +27,7 @@ import jakarta.xml.bind.Marshaller;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-import javasoft.sqe.tests.api.jakarta.xml.bind.CTTestSupport;
+import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
 
 import static org.junit.jupiter.api.Assertions.*;
 

@@ -18,4 +18,4 @@
 @jakarta.xml.bind.annotation.XmlSchema (
   namespace="http://www.example.org/CustomizedMapping/packages/XmlSchema/namespace"
 )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.namespace001;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchema.namespace001;

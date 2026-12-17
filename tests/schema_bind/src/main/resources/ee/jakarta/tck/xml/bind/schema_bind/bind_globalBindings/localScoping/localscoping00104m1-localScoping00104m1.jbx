@@ -24,11 +24,11 @@
    <string>globalBindings/localScoping</string> 
    <string>topElement</string> 
   </object> 
-  <class>javasoft.sqe.tests.localscoping.localscoping00104m1.TopType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.localscoping.localscoping00104m1.TopType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.localscoping.localscoping00104m1.TopType"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.localscoping.localscoping00104m1.TopType"> 
    <void property="topItems"> 
-    <object class="javasoft.sqe.tests.localscoping.localscoping00104m1.TopItems"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.localscoping.localscoping00104m1.TopItems"> 
      <void property="nestedItem"> 
       <void method="add"> 
        <string>NCName</string> 

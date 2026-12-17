@@ -15,13 +15,13 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.elemdecl.name.name008.name00803.name00803;
+package ee.jakarta.tck.xml.bind.schema2java.elemdecl.name.name008.name00803.name00803;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * Element names contain digits followed by a non-digit characters. (content tree test)
@@ -36,7 +36,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class name00803_CTTest extends GeneratedCodeTestSupport {
 
     public name00803_CTTest() {
-        super("javasoft.sqe.tests.elemdecl.name.name008.name00803.name00803", "name00803.xsd", "name00803.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.elemdecl.name.name008.name00803.name00803", "name00803.xsd", "name00803.xsd");
     }
 
     /**

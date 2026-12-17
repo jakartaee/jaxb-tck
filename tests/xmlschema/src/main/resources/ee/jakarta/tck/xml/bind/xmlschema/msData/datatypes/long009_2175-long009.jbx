@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.datatypes.long009.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.long009.Root"> 
   <void property="complexTest"> 
-   <object class="javasoft.sqe.tests.datatypes.long009.ComplexfooType"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.long009.ComplexfooType"> 
     <void property="compFoo"> 
      <void method="add"> 
       <long>9223372036854775</long> 

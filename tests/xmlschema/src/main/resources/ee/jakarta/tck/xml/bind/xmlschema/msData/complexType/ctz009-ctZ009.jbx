@@ -19,17 +19,17 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype.ctz009.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz009.Root"> 
   <void property="e"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <null/> 
      <string>e</string> 
      <string></string> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <null/> 
      <string>e</string> 
      <string></string> 

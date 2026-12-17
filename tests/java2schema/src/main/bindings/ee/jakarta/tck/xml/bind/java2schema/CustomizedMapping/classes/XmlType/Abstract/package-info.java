@@ -21,7 +21,7 @@
                        namespaceURI="http://www.example.com/Abstract") }
           )   
 @XmlAccessorType(FIELD)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.Abstract;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Abstract;
 
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlNs;

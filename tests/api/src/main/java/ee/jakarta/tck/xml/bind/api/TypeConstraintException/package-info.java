@@ -21,4 +21,4 @@
  * This exception indicates that a violation of a dynamically checked
  *     type constraint was detected.
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.TypeConstraintException;
+package ee.jakarta.tck.xml.bind.api.TypeConstraintException;

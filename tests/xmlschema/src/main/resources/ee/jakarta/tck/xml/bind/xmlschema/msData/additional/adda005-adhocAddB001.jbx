@@ -24,18 +24,18 @@
    <string>ns-a</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.adhocaddb001.Foo</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.adhocaddb001.Foo</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.adhocaddb001.Foo"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.adhocaddb001.Foo"> 
    <void property="aft"> 
     <object class="jakarta.xml.bind.JAXBElement">
      <object class="javax.xml.namespace.QName"> 
       <string>ns-a</string> 
       <string>abc</string> 
      </object> 
-     <class>javasoft.sqe.tests.additional.adhocaddb001.MyType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.additional.adhocaddb001.MyType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.additional.adhocaddb001.MyType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.adhocaddb001.MyType"> 
       <void property="x"> 
        <void method="add"> 
         <string></string> 

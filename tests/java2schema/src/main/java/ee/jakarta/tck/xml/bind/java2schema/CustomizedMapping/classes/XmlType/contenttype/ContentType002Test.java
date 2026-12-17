@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.contenttype;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.contenttype;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElement
@@ -36,11 +36,11 @@ public class ContentType002Test extends J2XTestSupport {
 
     public ContentType002Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.contenttype.ContentType002c",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.contenttype.ContentType002c$ContentType002d"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.contenttype.ContentType002c",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.contenttype.ContentType002c$ContentType002d"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/contenttype/package-info.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/contenttype/ContentType002c.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/contenttype/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/contenttype/ContentType002c.java"
             });
     }
 

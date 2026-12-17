@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elemo005.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemo005.Root"> 
   <void property="fooTest"> 
-   <object class="javasoft.sqe.tests.element.elemo005.FooTest"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemo005.FooTest"> 
     <void property="myAttr"> 
      <string>AA</string> 
     </void> 

@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Root"> 
   <void property="generic"> 
-   <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Generic"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Generic"> 
     <void property="facet"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
@@ -29,9 +29,9 @@
         <string>foo</string> 
         <string>yesNo</string> 
        </object> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.YesNo</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.YesNo</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.YesNo"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.YesNo"> 
         <void property="value"> 
          <string>true</string> 
         </void> 
@@ -41,9 +41,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName0"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.YesNo</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.YesNo</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.YesNo"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.YesNo"> 
         <void property="value"> 
          <string>  false  </string> 
         </void> 
@@ -56,9 +56,9 @@
         <string>foo</string> 
         <string>long</string> 
        </object> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.LongType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.LongType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType"> 
         <void property="value"> 
          <string>  52  </string> 
         </void> 
@@ -68,9 +68,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName1"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.LongType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.LongType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType"> 
         <void property="value"> 
          <string>  -55555  </string> 
         </void> 
@@ -83,9 +83,9 @@
         <string>foo</string> 
         <string>int</string> 
        </object> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.Int</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Int"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int"> 
         <void property="value"> 
          <string>  52  </string> 
         </void> 
@@ -95,9 +95,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName2"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.Int</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Int"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int"> 
         <void property="value"> 
          <string>  -55555  </string> 
         </void> 
@@ -108,14 +108,14 @@
    </object> 
   </void> 
   <void property="restricted"> 
-   <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Root$Restricted"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Root$Restricted"> 
     <void property="long"> 
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName1"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.LongType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.LongType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType"> 
         <void property="value"> 
          <string>  52  </string> 
         </void> 
@@ -125,9 +125,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName1"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.LongType</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.LongType"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.LongType"> 
         <void property="value"> 
          <string>  -55555  </string> 
         </void> 
@@ -137,9 +137,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName2"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.Int</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Int"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int"> 
         <void property="value"> 
          <string>  52  </string> 
         </void> 
@@ -149,9 +149,9 @@
      <void method="add"> 
       <object class="jakarta.xml.bind.JAXBElement">
        <object idref="QName2"/> 
-       <class>javasoft.sqe.tests.combined.xsd008.xsd008.Int</class> 
+       <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int</class> 
        <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-       <object class="javasoft.sqe.tests.combined.xsd008.xsd008.Int"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd008.xsd008.Int"> 
         <void property="value"> 
          <string>  -55555  </string> 
         </void> 

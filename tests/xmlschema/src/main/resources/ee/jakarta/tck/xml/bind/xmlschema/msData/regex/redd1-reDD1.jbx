@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.regex.redd1.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.redd1.Doc"> 
   <void property="elem"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.regex.redd1.Regex"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.regex.redd1.Regex"> 
      <void property="att"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createDuration"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createDuration"> 
        <string>P1111Y12M</string> 
       </object> 
      </void> 

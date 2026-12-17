@@ -20,4 +20,4 @@
      xmlns = { @jakarta.xml.bind.annotation.XmlNs( prefix = "ns10d",
                        namespaceURI="http://www.example.com/NSpace10d") }
           )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace010;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace010;

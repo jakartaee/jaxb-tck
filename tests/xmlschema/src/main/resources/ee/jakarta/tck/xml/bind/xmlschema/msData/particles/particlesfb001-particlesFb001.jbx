@@ -19,16 +19,16 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesfb001.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesfb001.Doc"> 
   <void property="c1"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <string>http://xsdtesting</string> 
     <string>x:c1</string> 
     <string></string> 
    </object> 
   </void> 
   <void property="g2"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <string>http://xsdtesting</string> 
     <string>x:g2</string> 
     <string></string> 

@@ -19,17 +19,17 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root"> 
   <void property="person"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root$Person"> 
      <void property="value"> 
       <string>William Smith</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root$Person"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00204m.idconstrdefs00204m.Root$Person"> 
      <void property="parent"> 
       <string>William Smith</string> 
      </void> 

@@ -24,14 +24,14 @@
    <string>schemaBindings/nameXmlTransform</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf"> 
    <void property="child"> 
-    <object class="javasoft.sqe.tests.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf$Child"/> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.namexmltransform.namexmltransform00101m1.TypePrefRootKindTypeSuf$Child"/> 
    </void> 
    <void property="child2"> 
-    <object class="javasoft.sqe.tests.namexmltransform.namexmltransform00101m1.Child2"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.namexmltransform.namexmltransform00101m1.Child2"> 
      <void property="child3"> 
       <string>child3</string> 
      </void> 

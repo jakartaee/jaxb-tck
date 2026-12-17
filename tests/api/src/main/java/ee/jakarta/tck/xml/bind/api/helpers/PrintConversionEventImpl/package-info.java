@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for PrintConversionEventImpl tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.PrintConversionEventImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.PrintConversionEventImpl;

@@ -18,4 +18,4 @@
 /**
  * Test Description and Specification for NotIdentifiableEventImpl tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.NotIdentifiableEventImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.NotIdentifiableEventImpl;

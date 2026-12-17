@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_property.name;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_property.name;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization of local elements's name property. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class typeDef00402m_Bind2Test extends XjcTestSupport {
 
     public typeDef00402m_Bind2Test() {
-        super("javasoft.sqe.tests.name.typedef00402m_bind2", "typeDef00402m_Bind2.bind.xsd", "typeDef00402m_Bind2.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind2", "typeDef00402m_Bind2.bind.xsd", "typeDef00402m_Bind2.bind.xsd");
     }
 
     /**

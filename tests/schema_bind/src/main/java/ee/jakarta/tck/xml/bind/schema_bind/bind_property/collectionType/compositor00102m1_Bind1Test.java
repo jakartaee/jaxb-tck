@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_property.collectionType;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_property.collectionType;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization of Model Group choice's name property. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class compositor00102m1_Bind1Test extends XjcTestSupport {
 
     public compositor00102m1_Bind1Test() {
-        super("javasoft.sqe.tests.collectiontype.compositor00102m1_bind1", "compositor00102m1_Bind1.bind.xsd", "compositor00102m1_Bind1.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.collectiontype.compositor00102m1_bind1", "compositor00102m1_Bind1.bind.xsd", "compositor00102m1_Bind1.bind.xsd");
     }
 
     /**

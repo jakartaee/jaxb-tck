@@ -24,9 +24,9 @@
    <string>NISTSchema-NCName-enumeration-3-NS</string> 
    <string>NISTSchema-NCName-enumeration-3</string> 
   </object> 
-  <class>javasoft.sqe.tests.ncname.enumeration.enumeration_3.NISTSchemaNCNameEnumeration3Type</class> 
+  <class>ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_3.NISTSchemaNCNameEnumeration3Type</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.ncname.enumeration.enumeration_3.NISTSchemaNCNameEnumeration3Type" method="valueOf"> 
+  <object class="ee.jakarta.tck.xml.bind.schema2java.ncname.enumeration.enumeration_3.NISTSchemaNCNameEnumeration3Type" method="valueOf"> 
    <string>LEADER</string> 
   </object> 
  </object> 

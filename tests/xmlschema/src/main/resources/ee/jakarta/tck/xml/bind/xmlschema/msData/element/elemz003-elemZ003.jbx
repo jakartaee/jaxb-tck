@@ -24,9 +24,9 @@
    <string>http://www.microsoft.com/schema/1</string> 
    <string>container</string> 
   </object> 
-  <class>javasoft.sqe.tests.element.elemz003.CONTAINER</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.CONTAINER</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.element.elemz003.CONTAINER"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.CONTAINER"> 
    <void property="a"> 
     <void method="add"> 
      <object class="jakarta.xml.bind.JAXBElement">
@@ -34,9 +34,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>a</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.ATYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.ATYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.ATYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.ATYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -45,9 +45,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>b</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.BTYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.BTYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.BTYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.BTYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -56,9 +56,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>c</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.CTYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.CTYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.CTYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.CTYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -67,9 +67,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>d</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.DTYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.DTYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.DTYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.DTYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -78,9 +78,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>e</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.ETYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.ETYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.ETYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.ETYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -89,9 +89,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>f</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.FTYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.FTYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.FTYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.FTYPE"/> 
      </object> 
     </void> 
     <void method="add"> 
@@ -100,9 +100,9 @@
        <string>http://www.microsoft.com/schema/1</string> 
        <string>g</string> 
       </object> 
-      <class>javasoft.sqe.tests.element.elemz003.FTYPE</class> 
+      <class>ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.FTYPE</class> 
       <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-      <object class="javasoft.sqe.tests.element.elemz003.FTYPE"/> 
+      <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemz003.FTYPE"/> 
      </object> 
     </void> 
    </void> 

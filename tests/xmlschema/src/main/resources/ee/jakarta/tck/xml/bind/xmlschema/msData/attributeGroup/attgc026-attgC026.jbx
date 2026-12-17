@@ -24,11 +24,11 @@
    <string></string> 
    <string>doc</string> 
   </object> 
-  <class>javasoft.sqe.tests.attributegroup.attgc026.DocElem</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgc026.DocElem</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.attributegroup.attgc026.DocElem"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgc026.DocElem"> 
    <void property="test"> 
-    <object class="javasoft.sqe.tests.attributegroup.attgc026.TestElem"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.attributegroup.attgc026.TestElem"/> 
    </void> 
   </object> 
  </object> 

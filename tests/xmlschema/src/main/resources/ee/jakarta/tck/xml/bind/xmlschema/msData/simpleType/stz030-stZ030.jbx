@@ -24,9 +24,9 @@
    <string></string> 
    <string>Root</string> 
   </object> 
-  <class>javasoft.sqe.tests.simpletype.stz030.Ct</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.simpletype.stz030.Ct</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.simpletype.stz030.Ct"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.simpletype.stz030.Ct"> 
    <void property="e1"> 
     <int>3</int> 
    </void> 

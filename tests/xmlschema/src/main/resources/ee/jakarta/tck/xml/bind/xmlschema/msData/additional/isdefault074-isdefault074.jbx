@@ -24,11 +24,11 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.additional.isdefault074.Ct</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault074.Ct</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.additional.isdefault074.Ct"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault074.Ct"> 
    <void property="a"> 
-    <object class="javasoft.sqe.tests.additional.isdefault074.Ct$A"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.isdefault074.Ct$A"/> 
    </void> 
   </object> 
  </object> 

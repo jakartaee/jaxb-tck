@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.base64binary.minlength.minlength_2;
+package ee.jakarta.tck.xml.bind.schema2java.base64binary.minlength.minlength_2;
 
 import jakarta.xml.bind.*;
 
@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * minLength2 Validate Tree Content tests
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class minLength2_ValidateCTTest extends GeneratedCodeTestSupport {
 
     public minLength2_ValidateCTTest() {
-        super("javasoft.sqe.tests.base64binary.minlength.minlength_2", "minLength-2.xsd", "minLength-2.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.base64binary.minlength.minlength_2", "minLength-2.xsd", "minLength-2.xsd");
     }
 
     final String[] validValues = {

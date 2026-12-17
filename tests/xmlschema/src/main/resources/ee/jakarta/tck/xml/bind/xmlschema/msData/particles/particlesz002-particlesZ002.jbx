@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesz002.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz002.Doc"> 
   <void property="elem1"> 
-   <object class="javasoft.sqe.tests.particles.particlesz002.Derived1"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz002.Derived1"/> 
   </void> 
   <void property="elem2"> 
-   <object class="javasoft.sqe.tests.particles.particlesz002.Derived2"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz002.Derived2"> 
     <void property="otherAttributes"> 
      <void method="put"> 
       <object class="javax.xml.namespace.QName"> 
@@ -37,7 +37,7 @@
    </object> 
   </void> 
   <void property="elem3"> 
-   <object class="javasoft.sqe.tests.particles.particlesz002.Derived3"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesz002.Derived3"> 
     <void property="foo"> 
      <string>123</string> 
     </void> 

@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype._75039.BagOfHeads"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype._75039.BagOfHeads"> 
   <void property="substHead"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,9 +27,9 @@
       <string></string> 
       <string>complex1</string> 
      </object> 
-     <class>javasoft.sqe.tests.complextype._75039.COMPLEX1</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype._75039.COMPLEX1</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.complextype._75039.COMPLEX1"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype._75039.COMPLEX1"/> 
     </object> 
    </void> 
    <void method="add"> 
@@ -38,9 +38,9 @@
       <string></string> 
       <string>complex2</string> 
      </object> 
-     <class>javasoft.sqe.tests.complextype._75039.COMPLEX2</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype._75039.COMPLEX2</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.complextype._75039.COMPLEX2"/> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype._75039.COMPLEX2"/> 
     </object> 
    </void> 
   </void> 

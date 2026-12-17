@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlTransient;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlTransient;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlTransient
@@ -35,13 +35,13 @@ public class XmlTransient002Test extends J2XTestSupport {
 
     public XmlTransient002Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlTransient002.XmlTransient002c",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlTransient002.Class002c",
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlTransient002.XmlTransient002d"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlTransient002.XmlTransient002c",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlTransient002.Class002c",
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlTransient002.XmlTransient002d"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlTransient002/package-info.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlTransient002/XmlTransient002c.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlTransient002/XmlTransient002d.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlTransient002/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlTransient002/XmlTransient002c.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlTransient002/XmlTransient002d.java"
             });
     }
 

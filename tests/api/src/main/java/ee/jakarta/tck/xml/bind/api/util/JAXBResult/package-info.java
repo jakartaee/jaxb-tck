@@ -17,4 +17,4 @@
 /**
  * JAXBResult tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBResult;
+package ee.jakarta.tck.xml.bind.api.util.JAXBResult;

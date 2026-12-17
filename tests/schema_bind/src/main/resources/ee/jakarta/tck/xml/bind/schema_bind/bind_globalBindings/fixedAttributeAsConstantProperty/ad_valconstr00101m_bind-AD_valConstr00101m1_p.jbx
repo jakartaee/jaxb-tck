@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.fixedattributeasconstantproperty.ad_valconstr00101m_bind.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.fixedattributeasconstantproperty.ad_valconstr00101m_bind.Root"> 
   <void property="elementWithAttr"> 
-   <object class="javasoft.sqe.tests.fixedattributeasconstantproperty.ad_valconstr00101m_bind.ElementWithAttr"/> 
+   <object class="ee.jakarta.tck.xml.bind.schema_bind.fixedattributeasconstantproperty.ad_valconstr00101m_bind.ElementWithAttr"/> 
   </void> 
  </object> 
 </java> 

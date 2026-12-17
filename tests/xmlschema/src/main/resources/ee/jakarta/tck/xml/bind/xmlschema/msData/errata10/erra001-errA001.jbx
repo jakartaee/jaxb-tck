@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.errata10.erra001.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root"> 
   <void property="testByteOrTestUnsignedByteOrTestInteger"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,7 +28,7 @@
       <string>testByte</string> 
      </object> 
      <class>java.lang.Byte</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <byte>-100</byte> 
     </object> 
    </void> 
@@ -39,7 +39,7 @@
       <string>testUnsignedByte</string> 
      </object> 
      <class>java.lang.Short</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <short>100</short> 
     </object> 
    </void> 
@@ -50,7 +50,7 @@
       <string>testInteger</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>-32000</string> 
      </object> 
@@ -63,7 +63,7 @@
       <string>testPositiveInteger</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>50000</string> 
      </object> 
@@ -76,7 +76,7 @@
       <string>testNegativeInteger</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>-50000</string> 
      </object> 
@@ -89,7 +89,7 @@
       <string>testNonNegativeInteger</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>50000</string> 
      </object> 
@@ -102,7 +102,7 @@
       <string>testNonPositiveInteger</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>-50000</string> 
      </object> 
@@ -115,7 +115,7 @@
       <string>testInt</string> 
      </object> 
      <class>java.lang.Integer</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <int>-32000</int> 
     </object> 
    </void> 
@@ -126,7 +126,7 @@
       <string>testUnsignedInt</string> 
      </object> 
      <class>java.lang.Long</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <long>50000</long> 
     </object> 
    </void> 
@@ -137,7 +137,7 @@
       <string>testLong</string> 
      </object> 
      <class>java.lang.Long</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <long>-123456789012345</long> 
     </object> 
    </void> 
@@ -148,7 +148,7 @@
       <string>testUnsignedLong</string> 
      </object> 
      <class>java.math.BigInteger</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigInteger"> 
       <string>12345789012345</string> 
      </object> 
@@ -161,7 +161,7 @@
       <string>testShort</string> 
      </object> 
      <class>java.lang.Short</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <short>-12345</short> 
     </object> 
    </void> 
@@ -172,7 +172,7 @@
       <string>testUnsignedShort</string> 
      </object> 
      <class>java.lang.Integer</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <int>12345</int> 
     </object> 
    </void> 
@@ -183,7 +183,7 @@
       <string>testDecimal</string> 
      </object> 
      <class>java.math.BigDecimal</class> 
-     <class>javasoft.sqe.tests.errata10.erra001.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.errata10.erra001.Root</class> 
      <object class="java.math.BigDecimal"> 
       <string>123456789.12345</string> 
      </object> 

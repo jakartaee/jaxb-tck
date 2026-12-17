@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.name;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.name;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElement
@@ -36,9 +36,9 @@ public class Name011Test extends J2XTestSupport {
 
     public Name011Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.name.Name011.Name011s"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.name.Name011.Name011s"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/name/Name011/Name011s.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/name/Name011/Name011s.java"
             });
     }
 

@@ -17,4 +17,4 @@
 /**
  * Partial default Marshaller implementation tests. (content tree test)
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.helpers.AbstractMarshallerImpl;
+package ee.jakarta.tck.xml.bind.api.helpers.AbstractMarshallerImpl;

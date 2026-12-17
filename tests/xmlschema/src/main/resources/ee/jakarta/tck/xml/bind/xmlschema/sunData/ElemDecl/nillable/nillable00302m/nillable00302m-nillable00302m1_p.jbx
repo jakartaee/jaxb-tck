@@ -24,9 +24,9 @@
    <string>ElemDecl/nillable</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.elemdecl.nillable.nillable00302m.nillable00302m.Root</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.nillable.nillable00302m.nillable00302m.Root</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.elemdecl.nillable.nillable00302m.nillable00302m.Root"/> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.nillable.nillable00302m.nillable00302m.Root"/> 
   <void property="nil"> 
    <boolean>true</boolean> 
   </void> 

@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.wildcard.pscontents.pscontents00302m.pscontents00302m2.A"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcard.pscontents.pscontents00302m.pscontents00302m2.A"> 
   <void property="otherAttributes"> 
    <void method="put"> 
     <object class="javax.xml.namespace.QName"> 

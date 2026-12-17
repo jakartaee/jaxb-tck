@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.particles.particlesfa005.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.particles.particlesfa005.Doc"> 
   <void property="any"> 
    <void method="add"> 
-    <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+    <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
      <string>foo</string> 
      <string>a:elem</string> 
      <string>
@@ -37,7 +37,7 @@
      </object> 
      <class>java.lang.Object</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <string>http://xsdtesting</string> 
       <string>x:foo</string> 
       <string></string> 

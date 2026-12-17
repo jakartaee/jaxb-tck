@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.addb104.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb104.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.additional.addb104.Doc$Elem"/> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.addb104.Doc$Elem"/> 
   </void> 
  </object> 
 </java> 

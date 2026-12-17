@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root"> 
   <void property="accountAndNameAndManager"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,7 +28,7 @@
       <string>Account</string> 
      </object> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>johnsm</string> 
     </object> 
    </void> 
@@ -39,7 +39,7 @@
       <string>Name</string> 
      </object> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>John Smith</string> 
     </object> 
    </void> 
@@ -50,7 +50,7 @@
       <string>Manager</string> 
      </object> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>johnsm</string> 
     </object> 
    </void> 
@@ -58,7 +58,7 @@
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>annabr</string> 
     </object> 
    </void> 
@@ -66,7 +66,7 @@
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName1"/> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>Anna Brown</string> 
     </object> 
    </void> 
@@ -74,7 +74,7 @@
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName2"/> 
      <class>java.lang.String</class> 
-     <class>javasoft.sqe.tests.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.elemdecl.identityconstraintdefs.idconstrdefs00201m.idconstrdefs00201m.Root</class> 
      <string>johnsm</string> 
     </object> 
    </void> 

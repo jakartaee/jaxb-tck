@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.namespace;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlType
@@ -36,10 +36,10 @@ public class NameSpace012Test extends J2XTestSupport {
 
     public NameSpace012Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace012.NameSpace012s"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace012.NameSpace012s"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/namespace/NameSpace012/NameSpace012s.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/namespace/NameSpace012/package-info.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/namespace/NameSpace012/NameSpace012s.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/namespace/NameSpace012/package-info.java"
             });
     }
 

@@ -19,4 +19,4 @@
   namespace="http://a.b.c",
   elementFormDefault = jakarta.xml.bind.annotation.XmlNsForm.QUALIFIED
 )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.form.element.qualified.src;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchema.form.element.qualified.src;

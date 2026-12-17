@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.basetype;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.basetype;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlElement
@@ -36,10 +36,10 @@ public class BaseType001Test extends J2XTestSupport {
 
     public BaseType001Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.basetype.BaseType001c"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.basetype.BaseType001c"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/basetype/package-info.java",
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/classes/XmlType/basetype/BaseType001c.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/basetype/package-info.java",
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/classes/XmlType/basetype/BaseType001c.java"
             });
     }
 

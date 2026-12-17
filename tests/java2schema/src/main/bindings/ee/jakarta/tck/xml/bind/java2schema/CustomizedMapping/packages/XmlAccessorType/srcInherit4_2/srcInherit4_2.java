@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit4_2;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit4_2;
 
 import jakarta.xml.bind.annotation.*;
 
@@ -32,7 +32,7 @@ import jakarta.xml.bind.annotation.*;
 @XmlAccessorType (XmlAccessType.FIELD)
 @XmlRootElement (name="root")
 @XmlType (propOrder={"fldPublic", "fldDefault", "fldProtected", "fldPrivate"})
-public class srcInherit4_2 extends javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit4_1.srcInherit4_1 {
+public class srcInherit4_2 extends ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType.srcInherit4_1.srcInherit4_1 {
   public int fldPublic;
   int fldDefault;
   int fldProtected;

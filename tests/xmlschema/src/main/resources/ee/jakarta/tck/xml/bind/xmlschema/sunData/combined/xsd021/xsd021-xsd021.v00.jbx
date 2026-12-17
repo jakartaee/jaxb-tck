@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root"> 
   <void property="skipAnyOrLaxAnyOrStrictAny"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipAny"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipAny"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -49,10 +49,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipAny"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipAny"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$LaxAny"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$LaxAny"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -86,10 +86,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$LaxAny"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$LaxAny"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$StrictAny"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$StrictAny"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -116,10 +116,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$StrictAny"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$StrictAny"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipOther"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipOther"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -153,10 +153,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipOther"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipOther"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$LaxLocal"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$LaxLocal"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -169,10 +169,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$LaxLocal"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$LaxLocal"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$StrictTarget"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$StrictTarget"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -199,10 +199,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$StrictTarget"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$StrictTarget"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipBar"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipBar"> 
      <void property="otherAttributes"> 
       <void method="put"> 
        <object class="javax.xml.namespace.QName"> 
@@ -222,7 +222,7 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd021.xsd021.Root$SkipBar"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd021.xsd021.Root$SkipBar"/> 
    </void> 
   </void> 
  </object> 

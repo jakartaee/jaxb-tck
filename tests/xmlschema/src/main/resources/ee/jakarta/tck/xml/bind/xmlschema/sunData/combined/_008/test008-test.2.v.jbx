@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined._008.test.Extension"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined._008.test.Extension"> 
   <void property="otherAttributes"> 
    <void method="put"> 
     <object class="javax.xml.namespace.QName"> 

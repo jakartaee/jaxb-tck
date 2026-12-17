@@ -24,9 +24,9 @@
    <string></string> 
    <string>test</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.facets.float_.float_minexclusive005.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.float_.float_minexclusive005.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.facets.float_.float_minexclusive005.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.float_.float_minexclusive005.FooType"> 
    <void property="foo"> 
     <float>5.55</float> 
    </void> 

@@ -19,9 +19,9 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.wildcards.wildh012.Foo"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.wildcards.wildh012.Foo"> 
   <void property="any"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <string>http://www.w3.org/1999/xhtml</string> 
     <string>bar</string> 
     <string>foo bar</string> 

@@ -14,12 +14,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.nistData.list.float_.Schema_Instance;
+package ee.jakarta.tck.xml.bind.xmlschema.nistData.list.float_.Schema_Instance;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/nistData/list/float/Schema+Instance/jaxb}.
@@ -30,7 +30,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class Float__Schema_InstanceTest extends MultiSchemaTestSupport {
 
     public Float__Schema_InstanceTest() {
-        super("javasoft.sqe.tests.list.float_.schema_instance");
+        super("ee.jakarta.tck.xml.bind.xmlschema.list.float_.schema_instance");
     }
 
     /**

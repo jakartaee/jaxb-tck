@@ -17,4 +17,4 @@
 /**
  * JAXBSource tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.util.JAXBSource;
+package ee.jakarta.tck.xml.bind.api.util.JAXBSource;

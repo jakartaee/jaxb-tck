@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.string.enumeration.enumeration_4_bind2;
+package ee.jakarta.tck.xml.bind.schema2java.string.enumeration.enumeration_4_bind2;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Typesafe enumeration class customization. (invalid schema with bindinfo)
@@ -37,7 +37,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class enumeration4_Bind2Test extends XjcTestSupport {
 
     public enumeration4_Bind2Test() {
-        super("javasoft.sqe.tests.string.enumeration.enumeration_4_bind2", "enumeration-4_Bind2.bind.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.string.enumeration.enumeration_4_bind2", "enumeration-4_Bind2.bind.xsd");
     }
 
     /**

@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.schema_bind.bind_schemaBindings.nameXmlTransform;
+package ee.jakarta.tck.xml.bind.schema_bind.bind_schemaBindings.nameXmlTransform;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
+import ee.jakarta.tck.xml.bind.commons.XjcTestSupport;
 
 /**
  * Customization with schemaBindings. (valid schema with bindinfo)
@@ -35,7 +35,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.XjcTestSupport;
 public class nameXmlTransform00101m2Test extends XjcTestSupport {
 
     public nameXmlTransform00101m2Test() {
-        super("javasoft.sqe.tests.namexmltransform.namexmltransform00101m2", "nameXmlTransform00101m2.xsd", "nameXmlTransform00101m2.xsd");
+        super("ee.jakarta.tck.xml.bind.schema_bind.namexmltransform.namexmltransform00101m2", "nameXmlTransform00101m2.xsd", "nameXmlTransform00101m2.xsd");
     }
 
     /**

@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext;
+package ee.jakarta.tck.xml.bind.api.JAXBContext;
 
 import java.util.Collections;
 import java.io.StringReader;
@@ -65,7 +65,7 @@ public class JAXBContextTest {
     /** Output of the test (was the JavaTest "ref" writer). */
     private final PrintWriter ref = new PrintWriter(System.out, true);
 
-    public static final String testPackage = "javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext";
+    public static final String testPackage = "ee.jakarta.tck.xml.bind.api.JAXBContext";
 
     /**
      * class loader that logs loading
@@ -96,7 +96,7 @@ public class JAXBContextTest {
         }
     }
 
-    javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType
+    ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType
         createPurchaseOrder_packageWithJAXBIndex(){
 
         DatatypeFactory datatypeFactory;
@@ -106,8 +106,8 @@ public class JAXBContextTest {
             throw new Error("Invalid datatype factory configuration",e);
         }
 
-        javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Address address =
-            new javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Address();
+        ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Address address =
+            new ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Address();
         address.setName("Alice Smith");
         address.setStreet("123 Maple Street");
         address.setCity("Mill Valley");
@@ -115,19 +115,19 @@ public class JAXBContextTest {
         address.setCountry("USA");
         address.setZip(new BigDecimal(123456));
 
-        javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Items.Item item = new javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Items.Item();
+        ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Items.Item item = new ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Items.Item();
         item.setProductName("Lawnmower");
         item.setQuantity(1);
         item.setComment("Confirm this is electric");
         item.setPartNum("872-AA");
         item.setUSPrice(148.95f);
 
-        javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Items items =
-            new javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.Items();
+        ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Items items =
+            new ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.Items();
         items.getItem().add(item);
 
-        javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType po =
-            new javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType();
+        ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType po =
+            new ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType();
 
         po.setComment("Hurry, my lawn is going wild");
         po.setOrderDate(datatypeFactory.newXMLGregorianCalendar(new GregorianCalendar()));
@@ -230,7 +230,7 @@ public class JAXBContextTest {
         JAXBContext jaxbContext;
         try {
             jaxbContext = JAXBContext.newInstance(
-                    javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class
+                    ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class
                 );
         } catch (JAXBException e) {
             throw new AssertionFailedError("Failed to create jaxb context using PurchaseOrderType.class"+e, e);
@@ -254,7 +254,7 @@ public class JAXBContextTest {
         try {
             try {
                 JAXBContext jaxbContext = JAXBContext.newInstance(
-                        javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class, null );
+                        ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class, null );
                 throw new AssertionFailedError("Expected IllegalArgumentException wasn't thrown");
             } catch( IllegalArgumentException x ){ /* expected */ }
         } catch (JAXBException e) {
@@ -281,7 +281,7 @@ public class JAXBContextTest {
         try {
             Map<String, ?> props = new HashMap<String, Object>();
             jaxbContext = JAXBContext.newInstance(
-                    new Class[] {javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class},
+                    new Class[] {ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class},
                     props );
         } catch (JAXBException e) {
             throw new AssertionFailedError("Failed to create jaxb context using PurchaseOrderType.class"+e, e);
@@ -308,13 +308,13 @@ public class JAXBContextTest {
             Map<String, ?> props = new HashMap<String, Object>();
             try {
                 JAXBContext.newInstance(
-                        new Class[] {javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class, null},
+                        new Class[] {ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class, null},
                         props );
                 throw new AssertionFailedError("Expected IllegalArgumentException wasn't thrown ({class, null}, map)");
             } catch( IllegalArgumentException x ){ /* expected */ }
             try {
                 JAXBContext.newInstance(
-                        new Class[] {javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class},
+                        new Class[] {ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index.PurchaseOrderType.class},
                         null );
             } catch( IllegalArgumentException x ){ 
                 /* unexpected */
@@ -352,7 +352,7 @@ public class JAXBContextTest {
         JAXBContext jaxbContext;
         try {
             jaxbContext = JAXBContext.newInstance(
-                    javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.colliding_type_names.PurchaseOrderType.class
+                    ee.jakarta.tck.xml.bind.api.JAXBContext.colliding_type_names.PurchaseOrderType.class
                 );
         } catch (JAXBException e) {
             ref.println("JAXBException is thrown - ok");
@@ -447,7 +447,7 @@ public class JAXBContextTest {
         JAXBContext jaxbContext;
         try {
             jaxbContext = JAXBContext.newInstance(
-                    "javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_with_jaxb_index"
+                    "ee.jakarta.tck.xml.bind.api.JAXBContext.package_with_jaxb_index"
                     );
         } catch (JAXBException e) {
             throw new AssertionFailedError("Cannot create jaxb context - package contains a valid jaxb.index file.", e);
@@ -472,7 +472,7 @@ public class JAXBContextTest {
         JAXBContext jaxbContext;
         try {
             jaxbContext = JAXBContext.newInstance(
-                    "javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_without_jaxb_index"
+                    "ee.jakarta.tck.xml.bind.api.JAXBContext.package_without_jaxb_index"
                     );
         } catch (JAXBException e) {
             ref.println("JAXBException is thrown - ok");
@@ -530,7 +530,7 @@ public class JAXBContextTest {
         JAXBContext jaxbContext;
         try {
             jaxbContext = JAXBContext.newInstance(
-                    javasoft.sqe.tests.api.jakarta.xml.bind.JAXBContext.package_without_jaxb_index.PurchaseOrderType.class
+                    ee.jakarta.tck.xml.bind.api.JAXBContext.package_without_jaxb_index.PurchaseOrderType.class
                 );
         } catch (JAXBException e) {
             throw new AssertionFailedError("Failed to create jaxb context using PurchaseOrderType.class"+e, e);

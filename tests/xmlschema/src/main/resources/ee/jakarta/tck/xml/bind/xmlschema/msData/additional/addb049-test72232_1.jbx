@@ -19,16 +19,16 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.additional.test72232_1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.Root"> 
   <void property="a"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test72232_1.A"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A"/> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test72232_1.A"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A"> 
      <void property="part"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>1</string> 
@@ -40,7 +40,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>2</string> 
@@ -55,10 +55,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test72232_1.A"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A"> 
      <void property="part"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>1</string> 
@@ -70,7 +70,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>2</string> 
@@ -85,10 +85,10 @@
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test72232_1.A"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A"> 
      <void property="part"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>1</string> 
@@ -100,7 +100,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>2</string> 
@@ -112,7 +112,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.A$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.A$Part"> 
         <void property="refNumber"> 
          <object class="java.math.BigInteger"> 
           <string>3</string> 
@@ -129,10 +129,10 @@
   </void> 
   <void property="b"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.additional.test72232_1.B"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.B"> 
      <void property="part"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.B$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.B$Part"> 
         <void property="keyNumber"> 
          <object class="java.math.BigInteger"> 
           <string>1</string> 
@@ -144,7 +144,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.B$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.B$Part"> 
         <void property="keyNumber"> 
          <object class="java.math.BigInteger"> 
           <string>2</string> 
@@ -156,7 +156,7 @@
        </object> 
       </void> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.additional.test72232_1.B$Part"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.additional.test72232_1.B$Part"> 
         <void property="keyNumber"> 
          <object class="java.math.BigInteger"> 
           <string>3</string> 

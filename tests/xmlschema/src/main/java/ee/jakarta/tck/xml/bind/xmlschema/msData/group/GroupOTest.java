@@ -14,12 +14,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.msData.group;
+package ee.jakarta.tck.xml.bind.xmlschema.msData.group;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/msData/group/jaxb}.
@@ -29,7 +29,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class GroupOTest extends MultiSchemaTestSupport {
 
     public GroupOTest() {
-        super("javasoft.sqe.tests.group");
+        super("ee.jakarta.tck.xml.bind.xmlschema.group");
     }
 
     /**

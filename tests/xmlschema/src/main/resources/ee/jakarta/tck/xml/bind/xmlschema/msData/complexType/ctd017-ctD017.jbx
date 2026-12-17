@@ -24,9 +24,9 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.complextype.ctd017.FooType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctd017.FooType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.complextype.ctd017.FooType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctd017.FooType"> 
    <void property="value"> 
     <object class="java.math.BigDecimal"> 
      <string>4</string> 

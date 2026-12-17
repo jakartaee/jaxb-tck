@@ -19,10 +19,10 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.modelgroups.mgd013.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgd013.Root"> 
   <void property="elt1"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.modelgroups.mgd013.Elt1"/> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgd013.Elt1"/> 
    </void> 
   </void> 
  </object> 

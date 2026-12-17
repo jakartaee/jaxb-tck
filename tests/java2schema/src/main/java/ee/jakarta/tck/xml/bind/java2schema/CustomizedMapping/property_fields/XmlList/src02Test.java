@@ -15,12 +15,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlList;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlList;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.J2XTestSupport;
+import ee.jakarta.tck.xml.bind.commons.J2XTestSupport;
 
 /**
  * XmlValue
@@ -38,9 +38,9 @@ public class src02Test extends J2XTestSupport {
 
     public src02Test() {
         super(new String[] {
-                "javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlList.src02.src"
+                "ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlList.src02.src"
             }, new String[] {
-                "javasoft/sqe/tests/java2schema/CustomizedMapping/property_fields/XmlList/src02/src02.java"
+                "ee/jakarta/tck/xml/bind/java2schema/CustomizedMapping/property_fields/XmlList/src02/src02.java"
             });
     }
 

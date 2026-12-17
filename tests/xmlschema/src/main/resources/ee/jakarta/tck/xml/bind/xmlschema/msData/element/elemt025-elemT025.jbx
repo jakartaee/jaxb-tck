@@ -19,12 +19,12 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elemt025.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt025.Root"> 
   <void property="test2"> 
-   <object class="javasoft.sqe.tests.element.elemt025.ECA"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt025.ECA"> 
     <void property="x"> 
      <void method="add"> 
-      <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+      <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
        <null/> 
        <string>x</string> 
        <string></string> 
@@ -32,14 +32,14 @@
      </void> 
     </void> 
     <void property="y"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>y</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="z"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>z</string> 
       <string></string> 

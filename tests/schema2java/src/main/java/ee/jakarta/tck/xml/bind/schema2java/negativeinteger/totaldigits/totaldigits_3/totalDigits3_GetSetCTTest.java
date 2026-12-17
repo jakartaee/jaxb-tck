@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.negativeinteger.totaldigits.totaldigits_3;
+package ee.jakarta.tck.xml.bind.schema2java.negativeinteger.totaldigits.totaldigits_3;
 
 import jakarta.xml.bind.*;
 import java.math.BigInteger;
@@ -24,7 +24,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.opentest4j.AssertionFailedError;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
+import ee.jakarta.tck.xml.bind.commons.GeneratedCodeTestSupport;
 
 /**
  * totalDigits3 GetSet Tree Content tests
@@ -40,7 +40,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.GeneratedCodeTestSupport;
 public class totalDigits3_GetSetCTTest extends GeneratedCodeTestSupport {
 
     public totalDigits3_GetSetCTTest() {
-        super("javasoft.sqe.tests.negativeinteger.totaldigits.totaldigits_3", "totalDigits-3.xsd", "totalDigits-3.xsd");
+        super("ee.jakarta.tck.xml.bind.schema2java.negativeinteger.totaldigits.totaldigits_3", "totalDigits-3.xsd", "totalDigits-3.xsd");
     }
 
     /**

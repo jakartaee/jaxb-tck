@@ -24,12 +24,12 @@
    <string>urn:products</string> 
    <string>products</string> 
   </object> 
-  <class>javasoft.sqe.tests.datatypes.id_test64335.ProductList</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.ProductList</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.datatypes.id_test64335.ProductList"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.ProductList"> 
    <void property="bookOrDvdOrClothing"> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.datatypes.id_test64335.Apparel"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.Apparel"> 
       <void property="description"> 
        <string>Nice pink crew-neck t-shirt.</string> 
       </void> 
@@ -50,7 +50,7 @@
      </object> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.datatypes.id_test64335.CD"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.CD"> 
       <void property="artist"> 
        <string>Gambardella, Matthew</string> 
       </void> 
@@ -70,7 +70,7 @@
        </object> 
       </void> 
       <void property="releaseDate"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
         <string>2000-10-01</string> 
        </object> 
       </void> 
@@ -80,7 +80,7 @@
      </object> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.datatypes.id_test64335.Book"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.Book"> 
       <void property="author"> 
        <string>Gambardella, Matthew</string> 
       </void> 
@@ -100,7 +100,7 @@
        </object> 
       </void> 
       <void property="publishDate"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
         <string>2000-10-01</string> 
        </object> 
       </void> 
@@ -110,7 +110,7 @@
      </object> 
     </void> 
     <void method="add"> 
-     <object class="javasoft.sqe.tests.datatypes.id_test64335.DVD"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.datatypes.id_test64335.DVD"> 
       <void property="category"> 
        <string>Foreign</string> 
       </void> 
@@ -129,7 +129,7 @@
        </object> 
       </void> 
       <void property="releaseDate"> 
-       <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createXMLGregorianCalendar"> 
+       <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createXMLGregorianCalendar"> 
         <string>2000-10-01</string> 
        </object> 
       </void> 

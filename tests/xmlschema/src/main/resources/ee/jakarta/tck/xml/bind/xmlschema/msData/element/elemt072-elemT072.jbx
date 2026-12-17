@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elemt072.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elemt072.Root"> 
   <void property="test"> 
    <void method="add"> 
     <string>3</string> 

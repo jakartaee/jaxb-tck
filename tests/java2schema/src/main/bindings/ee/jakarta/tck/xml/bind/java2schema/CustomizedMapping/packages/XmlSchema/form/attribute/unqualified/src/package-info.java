@@ -19,4 +19,4 @@
   namespace="http://a.b.c",
   attributeFormDefault = jakarta.xml.bind.annotation.XmlNsForm.UNQUALIFIED
 )
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchema.form.attribute.unqualified.src;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchema.form.attribute.unqualified.src;

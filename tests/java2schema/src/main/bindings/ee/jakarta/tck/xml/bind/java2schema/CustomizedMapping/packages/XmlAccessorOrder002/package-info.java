@@ -16,4 +16,4 @@
  */
 
 @jakarta.xml.bind.annotation.XmlAccessorOrder (jakarta.xml.bind.annotation.XmlAccessOrder.ALPHABETICAL)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlAccessorOrder002;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorOrder002;

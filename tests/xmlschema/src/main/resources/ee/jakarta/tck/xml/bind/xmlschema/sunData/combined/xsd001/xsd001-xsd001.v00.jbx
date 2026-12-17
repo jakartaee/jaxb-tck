@@ -19,31 +19,31 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.combined.xsd001.xsd001.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd001.xsd001.Root"> 
   <void property="child"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd001.xsd001.Root$Child"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd001.xsd001.Root$Child"> 
      <void property="value"> 
       <string>   </string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd001.xsd001.Root$Child"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd001.xsd001.Root$Child"> 
      <void property="value"> 
       <string>atleast3</string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd001.xsd001.Root$Child"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd001.xsd001.Root$Child"> 
      <void property="value"> 
       <string>10atmost  </string> 
      </void> 
     </object> 
    </void> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.combined.xsd001.xsd001.Root$Child"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd001.xsd001.Root$Child"> 
      <void property="attr"> 
       <string>12345</string> 
      </void> 

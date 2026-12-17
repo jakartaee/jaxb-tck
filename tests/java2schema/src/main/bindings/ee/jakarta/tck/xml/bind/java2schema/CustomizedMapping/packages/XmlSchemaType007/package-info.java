@@ -26,4 +26,4 @@
 )		
 @jakarta.xml.bind.annotation.XmlAccessorOrder(jakarta.xml.bind.annotation.XmlAccessOrder.ALPHABETICAL)
 @jakarta.xml.bind.annotation.XmlAccessorType(jakarta.xml.bind.annotation.XmlAccessType.PUBLIC_MEMBER)
-package javasoft.sqe.tests.java2schema.CustomizedMapping.packages.XmlSchemaType007;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType007;

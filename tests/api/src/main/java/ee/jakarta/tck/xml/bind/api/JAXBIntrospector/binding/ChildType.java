@@ -15,9 +15,9 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding;
+package ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector.binding.ChildType;
+import ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding.ChildType;
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlElement;

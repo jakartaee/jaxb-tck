@@ -24,8 +24,8 @@
    <string></string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.modelgroups.mgb002.Bar</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgb002.Bar</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.modelgroups.mgb002.Bar"/> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.modelgroups.mgb002.Bar"/> 
  </object> 
 </java> 

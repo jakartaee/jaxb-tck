@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests._package.package00101m1.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind._package.package00101m1.Root"> 
   <void property="attr1"> 
    <string>value1</string> 
   </void> 

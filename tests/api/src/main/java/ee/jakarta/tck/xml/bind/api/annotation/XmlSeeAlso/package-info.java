@@ -17,4 +17,4 @@
 /**
  * @XmlSeeAlso implementation tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.annotation.XmlSeeAlso;
+package ee.jakarta.tck.xml.bind.api.annotation.XmlSeeAlso;

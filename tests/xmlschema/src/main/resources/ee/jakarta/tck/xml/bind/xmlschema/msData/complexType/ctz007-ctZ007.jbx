@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype.ctz007_b.Customers"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz007_b.Customers"> 
   <void property="customer"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -27,9 +27,9 @@
       <string>urn:xmlns:25hoursaday-com:address</string> 
       <string>MyCustomer</string> 
      </object> 
-     <class>javasoft.sqe.tests.complextype.ctz007_b.MyCustomerType</class> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz007_b.MyCustomerType</class> 
      <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-     <object class="javasoft.sqe.tests.complextype.ctz007_b.MyCustomerType"> 
+     <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz007_b.MyCustomerType"> 
       <void property="address"> 
        <string>2001</string> 
       </void> 

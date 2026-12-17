@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.complextype.ctz008.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz008.Root"> 
   <void property="AAndB"> 
    <void method="add"> 
     <object class="jakarta.xml.bind.JAXBElement">
@@ -28,8 +28,8 @@
       <string>a</string> 
      </object> 
      <class>java.lang.Object</class> 
-     <class>javasoft.sqe.tests.complextype.ctz008.Root</class> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz008.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a</string> 
       <string></string> 
@@ -40,8 +40,8 @@
     <object class="jakarta.xml.bind.JAXBElement">
      <object idref="QName0"/> 
      <class>java.lang.Object</class> 
-     <class>javasoft.sqe.tests.complextype.ctz008.Root</class> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz008.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a</string> 
       <string></string> 
@@ -55,8 +55,8 @@
       <string>b</string> 
      </object> 
      <class>java.lang.Object</class> 
-     <class>javasoft.sqe.tests.complextype.ctz008.Root</class> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <class>ee.jakarta.tck.xml.bind.xmlschema.complextype.ctz008.Root</class> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>b</string> 
       <string></string> 

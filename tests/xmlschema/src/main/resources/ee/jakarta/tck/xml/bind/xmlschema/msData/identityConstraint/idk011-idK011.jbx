@@ -19,13 +19,13 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.identityconstraint.idk011.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk011.Root"> 
   <void property="uid"> 
    <void method="add"> 
-    <object class="javasoft.sqe.tests.identityconstraint.idk011.Uid"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk011.Uid"> 
      <void property="pid"> 
       <void method="add"> 
-       <object class="javasoft.sqe.tests.identityconstraint.idk011.Uid$Pid"> 
+       <object class="ee.jakarta.tck.xml.bind.xmlschema.identityconstraint.idk011.Uid$Pid"> 
         <void property="value"> 
          <string>abc</string> 
         </void> 

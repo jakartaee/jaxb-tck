@@ -19,7 +19,7 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.bind_dom00101m1.USAddress"> 
+ <object class="ee.jakarta.tck.xml.bind.schema_bind.bind_dom00101m1.USAddress"> 
   <void property="city"> 
    <string>New York</string> 
   </void> 
@@ -27,7 +27,7 @@
    <string>NY</string> 
   </void> 
   <void property="street"> 
-   <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+   <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
     <null/> 
     <string>street</string> 
     <string>21st</string> 

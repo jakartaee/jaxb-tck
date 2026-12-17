@@ -19,16 +19,16 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.element.elems008.Root"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elems008.Root"> 
   <void property="frValid"> 
    <object class="jakarta.xml.bind.JAXBElement">
     <object class="javax.xml.namespace.QName"> 
      <string>http://xsdtesting</string> 
      <string>fr1_valid</string> 
     </object> 
-    <class>javasoft.sqe.tests.element.elems008.Cc</class> 
+    <class>ee.jakarta.tck.xml.bind.xmlschema.element.elems008.Cc</class> 
     <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-    <object class="javasoft.sqe.tests.element.elems008.Cc"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.element.elems008.Cc"> 
      <void property="value"> 
       <string>ab</string> 
      </void> 

@@ -15,7 +15,7 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElementWrapper.src11;
 
 import jakarta.xml.bind.annotation.*;
 

@@ -14,12 +14,12 @@
  * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
 
-package javasoft.sqe.tests.xml_schema.msData.datatypes.Facets.string;
+package ee.jakarta.tck.xml.bind.xmlschema.msData.datatypes.Facets.string;
 
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
+import ee.jakarta.tck.xml.bind.commons.MultiSchemaTestSupport;
 
 /**
  * Migrated from the test descriptions in {@code xml_schema/tests/xml_schema/msData/datatypes/Facets/string/jaxb}.
@@ -27,7 +27,7 @@ import javasoft.sqe.tests.api.jakarta.xml.bind.MultiSchemaTestSupport;
 public class StringTest extends MultiSchemaTestSupport {
 
     public StringTest() {
-        super("javasoft.sqe.tests.datatypes.facets.string");
+        super("ee.jakarta.tck.xml.bind.xmlschema.datatypes.facets.string");
     }
 
     /**

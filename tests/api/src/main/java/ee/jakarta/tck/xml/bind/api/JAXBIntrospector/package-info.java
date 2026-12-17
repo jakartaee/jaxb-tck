@@ -17,4 +17,4 @@
 /**
  * jakarta.xml.bind.JAXBIntrospector tests
  */
-package javasoft.sqe.tests.api.jakarta.xml.bind.JAXBIntrospector;
+package ee.jakarta.tck.xml.bind.api.JAXBIntrospector;

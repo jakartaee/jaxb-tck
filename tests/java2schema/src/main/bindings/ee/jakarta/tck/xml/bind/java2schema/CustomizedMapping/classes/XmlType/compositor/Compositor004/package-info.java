@@ -18,7 +18,7 @@
 @XmlAccessorType(PUBLIC_MEMBER)
 @XmlAccessorOrder(jakarta.xml.bind.annotation.XmlAccessOrder.ALPHABETICAL)
 
-package javasoft.sqe.tests.java2schema.CustomizedMapping.classes.XmlType.compositor.Compositor004;
+package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.compositor.Compositor004;
 
 import jakarta.xml.bind.annotation.XmlAccessorOrder;
 import jakarta.xml.bind.annotation.XmlAccessorType;

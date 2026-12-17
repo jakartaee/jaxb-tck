@@ -24,11 +24,11 @@
    <string>http://foo.com</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.combined.xsd024.xsd024.ComplexType</class> 
+  <class>ee.jakarta.tck.xml.bind.xmlschema.combined.xsd024.xsd024.ComplexType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.combined.xsd024.xsd024.ComplexType"> 
+  <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd024.xsd024.ComplexType"> 
    <void property="att"> 
-    <object class="javasoft.sqe.tests.combined.xsd024.xsd024.SimpleType" method="valueOf"> 
+    <object class="ee.jakarta.tck.xml.bind.xmlschema.combined.xsd024.xsd024.SimpleType" method="valueOf"> 
      <string>YES</string> 
     </object> 
    </void> 

@@ -24,14 +24,14 @@
    <string>clazz/typeDef</string> 
    <string>root</string> 
   </object> 
-  <class>javasoft.sqe.tests.name.typedef00402m_bind.ComplexType</class> 
+  <class>ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind.ComplexType</class> 
   <class>jakarta.xml.bind.JAXBElement$GlobalScope</class>
-  <object class="javasoft.sqe.tests.name.typedef00402m_bind.ComplexType"> 
+  <object class="ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind.ComplexType"> 
    <void property="global"> 
     <boolean>true</boolean> 
    </void> 
    <void property="local"> 
-    <object class="javasoft.sqe.tests.name.typedef00402m_bind.ComplexType$TestLocal"> 
+    <object class="ee.jakarta.tck.xml.bind.schema_bind.name.typedef00402m_bind.ComplexType$TestLocal"> 
      <object class="java.math.BigDecimal"> 
       <string>1.1</string> 
      </object> 

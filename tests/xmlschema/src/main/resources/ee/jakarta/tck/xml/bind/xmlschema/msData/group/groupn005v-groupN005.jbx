@@ -19,18 +19,18 @@
 -->
 
 <java version="1.6.0" class="java.beans.XMLDecoder">
- <object class="javasoft.sqe.tests.group.groupn005.Doc"> 
+ <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupn005.Doc"> 
   <void property="elem"> 
-   <object class="javasoft.sqe.tests.group.groupn005.Elem"> 
+   <object class="ee.jakarta.tck.xml.bind.xmlschema.group.groupn005.Elem"> 
     <void property="a1"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a1</string> 
       <string></string> 
      </object> 
     </void> 
     <void property="a2"> 
-     <object class="com.sun.jaxb_tck.lib.persistence.ObjectsWrapper" method="createElementNS"> 
+     <object class="ee.jakarta.tck.xml.bind.commons.ObjectsWrapper" method="createElementNS"> 
       <null/> 
       <string>a2</string> 
       <string></string> 
