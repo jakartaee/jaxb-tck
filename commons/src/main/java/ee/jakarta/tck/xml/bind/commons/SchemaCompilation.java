@@ -36,21 +36,21 @@ import javax.tools.ToolProvider;
  * Compiles the schema of a test, usually one file: the schema compiler (xjc) generates Java sources, and the
  * JDK's compiler compiles them into the same directory.
  */
-class SchemaCompilation implements AutoCloseable {
+public class SchemaCompilation implements AutoCloseable {
 
     /** The command that runs xjc; with the suffix {@code .class}: the class that runs it in this JVM. */
     static final String XJC_PROPERTY = "jakarta.xml.bind.tck.xjc";
 
     /** Directory of the generated sources and classes. */
-    final Path dir;
+    public final Path dir;
     /** Whether the schema compiler reported success. */
-    final boolean generated;
+    public final boolean generated;
     /** Generated Java sources. */
-    final List<Path> sources;
+    public final List<Path> sources;
     /** Whether the generated sources were compiled without errors. */
-    final boolean compiled;
+    public final boolean compiled;
     /** Output of both compilers. */
-    final String output;
+    public final String output;
 
     private final boolean temporary;
     private GeneratedClassLoader loader;
@@ -64,7 +64,7 @@ class SchemaCompilation implements AutoCloseable {
     }
 
     /** Compiles the schemas in an existing, empty directory, which is kept. */
-    SchemaCompilation(List<Path> schemas, String packageName, Path directory) throws IOException, InterruptedException {
+    public SchemaCompilation(List<Path> schemas, String packageName, Path directory) throws IOException, InterruptedException {
         this(schemas, packageName, directory, false);
     }
 
@@ -117,7 +117,8 @@ class SchemaCompilation implements AutoCloseable {
         }
     }
 
-    static void delete(Path directory) throws IOException {
+    /** Deletes the directory with its content. */
+    public static void delete(Path directory) throws IOException {
         try (Stream<Path> files = Files.walk(directory)) {
             files.sorted(Comparator.reverseOrder()).map(Path::toFile).forEach(File::delete);
         }
