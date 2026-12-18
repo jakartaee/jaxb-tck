@@ -2117,11 +2117,6 @@
     ee.jakarta.tck.xml.bind.xmlschema.sunData.SType.ST_facets.ST_facets00501m.ST_facets00501mTest#st_facets00501m2_document
     ee.jakarta.tck.xml.bind.xmlschema.sunData.SType.ST_facets.ST_facets00501m.ST_facets00501mTest#st_facets00501m2_validationCheck
 
-## 82, test_bug
-
-    ee.jakarta.tck.xml.bind.xmlschema.msData.datatypes.Facets.Schemas.SchemasOther_1Test#IDREFS_length006_395
-    ee.jakarta.tck.xml.bind.xmlschema.msData.datatypes.Facets.Schemas.SchemasOther_1Test#NMTOKENS_length006_438
-
 ## R-49, test_bug
 
     ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType.XmlSchemaType010Test
