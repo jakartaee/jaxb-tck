@@ -17,10 +17,7 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType002;
 
-import java.util.Map;
-import java.util.TreeMap;
 import jakarta.xml.bind.annotation.*;
-import jakarta.xml.bind.annotation.adapters.*;
 
 /**
  * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00048 Mapping: XmlAccessorType

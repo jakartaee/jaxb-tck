@@ -18,7 +18,6 @@
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlValue.src07;
 
 import jakarta.xml.bind.annotation.*;
-import java.math.*;
 
 @XmlRootElement (name="root")
 class src extends Bar {

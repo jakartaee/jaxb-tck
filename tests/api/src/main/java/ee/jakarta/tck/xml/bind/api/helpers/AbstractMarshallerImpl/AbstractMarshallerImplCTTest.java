@@ -27,7 +27,6 @@ import jakarta.xml.bind.ValidationEventHandler;
 import java.io.UnsupportedEncodingException;
 import jakarta.xml.bind.PropertyException;
 import org.xml.sax.helpers.DefaultHandler;
-import org.xml.sax.ContentHandler;
 import org.xml.sax.SAXException;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.FactoryConfigurationError;
@@ -39,12 +38,8 @@ import java.io.StringWriter;
 import ee.jakarta.tck.xml.bind.commons.ErrorCollector;
 
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
-
 import ee.jakarta.tck.xml.bind.api.helpers.AbstractMarshallerImpl.binding.*;
 
 /**

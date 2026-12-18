@@ -43,8 +43,8 @@ public class minExclusive5_ValidateCTTest extends GeneratedCodeTestSupport {
 
 
 
-    final Integer[] validValues = {new Integer("-1")};
-    final Integer[] invalidValues = {new Integer("-2"), new Integer("0"), Integer.MIN_VALUE, 
+    final Integer[] validValues = {Integer.valueOf("-1")};
+    final Integer[] invalidValues = {Integer.valueOf("-2"), Integer.valueOf("0"), Integer.MIN_VALUE,
                                         Integer.MAX_VALUE};
 
     JAXBElement<Integer> elemObj;
@@ -114,7 +114,7 @@ public class minExclusive5_ValidateCTTest extends GeneratedCodeTestSupport {
     @Test
     public void Validate003() throws Exception {
 
-            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaNegativeIntegerMinExclusive5(new Integer("-1"));
+            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaNegativeIntegerMinExclusive5(Integer.valueOf("-1"));
 
         testValid();
     }
@@ -130,7 +130,7 @@ public class minExclusive5_ValidateCTTest extends GeneratedCodeTestSupport {
     @Test
     public void Validate004() throws Exception {
 
-            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaNegativeIntegerMinExclusive5(new Integer("-1"));
+            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaNegativeIntegerMinExclusive5(Integer.valueOf("-1"));
 
         testInvalid();
     }

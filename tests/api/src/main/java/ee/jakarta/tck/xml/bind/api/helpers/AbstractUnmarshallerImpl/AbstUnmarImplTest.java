@@ -26,13 +26,10 @@ import jakarta.xml.bind.UnmarshallerHandler;
 import jakarta.xml.bind.UnmarshalException;
 import jakarta.xml.bind.helpers.DefaultValidationEventHandler;
 import org.w3c.dom.Node;
-import java.io.File;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Tests for AbstractUnmarshallerImpl class methods

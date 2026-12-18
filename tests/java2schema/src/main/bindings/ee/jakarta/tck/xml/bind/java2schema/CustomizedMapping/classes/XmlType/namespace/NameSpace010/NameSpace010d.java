@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace010;
 
-import java.math.BigDecimal;          
 import jakarta.xml.bind.annotation.*;
 
 /**

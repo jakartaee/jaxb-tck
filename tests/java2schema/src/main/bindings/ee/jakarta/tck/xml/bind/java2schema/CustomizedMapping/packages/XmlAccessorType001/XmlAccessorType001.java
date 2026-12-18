@@ -18,7 +18,6 @@
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType001;
 
 import jakarta.xml.bind.annotation.*;
-import jakarta.xml.bind.annotation.adapters.*;
 
 /**
  * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00048 Mapping: XmlAccessorType

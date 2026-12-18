@@ -20,8 +20,7 @@ package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.Xm
 
 import jakarta.xml.bind.annotation.XmlRootElement;
 import jakarta.xml.bind.annotation.XmlMimeType;
-import jakarta.xml.bind.annotation.XmlAttribute;
-import java.awt.Image;
+
 import javax.xml.transform.Source;
 
 @XmlRootElement (name="root")

@@ -19,7 +19,6 @@ package CustomizedMapping.classes.XmlType.compositor;
 
 import java.math.BigDecimal;
 import jakarta.xml.bind.annotation.*;
-import static jakarta.xml.bind.annotation.XmlAccessType.PUBLIC_MEMBER;
 
 /**
  * Mapping: Class to Complex Type Definition

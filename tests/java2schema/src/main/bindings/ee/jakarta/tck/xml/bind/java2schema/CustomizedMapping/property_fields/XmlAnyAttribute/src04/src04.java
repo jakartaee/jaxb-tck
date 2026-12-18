@@ -18,7 +18,6 @@
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlAnyAttribute.src04;
 
 import jakarta.xml.bind.annotation.*;
-import java.util.*;
 
 @XmlRootElement (name="root")
 class src {

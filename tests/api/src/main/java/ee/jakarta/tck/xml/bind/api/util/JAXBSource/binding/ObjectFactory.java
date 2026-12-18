@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.api.util.JAXBSource.binding;
 
-import ee.jakarta.tck.xml.bind.api.util.JAXBSource.binding.ObjectFactory;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;

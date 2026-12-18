@@ -19,9 +19,6 @@ package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.co
 
 import jakarta.xml.bind.annotation.*;
 import jakarta.xml.bind.JAXBElement;
-import static jakarta.xml.bind.annotation.XmlAccessType.PUBLIC_MEMBER;
-import java.util.*;
-import java.math.BigInteger;
 
 /**
  * Mapping: Class to Complex Type Definition

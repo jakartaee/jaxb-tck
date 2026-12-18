@@ -43,7 +43,7 @@ public class length2_GetSetCTTest extends GeneratedCodeTestSupport {
         super("ee.jakarta.tck.xml.bind.schema2java.base64binary.length.length_2", "length-2.xsd", "length-2.xsd");
     }
 
-    static strictfp boolean equal(byte [] a, byte [] b) { 
+    static boolean equal(byte[] a, byte[] b) {
         if (a.length != b.length) {
             return false;
         }

@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.Abstract;
 
-import jakarta.xml.bind.annotation.*;
 /**
  * Mapping: Class to Complex Type Definition
  * {abstract} Component

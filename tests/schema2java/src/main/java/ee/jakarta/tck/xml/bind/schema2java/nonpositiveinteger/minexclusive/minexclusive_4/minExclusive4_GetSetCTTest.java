@@ -59,11 +59,11 @@ public class minExclusive4_GetSetCTTest extends GeneratedCodeTestSupport {
             "minExclusive-4-1.xml", "minExclusive-4-2.xml", "minExclusive-4-3.xml",
             "minExclusive-4-4.xml", "minExclusive-4-5.xml"
         };
-        Long[] expectedValues = {new Long("-990226385260806197"), new Long("-766146509779750255"), 
-                                       new Long("-116372577185606329"), new Long("-407345381971923453"), 
-                                       new Long("0")};
-        Long[] anExpectedValues = {new Long("-990226385260806197"), new Long("-76614650"), 
-                                         new Long("0"), new Long("-1"), new Long("-990226385260806197")};
+        Long[] expectedValues = {Long.valueOf("-990226385260806197"), Long.valueOf("-766146509779750255"),
+                Long.valueOf("-116372577185606329"), Long.valueOf("-407345381971923453"),
+                Long.valueOf("0")};
+        Long[] anExpectedValues = {Long.valueOf("-990226385260806197"), Long.valueOf("-76614650"),
+                Long.valueOf("0"), Long.valueOf("-1"), Long.valueOf("-990226385260806197")};
 
         for (int i = 0; i < xmlDocNames.length; ++i){
             JAXBElement<Long> elemObj = (JAXBElement<Long>)unmarshal(xmlDocNames[i]);
@@ -91,11 +91,11 @@ public class minExclusive4_GetSetCTTest extends GeneratedCodeTestSupport {
      */
     @Test
     public void GetSet002() throws Exception {
-        Long[] setValues = {new Long("-990226385260806197"), new Long("-766146509779750255"), 
-                                       new Long("-116372577185606329"), new Long("-407345381971923453"), 
-                                       new Long("0")};
-        Long[] anSetValues = {new Long("-990226385260806197"), new Long("-76614650"), 
-                                         new Long("0"), new Long("-1"), new Long("-990226385260806197")};
+        Long[] setValues = {Long.valueOf("-990226385260806197"), Long.valueOf("-766146509779750255"),
+                Long.valueOf("-116372577185606329"), Long.valueOf("-407345381971923453"),
+                Long.valueOf("0")};
+        Long[] anSetValues = {Long.valueOf("-990226385260806197"), Long.valueOf("-76614650"),
+                Long.valueOf("0"), Long.valueOf("-1"), Long.valueOf("-990226385260806197")};
 
         JAXBElement<Long> elemObj = null;
         for (int i = 0; i < setValues.length; ++i){

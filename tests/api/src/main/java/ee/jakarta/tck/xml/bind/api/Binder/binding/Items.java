@@ -19,7 +19,7 @@ package ee.jakarta.tck.xml.bind.api.Binder.binding;
 
 import java.util.ArrayList;
 import java.util.List;
-import ee.jakarta.tck.xml.bind.api.Binder.binding.Items;
+
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlType;

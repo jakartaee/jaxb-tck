@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.proporder;
 
-import java.math.BigDecimal;
 import jakarta.xml.bind.annotation.*;
 
 /**

@@ -19,7 +19,7 @@ package ee.jakarta.tck.xml.bind.api.Binder;
 
 import java.io.IOException;
 import java.net.URL;
-import ee.jakarta.tck.xml.bind.commons.ErrorCollector;
+
 import jakarta.xml.bind.Binder;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
@@ -37,9 +37,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
-
 import ee.jakarta.tck.xml.bind.api.Binder.binding.*;
 
 /**

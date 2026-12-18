@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.XmlElement.src05;
 
-import java.util.List;
 import jakarta.xml.bind.annotation.*;
 
 @jakarta.xml.bind.annotation.XmlRootElement (name="root")

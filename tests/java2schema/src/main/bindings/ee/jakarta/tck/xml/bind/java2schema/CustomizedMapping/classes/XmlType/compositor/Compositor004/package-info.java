@@ -23,4 +23,3 @@ package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.co
 import jakarta.xml.bind.annotation.XmlAccessorOrder;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import static jakarta.xml.bind.annotation.XmlAccessType.PUBLIC_MEMBER;
-import static jakarta.xml.bind.annotation.XmlAccessOrder.ALPHABETICAL;

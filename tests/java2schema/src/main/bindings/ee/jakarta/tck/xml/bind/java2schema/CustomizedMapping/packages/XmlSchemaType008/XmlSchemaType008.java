@@ -19,7 +19,6 @@ package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchema
 
 import jakarta.xml.bind.annotation.*;
 
-import java.util.*;
 import javax.xml.datatype.XMLGregorianCalendar;
 
 /**

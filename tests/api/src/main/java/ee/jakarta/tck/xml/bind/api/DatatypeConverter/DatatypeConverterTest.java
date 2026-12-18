@@ -19,7 +19,6 @@ package ee.jakarta.tck.xml.bind.api.DatatypeConverter;
 
 import java.math.BigDecimal;
 import java.math.BigInteger;
-import java.net.URL;
 import java.util.Calendar;
 import java.util.Collections;
 import java.util.Iterator;
@@ -41,8 +40,6 @@ import org.opentest4j.AssertionFailedError;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.TestMethodOrder;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Provides DatatypeConverter tests.
