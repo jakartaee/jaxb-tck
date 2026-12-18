@@ -711,6 +711,7 @@ f6a751ec39b3a43b32c82f6a3a9225494f3bf2196fc97178543abc4faa13372f  ee/jakarta/tck
 c1e16ec962df3e40cd2f66e2d1917c7eb821b42e71c2b9ddd24fb723eb91dd0f  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/QName/QName_pattern001.sig
 4f9a709682a2aa2eec93bc434140a404478e6fd65a929b9e4e70fc36642bdb9b  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_enumeration002.sig
 4043df40371fdde06703dc46711d23772f363d2471a53d77646cd8e04ddaa991  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_length003.sig
+9fb8c96992c7892e7713f76dad14939c53302535823380106b5836557520284f  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_length006.sig
 2428147d2996760be90bbfa716039d58afb36f7dd8b582f6a2c9fce647c07343  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_maxLength003.sig
 93f92af15e3eed17cbc15b2cd8bf84a24ad6918f58b1c4ed7613269d1144f39b  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_minLength003.sig
 aab0d99f5fe6ab5117665d050021cc632d1be701b22d56e37472d38caccc48e1  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/IDREFS_minLength007.sig
@@ -734,6 +735,7 @@ fdee29ac54ac5cbb093f9497871da60573df341b32607126cd72d67640e86f1b  ee/jakarta/tck
 0777ba663dc77a6bb474bacbc784c141738fe3a5ce5ce74e651b0b61d1db8f01  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NCName_pattern001.sig
 cb0c27a416a882e394d25364a2c1213a1054ee527b78c02748e56c70e272648d  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_enumeration002.sig
 41831fd8c432b17996922bd5fd17bcfd7e0ce8e7b46b9d9fbf0583e588ec5705  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_length003.sig
+9cd6b5a849a0bdbf3905c94268ca19224ce7dcfd87f570f127f9fa3df43c4e32  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_length006.sig
 1418fc66da021fe65a270f5a67bfe690f5b7416733522e1cbf5bc4bfed60f6a2  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_maxLength003.sig
 586b285f1ceff8978d89673847d38ea62fd1aba8059c449fdf2e7a6592502c06  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_minLength003.sig
 8c176c64b2fea5a3d85ca385b1c2a09f1f17bce2fdb043cdc45c97cb8f234d18  ee/jakarta/tck/xml/bind/xmlschema/msData/datatypes/Facets/Schemas/NMTOKENS_minLength007.sig

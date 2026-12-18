@@ -99,9 +99,10 @@ public class SchemasOther_1Test extends MultiSchemaTestSupport {
      * TEST :Facet Schemas for string : facet=length and value=5 and facet=minLength and value=1
      */
     @Test
-    @Tag("negative")
-    public void IDREFS_length006_395() {
-        assertCompilationFails("IDREFS_length006.xsd");
+    @Tag("positive")
+    @Tag("signature")
+    public void IDREFS_length006_395() throws Exception {
+        checkSignature("IDREFS_length006.xsd");
     }
 
     /**
@@ -905,9 +906,10 @@ public class SchemasOther_1Test extends MultiSchemaTestSupport {
      * TEST :Facet Schemas for string : facet=length and value=5 and facet=minLength and value=1
      */
     @Test
-    @Tag("negative")
-    public void NMTOKENS_length006_438() {
-        assertCompilationFails("NMTOKENS_length006.xsd");
+    @Tag("positive")
+    @Tag("signature")
+    public void NMTOKENS_length006_438() throws Exception {
+        checkSignature("NMTOKENS_length006.xsd");
     }
 
     /**
