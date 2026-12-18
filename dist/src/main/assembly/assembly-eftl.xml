@@ -62,6 +62,13 @@
             <filtered>true</filtered>
         </fileSet>
         <fileSet>
+            <directory>${project.basedir}/src/main/tck-run</directory>
+            <outputDirectory>bin</outputDirectory>
+            <includes>
+                <include>**/*.java</include>
+            </includes>
+        </fileSet>
+        <fileSet>
             <directory>${project.build.directory}/generated-docs</directory>
             <outputDirectory>docs</outputDirectory>
         </fileSet>

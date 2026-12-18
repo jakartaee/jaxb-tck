@@ -18,17 +18,19 @@ that ran the test (for example `bin/tck-tests-api`). The `.txt` file of
 a test class shows the failure message and stack trace, and the
 `-output.txt` file, if present, contains what the test printed.
 Rerun only the failing class with
-`mvn verify -pl <test group> -Dtest=<TestClass>` in `bin`, for example
-`mvn verify -pl tck-tests-api -Dtest=JAXBContextTest`.
+`mvn verify -pl <test group>,tck-summary -Dtest=<TestClass>` in `bin`, for example
+`mvn verify -pl tck-tests-api,tck-summary -Dtest=JAXBContextTest`.
 See <<debugging-test-problems>> for more information.
 
 [[how-do-i-restart-a-crashed-test-run]]
 === How do I restart a crashed test run?
 
-Each test class runs in its own JVM, so a crash ends only that class.
-Maven stops after the module with failures; to continue from that
-module run `mvn verify -rf :<artifactId>`, for example
-`-rf :jakarta.xml.bind-tck-impl-tests-java2schema`. To rerun a single
+Each test class runs in its own JVM, so a crash ends only that class,
+and a test group with failures does not stop the run. If Maven stops
+anyway, for example after an error that is not a test failure, continue
+from that module with `mvn verify -rf :<artifactId>`, for example
+`-rf :jakarta.xml.bind-tck-impl-tests-java2schema`. The summary at the
+end then shows the test groups before it as "not run". To rerun a single
 class, use `-Dtest=<TestClass>` in its module directory. Each run
 replaces the reports in `target`, so keep a copy of earlier reports
 if you need them.

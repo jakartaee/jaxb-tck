@@ -33,6 +33,8 @@
         <module>tck-tests-schema2java</module>
         <module>tck-tests-schema_bind</module>
         <module>tck-tests-xmlschema</module>
+        <!-- last: prints the results of all test groups and fails the run on a failure or error -->
+        <module>tck-summary</module>
     </modules>
 
     <properties>
@@ -81,6 +83,13 @@
 
         <!-- A test group without tests fails the run; -Dsurefire.failIfNoTests=false allows -Dtest without -pl -->
         <surefire.failIfNoTests>true</surefire.failIfNoTests>
+
+        <!-- true: a test group with failures does not stop the run; tck-summary fails it at the end.
+             false: the run stops after the first test group with failures -->
+        <tck.failAtEnd>true</tck.failAtEnd>
+
+        <!-- true: what the tests print goes to <class>-output.txt in target/surefire-reports, not to the console -->
+        <maven.test.redirectTestOutputToFile>true</maven.test.redirectTestOutputToFile>
 
         <!-- Groups of optional tests to leave out, separated by commas: "optional-schemagen", "optional-validation" -->
         <tck.excludedGroups></tck.excludedGroups>
@@ -153,6 +162,8 @@
                     <configuration>
                         <trimStackTrace>false</trimStackTrace>
                         <failIfNoTests>\${surefire.failIfNoTests}</failIfNoTests>
+                        <testFailureIgnore>\${tck.failAtEnd}</testFailureIgnore>
+                        <redirectTestOutputToFile>\${maven.test.redirectTestOutputToFile}</redirectTestOutputToFile>
                         <workingDirectory>\${project.build.directory}/test-out-\${surefire.forkNumber}</workingDirectory>
                         <forkCount>\${tck.forkCount}</forkCount>
                         <reuseForks>false</reuseForks>
@@ -178,6 +189,29 @@
             </plugins>
         </pluginManagement>
         <plugins>
+            <!-- tck-summary is skipped in a parallel build (-T): there, failures must stop the run -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-enforcer-plugin</artifactId>
+                <version>${maven.enforcer.plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>parallel-needs-fail-fast</id>
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>enforce</goal>
+                        </goals>
+                        <configuration>
+                            <rules>
+                                <evaluateBeanshell>
+                                    <condition>!\${session.parallel} || !\${tck.failAtEnd}</condition>
+                                    <message>A parallel build (-T) cannot print the summary of the run: add -Dtck.failAtEnd=false, so that a test group with failures stops the run.</message>
+                                </evaluateBeanshell>
+                            </rules>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>

@@ -18,6 +18,16 @@ This runs all five test groups against the default implementation
 select another implementation or change the run, see
 <<selecting-the-implementation>> and <<configuration-properties>>.
 
+A test group with failures does not stop the run. At the end, the
+module `tck-summary` prints the number of tests, failures, errors and
+skipped tests of each test group, and the names of the tests that
+failed or had an error, see <<test-reports>>. If any test failed or
+had an error, the run fails and Maven exits with a nonzero exit code.
+`-Dtck.failAtEnd=false` stops the run after the first test group with
+failures instead.
+A parallel build (`mvn -T <threads> verify`) has no summary and needs
+`-Dtck.failAtEnd=false`; without it, the run fails at the start.
+
 [[running-a-subset-of-the-tests]]
 === Running a Subset of the Tests
 
@@ -37,9 +47,13 @@ mvn verify -Dtest={singleTestExample} -Dsurefire.failIfNoTests=false -Dsurefire.
 [source,subs="attributes+"]
 ----
 cd <{TechnologyTCKHomeEnv}>/bin
-mvn verify -pl tck-tests-api -Dtest={singleTestExample}
-mvn verify -pl tck-tests-api -Dtest={singleTestExample}#<method>
+mvn verify -pl tck-tests-api,tck-summary -Dtest={singleTestExample}
+mvn verify -pl tck-tests-api,tck-summary -Dtest={singleTestExample}#<method>
 ----
+
+Keep `tck-summary` in `-pl`: it prints the results and fails the run
+if a test failed. Without it, the run passes even when tests fail, and
+only the output of Maven Surefire shows the failures.
 
 The names of the test methods are in the reports of an earlier run
 (`TEST-*.xml` in `target/surefire-reports`, see <<test-reports>>) and
@@ -51,7 +65,7 @@ in the `-sources.jar` files in `<{TechnologyTCKHomeEnv}>/artifacts`.
 [source,subs="attributes+"]
 ----
 cd <{TechnologyTCKHomeEnv}>/bin
-mvn verify -pl tck-tests-api '-Dtest={subsetTestExample}'
+mvn verify -pl tck-tests-api,tck-summary '-Dtest={subsetTestExample}'
 ----
 
 `**` matches the classes of a package and its subpackages. Quote a
@@ -64,11 +78,11 @@ sees it.
 [source,subs="attributes+"]
 ----
 cd <{TechnologyTCKHomeEnv}>/bin
-mvn verify -pl tck-tests-api -Dtest={sigTestExample}
+mvn verify -pl tck-tests-api,tck-summary -Dtest={sigTestExample}
 ----
 
 To run one whole test group, use `-pl` alone, for example
-`mvn verify -pl tck-tests-java2schema`.
+`mvn verify -pl tck-tests-java2schema,tck-summary`.
 
 [[running-excluded-tests]]
 ==== To Run Excluded Tests or Use Another Exclude List
@@ -128,3 +142,9 @@ Maven Surefire writes the reports of each test group to
 `<{TechnologyTCKHomeEnv}>/bin/<test group>/target/surefire-reports`,
 for example `bin/tck-tests-api/target/surefire-reports`. See
 <<debugging-test-problems>> for what the reports contain.
+
+The module `tck-summary` reads these reports at the end of the run,
+prints the results of all test groups as one table and writes it to
+`<{TechnologyTCKHomeEnv}>/bin/tck-summary/target/tck-summary.txt`.
+A test group shows as "not run" when it has no reports written by this
+run, for example when `-pl` leaves it out.
