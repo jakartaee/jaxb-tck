@@ -124,10 +124,11 @@ jck.env.jaxb.xsd_compiler.testCompile.xjcCmd=/bin/sh
   /workspace/XMLB-TCK-4.0/linux/bin/xjc.sh
 jck.env.testPlatform.local=Yes
 jck.env.testPlatform.multiJVM=Yes
+jck.excludeList.excludeListType=initial
 jck.excludeList.latestAutoCheck=No
 jck.excludeList.latestAutoCheckInterval=7
 jck.excludeList.latestAutoCheckMode=everyXDays
-jck.excludeList.needExcludeList=No
+jck.excludeList.needExcludeList=Yes
 jck.keywords.keywords.mode=expr
 jck.keywords.needKeywords=No
 jck.priorStatus.needStatus=No

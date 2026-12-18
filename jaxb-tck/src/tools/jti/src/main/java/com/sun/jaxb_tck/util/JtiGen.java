@@ -54,7 +54,8 @@ public class JtiGen extends Interview {
         data.put("jck.excludeList.latestAutoCheck", "No");
         data.put("jck.excludeList.latestAutoCheckInterval", "7");
         data.put("jck.excludeList.latestAutoCheckMode", "everyXDays");
-        data.put("jck.excludeList.needExcludeList", "No");
+        data.put("jck.excludeList.excludeListType", "initial");
+        data.put("jck.excludeList.needExcludeList", "Yes");
         data.put("jck.keywords.keywords.mode", "expr");
         data.put("jck.keywords.needKeywords", "No");
         data.put("jck.priorStatus.needStatus", "No");
