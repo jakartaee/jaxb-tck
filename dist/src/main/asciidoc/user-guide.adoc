@@ -60,16 +60,16 @@ include::title.adoc[]
 include::preface.adoc[]
 
 :sectnums:
-include::intro.adoc[]
+include::ch01-intro.adoc[]
 
-include::rules.adoc[]
+include::ch02-rules.adoc[]
 
-include::install.adoc[]
+include::ch03-install.adoc[]
 
-include::config.adoc[]
+include::ch04-config.adoc[]
 
-include::using.adoc[]
+include::ch05-using.adoc[]
 
-include::debug.adoc[]
+include::ch06-debug.adoc[]
 
-include::faq.adoc[]
+include::app01-faq.adoc[]
