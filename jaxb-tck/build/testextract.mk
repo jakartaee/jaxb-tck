@@ -235,9 +235,6 @@ ALL_REPOSITORIES_SELECTED_DIRS=$(shell $(ALL_REPOSITORIES_SELECTED_DIRS.sh))
 # copy all non-generated files of the given REPOSITORY in parallel
 # by second-level subsuites, i.e. REPOS/api/java_lang, REPOS/api/java_io, etc.
 #
-#REP_IDENT_COPY_NONGEN=$(REPOSITORY_IDENTS:%=%/copy-nongenerated.ok)
-#REPOSITORY_SELECTED_DIRS.sh=$(GET_REPOSITORY_SELECTED_DIRS)
-#REPOSITORY_SELECTED_DIRS=$(REPOSITORY_SELECTED_DIRS.sh)
 .SECONDEXPANSION:
 $(REPOSITORY_IDENTS:%=%/copy-nongenerated.ok):%/copy-nongenerated.ok:install $$(foreach preq,$$(shell echo % | $$(GET_REPOSITORY_SELECTED_DIRS)),$$(preq)/copy-subsuite-nongenerated.ok)
 	echo ":-) copied $(@:%/copy-nongenerated.ok=%) files at `date`" | $(TEE) $@
@@ -279,7 +276,6 @@ $(REPOSITORY_IDENTS:%=%/files-nongenerated.lst):%/files-nongenerated.lst:%/files
 # create a list of all files in the workspace, based on the files known
 # to CodeManager.
 #
-#FILE_LIST=$(REPOSITORY_IDENTS:%=%/files.lst)
 NAMETABLE.sh=$(CAT) $(@:%/files.lst=%)/repository.path
 NAMETABLE=$(shell $(NAMETABLE.sh))/build/nametable
 

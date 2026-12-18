@@ -15,13 +15,17 @@
 #
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 
-TCK_MVN_VERSION=4.0.4
+TCK_MVN_VERSION=4.0.5
 
 if [ -z "$ANT_HOME" ]; then
   export ANT_HOME=/usr/share/ant/
 fi
 
 WGET_PROPS="--progress=bar:force --no-cache"
+
+# JDK 11.0.2 in the build image fails TLS 1.3 session resumption
+# ("No PSK available") when downloading from Maven Central
+export MAVEN_OPTS="${MAVEN_OPTS} -Djdk.tls.client.protocols=TLSv1.2"
 
 
 cd $WORKSPACE
@@ -100,46 +104,6 @@ which awk
 #awk -version
 
 export TCK_ROOT=$BASEDIR
-sed -i 's#^AWK\s*=\s*.*#AWK = /usr/bin/awk#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^BASENAME\s*=\s*.*#BASENAME = /usr/bin/basename#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^CHMOD\s*=\s*.*#CHMOD = /usr/bin/chmod#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^CAT\s*=\s*.*#CAT = /usr/bin/cat#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^CP\s*=\s*.*#CP = /usr/bin/cp#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^DATE\s*=\s*.*#DATE = /usr/bin/date#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^DIRNAME\s*=\s*.*#DIRNAME = /usr/bin/dirname#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^EGREP\s*=\s*.*#EGREP = /usr/bin/egrep#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^FIND\s*=\s*.*#FIND = /usr/bin/find#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^GREP\s*=\s*.*#GREP = /usr/bin/grep#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^KSH\s*=\s*.*#KSH = /usr/bin/ksh#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^LS\s*=\s*.*#LS = /usr/bin/ls#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^MKDIR\s*=\s*.*#MKDIR = /usr/bin/mkdir#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^MV\s*=\s*.*#MV = /usr/bin/mv#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^NAWK\s*=\s*.*#NAWK = /usr/bin/awk#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^PRINTF\s*=\s*.*#PRINTF = /usr/bin/printf#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^PS\s*=\s*.*#PS = /usr/bin/ps#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^PWD\s*=\s*.*#PWD = /usr/bin/pwd#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^RM\s*=\s*.*#RM = /usr/bin/rm -rf#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^SED\s*=\s*.*#SED = /usr/bin/sed#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^SORT\s*=\s*.*#SORT = /usr/bin/sort#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^SPLIT\s*=\s*.*#SPLIT = /usr/bin/split#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^TAR\s*=\s*.*#TAR = /usr/bin/tar#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^TEE\s*=\s*.*#TEE = /usr/bin/tee#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^TEST\s*=\s*.*#TEST = /usr/bin/test#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^TR\s*=\s*.*#TR = /usr/bin/tr#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^PERL\s*=\s*.*#PERL = /usr/bin/perl#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^ZIP\s*=\s*.*#ZIP = /usr/bin/zip#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^UNZIP\s*=\s*.*#UNZIP=/usr/bin/unzip#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-
-sed -i 's#^GENERAL_JAVAHOME\s*=\s*.*#GENERAL_JAVAHOME=${JAVA_HOME}#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^PWD\s*=\s*.*#PWD=/usr/bin/pwd#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^JAXB_HOME\s*=\s*.*#JAXB_HOME = '"${WORKSPACE}"'/jaxb-ri#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^JAXB_20_RI_HOME\s*=\s*.*#JAXB_20_RI_HOME = '"${WORKSPACE}"'/jaxb-ri#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^JAVAHOME_6\s*=\s*.*#JAVAHOME_6 = ${JAVA_HOME}#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^SIGTEST_DIST\s*=\s*.*#SIGTEST_DIST = '"${WORKSPACE}"'/jaxb-tck#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-sed -i 's#^ANT_HOME\s*=\s*.*#ANT_HOME = /usr/share/ant#g' $WORKSPACE/jaxb-tck/build/Defs.SFBay.mk
-
-sed -i 's#^JAVATEST_JAR_LOC\s*=\s*.*#JAVATEST_JAR_LOC = '"${WORKSPACE}"'/jaxb-tck/lib#g' $WORKSPACE/jaxb-tck/build/Defs.mk
-sed -i 's#^SIGTESTDEV_JAR_LOC\s*=\s*.*#SIGTESTDEV_JAR_LOC = '"${WORKSPACE}"'/jaxb-tck/lib#g' $WORKSPACE/jaxb-tck/build/Defs.mk
 
 echo '-[ Defs.mk ]----------------------------------------------------------'
 cat $WORKSPACE/jaxb-tck/build/Defs.mk

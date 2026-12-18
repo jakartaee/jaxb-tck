@@ -27,13 +27,6 @@ if ls ${WORKSPACE}/dist/*xml-binding-tck*.zip 1> /dev/null 2>&1; then
   echo "Using stashed bundle for xml-binding-tck created during the build phase"
   unzip -o -q ${WORKSPACE}/dist/*xml-binding-tck*.zip -d ${WORKSPACE}/
 
-  sed -i "s#^finder=.*#finder=com.sun.javatest.finder.BinaryTestFinder -binary ${WORKSPACE}/${TCK_NAME}/tests/testsuite.jtd#g" ${WORKSPACE}/${TCK_NAME}/testsuite.jtt
-  if [[ "$RUNTIME" == "Glassfish" ]]; then
-    sed -i "s#^jck.env.jaxb.classes.jaxbClasses=.*#jck.env.jaxb.classes.jaxbClasses=${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.xml.bind-api.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jaxb-osgi.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jersey-media-jaxb.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.activation-api.jar#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-  else
-    sed -i "s#^jck.env.jaxb.classes.jaxbClasses=.*#jck.env.jaxb.classes.jaxbClasses=${WORKSPACE}/jaxb-ri/mod/jakarta.xml.bind-api.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-impl.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-jxc.jar ${WORKSPACE}/jaxb-ri/mod/jakarta.activation-api.jar#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-  fi
-
 fi
 
 if [ -z "$ANT_HOME" ]; then
@@ -50,18 +43,7 @@ elif [[ "$JDK" == "JDK21" || "$JDK" == "jdk21" ]];then
   export JAVA_HOME=$WORKSPACE/jdk-21.0.1
 fi
 
-sed -i "s#^jck.env.jaxb.testExecute.otherOpts=.*#jck.env.jaxb.testExecute.otherOpts=-Djdk.xml.elementAttributeLimit=2000#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-sed -i "s#^jck.env.jaxb.testExecute.cmdAsFile=.*#jck.env.jaxb.testExecute.cmdAsFile=${JAVA_HOME}/bin/java#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-
-if [[ "$RUNTIME" == "Glassfish" ]]; then
-  sed -i "s#^jck.env.jaxb.testExecute.otherEnvVars=.*#jck.env.jaxb.testExecute.otherEnvVars=JAVA_HOME\=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-else
-  sed -i "s#^jck.env.jaxb.testExecute.otherEnvVars=.*#jck.env.jaxb.testExecute.otherEnvVars=JAVA_HOME\=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/jaxb-ri#g" ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
-fi
-
 export PATH=$JAVA_HOME/bin:$ANT_HOME/bin:$PATH
-
-cat ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti
 
 
 cd ${WORKSPACE}
@@ -106,15 +88,37 @@ mkdir -p JAXB_REPORT/JAXB-TCK
 
 cd ${TCK_NAME}
 
-####RUN tests with GLassfish JAXB
+####test with GLassfish JAXB
 if [[ "$RUNTIME" == "Glassfish" ]]; then
-	$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir -create ${WORKSPACE}/batch-multiJVM/work -set jck.env.jaxb.xsd_compiler.skipValidationOptional Yes -set jck.env.jaxb.testExecute.otherEnvVars "JAVA_HOME=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish" -set jck.env.jaxb.classes.jaxbClasses "${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.xml.bind-api.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jaxb-osgi.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jersey-media-jaxb.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.activation-api.jar" -runtests
-	$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir ${WORKSPACE}/batch-multiJVM/work -set jck.env.jaxb.xsd_compiler.skipValidationOptional Yes -set jck.env.jaxb.testExecute.otherEnvVars "JAVA_HOME=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish" -set jck.env.jaxb.classes.jaxbClasses "${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.xml.bind-api.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jaxb-osgi.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jersey-media-jaxb.jar ${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish/modules/jakarta.activation-api.jar" -set jck.priorStatus.needStatus Yes -set jck.priorStatus.status not_run -runtests
-else 
-####RUN tests with standalone JAXB RI
-	$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir -create ${WORKSPACE}/batch-multiJVM/work -set jck.env.jaxb.xsd_compiler.skipValidationOptional Yes -set jck.env.jaxb.testExecute.otherEnvVars "JAVA_HOME=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/jaxb-ri" -set jck.env.jaxb.classes.jaxbClasses "${WORKSPACE}/jaxb-ri/mod/jakarta.xml.bind-api.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-impl.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-jxc.jar ${WORKSPACE}/jaxb-ri/mod/jakarta.activation-api.jar" -runtests
-	$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir ${WORKSPACE}/batch-multiJVM/work -set jck.env.jaxb.xsd_compiler.skipValidationOptional Yes -set jck.env.jaxb.testExecute.otherEnvVars "JAVA_HOME=${JAVA_HOME} JAXB_HOME=${WORKSPACE}/jaxb-ri" -set jck.env.jaxb.classes.jaxbClasses "${WORKSPACE}/jaxb-ri/mod/jakarta.xml.bind-api.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-impl.jar ${WORKSPACE}/jaxb-ri/mod/jaxb-jxc.jar ${WORKSPACE}/jaxb-ri/mod/jakarta.activation-api.jar" -set jck.priorStatus.needStatus Yes -set jck.priorStatus.status not_run -runtests
+  JAXB_IMPL_HOME=${WORKSPACE}/${TOP_GLASSFISH_DIR}/glassfish
+  JAXB_CLASSES="${JAXB_IMPL_HOME}/modules/jakarta.xml.bind-api.jar ${JAXB_IMPL_HOME}/modules/jaxb-osgi.jar ${JAXB_IMPL_HOME}/modules/jersey-media-jaxb.jar ${JAXB_IMPL_HOME}/modules/jakarta.activation-api.jar"
+else
+  JAXB_IMPL_HOME=${WORKSPACE}/jaxb-ri
+  JAXB_CLASSES="${JAXB_IMPL_HOME}/mod/jakarta.xml.bind-api.jar ${JAXB_IMPL_HOME}/mod/jaxb-impl.jar ${JAXB_IMPL_HOME}/mod/jaxb-jxc.jar ${JAXB_IMPL_HOME}/mod/jakarta.activation-api.jar"
 fi
+
+# number of tests to run in parallel
+if [ -z "$TCK_CONCURRENCY" ]; then
+  TCK_CONCURRENCY=2
+fi
+
+# environment specific settings, applied on top of lib/javasoft-multiJVM.jti;
+# keep them in interview order: a question can only be set once all
+# questions before it have valid answers
+JAVATEST_SETTINGS=(
+  -set jck.env.jaxb.testExecute.cmdAsFile "${JAVA_HOME}/bin/java"
+  -set jck.env.jaxb.testExecute.otherOpts "-Djdk.xml.elementAttributeLimit=2000"
+  -set jck.env.jaxb.testExecute.otherEnvVars "JAVA_HOME=${JAVA_HOME} JAXB_HOME=${JAXB_IMPL_HOME}"
+  -set jck.env.jaxb.classes.jaxbClasses "${JAXB_CLASSES}"
+  -set jck.env.jaxb.xsd_compiler.skipValidationOptional Yes
+  -set jck.excludeList.needExcludeList Yes
+  -set jck.excludeList.excludeListType initial
+  -set jck.concurrency.concurrency ${TCK_CONCURRENCY}
+)
+
+$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir -create ${WORKSPACE}/batch-multiJVM/work "${JAVATEST_SETTINGS[@]}" -runtests
+# rerun tests that did not run in the first pass
+$JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -batch -testsuite ${WORKSPACE}/${TCK_NAME} -open ${WORKSPACE}/${TCK_NAME}/lib/javasoft-multiJVM.jti -workdir ${WORKSPACE}/batch-multiJVM/work "${JAVATEST_SETTINGS[@]}" -set jck.priorStatus.needStatus Yes -set jck.priorStatus.status not_run -runtests
 
   $JAVA_HOME/bin/java -DnoSecurityManager=true -jar ${WORKSPACE}/${TCK_NAME}/lib/javatest.jar -workdir ${WORKSPACE}/batch-multiJVM/work -writereport ${WORKSPACE}/JAXB_REPORT/JAXB-TCK
 

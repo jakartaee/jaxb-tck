@@ -33,14 +33,12 @@ ALL_PRODUCTS = $(STD_PRODUCTS) $(SAMPLE_PRODUCTS)
 
 #----------------------------------------------------------------------
 
-all: $(STD_PRODUCTS:%=%-build) $(STD_PRODUCTS:%=%-test)
+all: $(STD_PRODUCTS:%=%-build)
 
 clean: $(ALL_PRODUCTS:%=%-clean)
 	$(RM) $(ALL_PRODUCTS) $(BUILDAREA) $(TEMPBUILDAREA) $(CLEANFILES)
 
 nightly: $(FULL_PRODUCTS:%=%-build)
-
-#$(ALL_PRODUCTS): $$(@:%=%-all)
 
 #----------------------------------------------------------------------
 
@@ -69,11 +67,8 @@ REPOSITORIES.sh = \
 
 #----------------------------------------------------------------------
 
-%-all:=   TARGET = all
 %-build:= TARGET = build
 %-clean:= TARGET = clean
-%-test:=  TARGET = test
-%-srcbundle:=  TARGET = srcbundle
 
 # For most targets, we create the work subdirectory if necessary, 
 # and execute make in that directory
@@ -93,26 +88,6 @@ $(ALL_PRODUCTS:%=%-clean): INIT
 	fi
 
 #----------------------------------------------------------------------
-#
-# do an upfront check that an X Windows server is running,
-# in case it is needed by any tests. 
-# By default, the display will be for the machine on which the
-# tests are run, and *not* the user's current $DISPLAY.
-# If you want to redirect where the tests display output,
-# set TCKDISPLAY.
-# Please don't change the default without checking with the 
-# build team, and RE, who do the nightly builds.
-# See run-tck.sh for more details
-
-.NOT-INIT:
-	@display=$${TCKDISPLAY:-`uname -n`:0.0} ; \
-	if /usr/openwin/bin/xwininfo -root -display $$display 1>/dev/null 2>&1 ; then \
-	    true ; \
-	else \
-	    echo "Cannot access display $$display" ; \
-	    echo "Please make sure the window system is running and accessible." ; \
-	    exit 1 ; \
-	fi
 
 # validate the JDK letter
 # validate JDK location
@@ -127,10 +102,6 @@ INIT:
 
 .NO_PARALLEL: clean
 
-#.NO_PARALLEL: clean partial-clean
-
 #----------------------------------------------------------------------
 
-include jtxcheck.mk
-#include rules.mk
 include shared_env.mk

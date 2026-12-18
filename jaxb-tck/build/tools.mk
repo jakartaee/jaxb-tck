@@ -50,14 +50,6 @@ $(TCKDIR)/macos/bin:
 $(TCKDIR)/win32/bin:
 	$(TEST) -d $(TCKDIR)/win32/bin || $(MKDIR) -p $(TCKDIR)/win32/bin
 
-gettest.ok: javatest.ok $(TCKDIR)/solaris/bin
-	$(RM) $(TCKDIR)/solaris/bin/gettest
-	$(CP) $(TOPDIR)/src/share/bin/gettest $(TCKDIR)/solaris/bin
-	$(CHMOD) +x $(TCKDIR)/solaris/bin/gettest
-	echo "gettest is copied at " `date` > $@
-
-#ZIP.files += gettest.ok
-
 xjc.sh.ok: javatest.ok $(TCKDIR)/solaris/bin $(TCKDIR)/linux/bin $(TCKDIR)/macos/bin
 	$(RM) $(TCKDIR)/solaris/bin/xjc*.sh ; $(RM) $(TCKDIR)/linux/bin/xjc*.sh ; $(RM) $(TCKDIR)/macos/xjc*.sh
 	$(CP) $(TOPDIR)/src/share/bin/xjc*.sh $(TCKDIR)/solaris/bin
@@ -70,14 +62,6 @@ xjc.sh.ok: javatest.ok $(TCKDIR)/solaris/bin $(TCKDIR)/linux/bin $(TCKDIR)/macos
 	echo "xjc.sh is copied at " `date` > $@
 
 ZIP.files += xjc.sh.ok
-
-compareER.pl.ok: javatest.ok $(TCKDIR)/solaris/bin
-	$(RM) $(TCKDIR)/solaris/bin/compareER.pl
-	$(CP) $(TOPDIR)/src/share/bin/compareER.pl $(TCKDIR)/solaris/bin
-	$(CHMOD) +x $(TCKDIR)/solaris/bin/compareER.pl
-	echo "compareER.pl is copied at " `date` > $@
-
-#ZIP.files += compareER.pl.ok
 
 #----------------------------------------------------------------------
 

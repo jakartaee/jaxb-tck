@@ -39,9 +39,6 @@ ZIP.files += html.ok
 CLEANFILES += html.ok
 
 
-# install .doc.xml files
-$(TEMPTESTSTORAGE)/tests/%.doc.xml: install $(ABSTOPDIR)/tests/%.doc.xml
-	./install $(ABSTOPDIR) $(TEMPTESTSTORAGE) $(@:$(TEMPTESTSTORAGE)/%=%)
 # install testsuite.doc.xml
 # for integrated XMLB-TCK the file should be taken from integrating TCK
 $(TEMPTESTSTORAGE)/tests/testsuite.doc.xml: install $(SHARED_ABSTOPDIR)/tests/testsuite.doc.xml
