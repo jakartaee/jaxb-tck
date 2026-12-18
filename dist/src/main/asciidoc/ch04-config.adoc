@@ -192,6 +192,15 @@ mode. `false`: the generated classes may have an additional API.
 |`tck.excludedGroups`
 |Groups of optional tests to leave out, separated by commas:
 `optional-schemagen`, `optional-validation`. Default: none.
+|`tck.failAtEnd`
+|`true` (default): a test group with failures does not stop the run;
+the summary at the end fails it. `false`: the run stops after the
+first test group with failures. A parallel build (`-T`) has no
+summary and needs `false`.
+|`maven.test.redirectTestOutputToFile`
+|`true` (default): what the tests print goes to the `-output.txt`
+file of each test class in `target/surefire-reports`, not to the
+console. `false`: it goes to the console.
 |`tck.timeout`
 |The time after which a test fails, for example `30 s` or `10 m`. Default: `10 m`.
 |`tck.forkCount`

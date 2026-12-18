@@ -23,7 +23,9 @@ Maven Surefire reports each test as one of:
   not hold. Excluded tests are not run and do not appear in the reports
   at all.
 
-Surefire prints a summary for each module and writes the reports to
+Surefire prints a summary for each module, the module `tck-summary`
+prints one for the whole run at the end (see <<test-reports>>), and
+Surefire writes the reports to
 `target/surefire-reports` of the module that ran the tests (for example
 `<{TechnologyTCKHomeEnv}>/bin/tck-tests-api`): a `.txt` and an `.xml`
 file per test class, and a `-output.txt` file with what the test
@@ -39,7 +41,7 @@ first. For reruns, timeouts and temporary files, see
 Configuration failures are easily recognized because many tests fail
 the same way, often with the same exception. To stop at the first
 failure and look at its output, run with
-`-Dsurefire.skipAfterFailureCount=1`.
+`-Dsurefire.skipAfterFailureCount=1 -Dtck.failAtEnd=false`.
 
 Check that:
 

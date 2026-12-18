@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+
+    Copyright (c) 2026 Contributors to the Eclipse Foundation.
+
+    This program and the accompanying materials are made available under the
+    terms of the Eclipse Public License v. 2.0, which is available at
+    https://www.eclipse.org/legal/epl-2.0.
+
+    This Source Code may also be made available under the following Secondary
+    Licenses when the conditions for such availability set forth in the
+    Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
+    version 2 with the GNU Classpath Exception, which is available at
+    https://www.gnu.org/software/classpath/license.html.
+
+    SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
+
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>jakarta.xml.bind</groupId>
+        <artifactId>jakarta.xml.bind-tck-impl</artifactId>
+        <version>${project.version}</version>
+    </parent>
+
+    <!-- The last module: prints the results of all test groups and fails the run if a test failed or had an
+         error. Reports from before the start of this run count as "not run". Results go to target/tck-summary.txt.
+         Skipped in a parallel build (-T), where it could run before the test groups -->
+    <artifactId>jakarta.xml.bind-tck-impl-summary</artifactId>
+    <packaging>pom</packaging>
+
+    <properties>
+        <!-- no implementation to unpack here -->
+        <mdep.skip>true</mdep.skip>
+        <maven.build.timestamp.format>yyyy-MM-dd'T'HH:mm:ss'Z'</maven.build.timestamp.format>
+        <tck.run.start>\${maven.build.timestamp}</tck.run.start>
+    </properties>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <version>${maven.antrun.plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>tck-summary</id>
+                        <phase>test</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <skip>\${session.parallel}</skip>
+                            <target>
+                                <java sourcefile="\${project.basedir}/src/main/java/Summary.java" fork="true" failonerror="true"
+                                      jvm="\${java.home}/bin/java">
+                                    <arg value="\${project.basedir}/.."/>
+                                    <arg value="\${tck.run.start}"/>
+                                    <arg value="\${project.build.directory}/tck-summary.txt"/>
+                                </java>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
