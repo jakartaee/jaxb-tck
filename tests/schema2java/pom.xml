@@ -144,7 +144,7 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <configuration>
-                    <compilerArgs>
+                    <compilerArgs combine.children="append">
                         <!-- finds the generated classes, but writes no class files for them -->
                         <arg>-implicit:none</arg>
                         <arg>-sourcepath</arg>

@@ -18,7 +18,6 @@
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlSchemaType010;
 
 import jakarta.xml.bind.annotation.*;
-import jakarta.xml.bind.annotation.adapters.XmlAdapter;
 import jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
 
 import java.util.*;

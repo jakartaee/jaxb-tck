@@ -165,8 +165,8 @@ public class Comparator {
             try {
                 result = method.invoke(obj, o);
                 if (result instanceof Boolean)
-                    result = (Boolean) result ? new Integer(0)
-                            : new Integer(-1);
+                    result = (Boolean) result ? Integer.valueOf(0)
+                            : Integer.valueOf(-1);
             } catch (IllegalAccessException e) {
                 throw new RuntimeException(e);
             } catch (InvocationTargetException e) {

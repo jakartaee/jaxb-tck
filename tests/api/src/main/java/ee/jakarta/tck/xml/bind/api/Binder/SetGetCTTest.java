@@ -28,11 +28,8 @@ import jakarta.xml.bind.util.ValidationEventCollector;
 import jakarta.xml.bind.PropertyException;
 
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Binder setXXX getXXX tests.

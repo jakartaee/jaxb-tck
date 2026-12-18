@@ -34,9 +34,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
-
 import ee.jakarta.tck.xml.bind.api.JAXBContext.binding.*;
 
 /**

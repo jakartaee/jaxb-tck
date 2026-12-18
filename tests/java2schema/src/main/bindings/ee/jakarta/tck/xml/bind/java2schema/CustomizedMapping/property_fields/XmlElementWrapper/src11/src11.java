@@ -19,9 +19,6 @@ package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.property_fields.Xm
 
 import jakarta.xml.bind.annotation.*;
 
-import java.math.*;
-import javax.xml.namespace.QName;
-
 @XmlRootElement (name="root", namespace="http://www.example.com/One")
 @XmlType (namespace="http://www.example.com/One")
 class src11 {

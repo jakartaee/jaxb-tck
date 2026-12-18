@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.api.annotation.XmlSeeAlso;
 
-import java.io.File;
 import java.io.IOException;
 import java.net.URL;
 import jakarta.xml.bind.Binder;
@@ -35,11 +34,8 @@ import org.xml.sax.SAXException;
 import ee.jakarta.tck.xml.bind.commons.ErrorCollector;
 
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * @XmlSeeAlso implementation tests

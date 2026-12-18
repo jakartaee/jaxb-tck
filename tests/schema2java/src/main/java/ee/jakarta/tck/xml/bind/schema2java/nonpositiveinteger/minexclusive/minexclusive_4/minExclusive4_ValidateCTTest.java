@@ -43,10 +43,10 @@ public class minExclusive4_ValidateCTTest extends GeneratedCodeTestSupport {
 
 
 
-    final Long[] validValues = {new Long("-990226385260806197"), new Long("-9902263"), 
-                                      new Long("-1"), new Long("0")};
-    final Long[] invalidValues = {new Long("-990226385260806198"), new Long("-990226385260806199"), 
-                                        new Long("1"), new Long("990226385260806197")};
+    final Long[] validValues = {Long.valueOf("-990226385260806197"), Long.valueOf("-9902263"),
+            Long.valueOf("-1"), Long.valueOf("0")};
+    final Long[] invalidValues = {Long.valueOf("-990226385260806198"), Long.valueOf("-990226385260806199"),
+            Long.valueOf("1"), Long.valueOf("990226385260806197")};
 
     JAXBElement<Long> elemObj;
 
@@ -116,7 +116,7 @@ public class minExclusive4_ValidateCTTest extends GeneratedCodeTestSupport {
     public void Validate003() throws Exception {
 
 
-            elemObj = (JAXBElement<Long>)(new ObjectFactory()).createNISTSchemaNonPositiveIntegerMinExclusive4(new Long("-10"));
+            elemObj = (JAXBElement<Long>)(new ObjectFactory()).createNISTSchemaNonPositiveIntegerMinExclusive4(Long.valueOf("-10"));
 
         testValid();
     }
@@ -132,7 +132,7 @@ public class minExclusive4_ValidateCTTest extends GeneratedCodeTestSupport {
     @Test
     public void Validate004() throws Exception {
 
-            elemObj = (JAXBElement<Long>)(new ObjectFactory()).createNISTSchemaNonPositiveIntegerMinExclusive4(new Long("-10"));
+            elemObj = (JAXBElement<Long>)(new ObjectFactory()).createNISTSchemaNonPositiveIntegerMinExclusive4(Long.valueOf("-10"));
 
         testInvalid();
     }

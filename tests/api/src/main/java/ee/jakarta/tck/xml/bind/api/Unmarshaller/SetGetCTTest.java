@@ -21,15 +21,10 @@ import jakarta.xml.bind.Unmarshaller;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
 import jakarta.xml.bind.UnmarshallerHandler;
-import jakarta.xml.bind.UnmarshalException;
-import java.io.File;
 
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unmarshaller  setXXX getXXX tests

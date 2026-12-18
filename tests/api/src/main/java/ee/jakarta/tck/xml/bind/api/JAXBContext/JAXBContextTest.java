@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.api.JAXBContext;
 
-import java.util.Collections;
 import java.io.StringReader;
 import java.io.StringWriter;
 import java.math.BigDecimal;
@@ -27,7 +26,7 @@ import java.io.InputStream;
 import java.io.IOException;
 import java.util.Map;
 import java.util.HashMap;
-import javax.xml.XMLConstants;
+
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.JAXBException;
@@ -46,8 +45,6 @@ import java.io.PrintWriter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * General tests of constructors and newInstance methods

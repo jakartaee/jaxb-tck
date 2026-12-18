@@ -26,18 +26,15 @@ import javax.xml.parsers.DocumentBuilder;
 import javax.xml.transform.sax.SAXSource;
 import javax.xml.transform.stream.StreamSource;
 import javax.xml.transform.dom.DOMSource;
-import org.xml.sax.InputSource;
+
 import org.w3c.dom.Document;
 import java.io.File;
 import java.io.FileInputStream;
-import java.net.URL;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
 import ee.jakarta.tck.xml.bind.commons.CTTestSupport;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unmarshaller unmarshal(XXX) tests
@@ -160,7 +157,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (JAXBException je){
             throw new AssertionFailedError("unmarshal(\"unmarshal-bad.xml\") unexpectedly throws JAXBException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -279,7 +276,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (java.io.FileNotFoundException fne){
             throw new AssertionFailedError("FileNotFoundException: unmarshal-bad.xml");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -389,7 +386,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (JAXBException je){
             throw new AssertionFailedError("unmarshal(\"unmarshal-bad.xml\") unexpectedly throws JAXBException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -508,7 +505,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (java.io.FileNotFoundException fne){
             throw new AssertionFailedError("FileNotFoundException: unmarshal-1.xml");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -651,7 +648,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (java.io.IOException ioe){
             throw new AssertionFailedError("unexpected IOException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -773,7 +770,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (java.io.IOException ioe){
             throw new AssertionFailedError("unexpected IOException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -889,7 +886,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (JAXBException je){
             throw new AssertionFailedError("unmarshal(\"unmarshal-bad.xml\") unexpectedly throws JAXBException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }
@@ -1032,7 +1029,7 @@ public class UnmarshalCTTest extends CTTestSupport {
         } catch (java.io.IOException ioe){
             throw new AssertionFailedError("unexpected IOException");
         }
-        ((JAXBElement<Long>)obj).setValue(new Long(1));
+        ((JAXBElement<Long>)obj).setValue(Long.valueOf(1));
         return;
 
     }

@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.api.annotation.DomHandler;
 
-import jakarta.xml.bind.ValidationEventHandler;
 import jakarta.xml.bind.util.ValidationEventCollector;
 import jakarta.xml.bind.annotation.W3CDomHandler;
 import jakarta.xml.bind.annotation.DomHandler;
@@ -29,8 +28,6 @@ import java.io.PrintWriter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Tag;
 import org.opentest4j.AssertionFailedError;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Provides DomHandler implementation tests

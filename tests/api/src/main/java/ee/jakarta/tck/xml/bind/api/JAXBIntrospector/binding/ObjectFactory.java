@@ -18,7 +18,6 @@
 package ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding;
 
 import ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding.ChildType;
-import ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding.ObjectFactory;
 import ee.jakarta.tck.xml.bind.api.JAXBIntrospector.binding.RootType;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;

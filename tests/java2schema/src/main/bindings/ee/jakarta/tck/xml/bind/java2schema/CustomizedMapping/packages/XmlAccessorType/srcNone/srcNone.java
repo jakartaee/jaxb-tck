@@ -18,8 +18,6 @@
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.packages.XmlAccessorType.srcNone;
 
 import jakarta.xml.bind.annotation.*;
-import java.math.BigInteger;
-import java.util.List;
 
 /**
  * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:00047 Mapping: XmlAccessorType

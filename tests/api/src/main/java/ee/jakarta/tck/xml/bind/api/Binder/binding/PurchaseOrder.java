@@ -19,7 +19,7 @@ package ee.jakarta.tck.xml.bind.api.Binder.binding;
 
 import ee.jakarta.tck.xml.bind.api.Binder.binding.Address;
 import ee.jakarta.tck.xml.bind.api.Binder.binding.Items;
-import ee.jakarta.tck.xml.bind.api.Binder.binding.PurchaseOrder;
+
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlType;

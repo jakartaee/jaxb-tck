@@ -17,8 +17,6 @@
 
 package CustomizedMapping.classes.XmlType.constraint;
 
-import jakarta.xml.bind.annotation.*;
-
 /**
  * Jakarta XML Binding specification assertion: JAXB:SPEC:J2S:1063
  * @XmlType is used to map a Java class to a schema type.

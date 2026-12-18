@@ -17,7 +17,6 @@
 
 package ee.jakarta.tck.xml.bind.java2schema.CustomizedMapping.classes.XmlType.namespace.NameSpace012;
 
-import java.lang.Double;
 import java.util.List;
 import jakarta.xml.bind.annotation.*;
 

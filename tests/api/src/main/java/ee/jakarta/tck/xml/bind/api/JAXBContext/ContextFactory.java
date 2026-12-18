@@ -25,13 +25,9 @@ public class ContextFactory {
                  throws JAXBException {
         try {
             Class cl = classLoader.loadClass(contextPath + "." + "CustomJAXBContext");
-            return (JAXBContext)(cl.newInstance());
-        } catch (ClassNotFoundException e) {
-            throw new JAXBException(e);
-        } catch (java.lang.InstantiationException ie) {
+            return (JAXBContext)(cl.getConstructor().newInstance());
+        } catch (ReflectiveOperationException ie) {
             throw new JAXBException(ie);
-        } catch (java.lang.IllegalAccessException ae) {
-            throw new JAXBException(ae);
         }
     }
 }

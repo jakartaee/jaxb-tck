@@ -43,9 +43,9 @@ public class maxInclusive1_ValidateCTTest extends GeneratedCodeTestSupport {
 
 
 
-    final Integer[] validValues = {new Integer("1")};
-    final Integer[] invalidValues = {new Integer("0"), new Integer("2"), 
-                                        new Integer(Integer.MIN_VALUE), new Integer(Integer.MAX_VALUE)};
+    final Integer[] validValues = {Integer.valueOf("1")};
+    final Integer[] invalidValues = {Integer.valueOf("0"), Integer.valueOf("2"),
+            Integer.valueOf(Integer.MIN_VALUE), Integer.valueOf(Integer.MAX_VALUE)};
 
     JAXBElement<Integer> elemObj;
 
@@ -114,7 +114,7 @@ public class maxInclusive1_ValidateCTTest extends GeneratedCodeTestSupport {
     @Test
     public void Validate003() throws Exception {
 
-            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaPositiveIntegerMaxInclusive1(new Integer("1"));
+            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaPositiveIntegerMaxInclusive1(Integer.valueOf("1"));
 
         testValid();
     }
@@ -130,7 +130,7 @@ public class maxInclusive1_ValidateCTTest extends GeneratedCodeTestSupport {
     @Test
     public void Validate004() throws Exception {
 
-            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaPositiveIntegerMaxInclusive1(new Integer("1"));
+            elemObj = (JAXBElement<Integer>)(new ObjectFactory()).createNISTSchemaPositiveIntegerMaxInclusive1(Integer.valueOf("1"));
 
         testInvalid();
     }

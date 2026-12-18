@@ -44,7 +44,7 @@ public class maxInclusive4_GetSetCTTest extends GeneratedCodeTestSupport {
         super("ee.jakarta.tck.xml.bind.schema2java.float_.maxinclusive.maxinclusive_4", "maxInclusive-4.xsd", "maxInclusive-4.xsd");
     }
 
-    static strictfp boolean equal(float a, float b) { return a == b; };
+    static boolean equal(float a, float b) { return a == b; };
 
     /**
      * NIST XML float maxInclusive-4.xsd, unmarshalled content tree GetSet test
