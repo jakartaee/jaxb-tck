@@ -63,7 +63,7 @@ mvn org.apache.maven.plugins:maven-install-plugin:3.2.0:install-file \
 # TCK commons sources jar
 mvn org.apache.maven.plugins:maven-install-plugin:3.2.0:install-file \
 -Dfile=jakarta.xml.bind-tck-commons-"$VERSION"-sources.jar -DgroupId=jakarta.xml.bind \
--DartifactId=jakarta.xml.bind-tck-commons-sources -Dversion="$VERSION" -Dpackaging=jar
+-DartifactId=jakarta.xml.bind-tck-commons -Dclassifier=sources -Dversion="$VERSION" -Dpackaging=jar
 
 declare -a TYPES=("api" "java2schema" "schema2java" "schema_bind" "xmlschema")
 
@@ -81,5 +81,5 @@ for TYPE in "${TYPES[@]}"; do
   # TCK tests sources jar
   mvn org.apache.maven.plugins:maven-install-plugin:3.2.0:install-file \
   -Dfile=jakarta.xml.bind-tck-tests-$TYPE-"$VERSION"-sources.jar -DgroupId=jakarta.xml.bind \
-  -DartifactId=jakarta.xml.bind-tck-tests-$TYPE-sources -Dversion="$VERSION" -Dpackaging=jar
+  -DartifactId=jakarta.xml.bind-tck-tests-$TYPE -Dclassifier=sources -Dversion="$VERSION" -Dpackaging=jar
 done

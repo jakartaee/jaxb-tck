@@ -355,7 +355,8 @@ installation instructions. See <<installation>> for instructions on installing t
 See <<setup-and-configuration>> for
 details about the following steps.
 a.  Set up your shell environment.
-b.  Set the required System properties.
+b.  Select the implementation under test and, if needed, change the
+configuration properties.
 3.  Test the {TechnologyShortName} {TechnologyVersion} implementation. +
 Test the {TechnologyShortName} implementation installation by running
 the test suite.  See <<executing-tests>>.

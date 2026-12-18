@@ -38,7 +38,7 @@ endif::[]
 //
 // Test selections used in examples in ch05-using.adoc.
 :singleTestExample: JAXBContextTest
-:subsetTestExample: ee.jakarta.tck.xml.bind.api.JAXBContext.*
+:subsetTestExample: ee.jakarta.tck.xml.bind.api.JAXBContext.**
 :sigTestExample: SignatureTest
 // Define this attribute (uncomment it) if the TCK needs the rebuild appendix.
 // :rebuild:

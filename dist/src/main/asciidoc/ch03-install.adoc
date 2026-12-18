@@ -54,11 +54,16 @@ a.  Copy or download the {TechnologyShortName} TCK software to your
 local system. +
 You can obtain the {TechnologyShortName} TCK software from the
 Jakarta EE site {SpecificationURL}.
-b.  Use the `unzip` command to extract the bundle in the directory of
-your choice: +
-`unzip {TCKPackageName}` +
+b.  Change to the directory of your choice and extract the bundle
+there with the `unzip` command: +
+`unzip <path>/{TCKPackageName}` +
 This creates the `jakarta-xml-bind-tck` directory, referred to as
 `<{TechnologyTCKHomeEnv}>` in this guide.
+c.  Install the TCK artifacts into your local Maven repository, unless
+they are available from a Maven repository that you use: +
+`<{TechnologyTCKHomeEnv}>/artifacts/artifact-install.sh` +
+Without them, `mvn verify` in `bin` fails with a "Non-resolvable import
+POM" error.
 
 .  Install a {TechnologyShortName} {TechnologyVersion} Compatible
 Implementation. +
