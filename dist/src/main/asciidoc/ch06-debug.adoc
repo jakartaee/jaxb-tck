@@ -19,7 +19,9 @@ Maven Surefire reports each test as one of:
 * Failure: the test ran and an assertion did not hold.
 * Error: the test ran and threw an unexpected exception. Many errors
   with the same exception usually point to a configuration problem.
-* Skipped: the test is on the Exclude List.
+* Skipped: the test did not run, for example because an assumption did
+  not hold. Excluded tests are not run and do not appear in the reports
+  at all.
 
 Surefire prints a summary for each module and writes the reports to
 `target/surefire-reports` of the module that ran the tests (for example

@@ -41,14 +41,22 @@ mvn verify -pl tck-tests-api -Dtest={singleTestExample}
 mvn verify -pl tck-tests-api -Dtest={singleTestExample}#<method>
 ----
 
+The names of the test methods are in the reports of an earlier run
+(`TEST-*.xml` in `target/surefire-reports`, see <<test-reports>>) and
+in the `-sources.jar` files in `<{TechnologyTCKHomeEnv}>/artifacts`.
+
 [[to-run-a-subset-of-tests]]
 ==== To Run a Subset of Tests
 
 [source,subs="attributes+"]
 ----
 cd <{TechnologyTCKHomeEnv}>/bin
-mvn verify -pl tck-tests-api -Dtest={subsetTestExample}
+mvn verify -pl tck-tests-api '-Dtest={subsetTestExample}'
 ----
+
+`**` matches the classes of a package and its subpackages. Quote a
+pattern with `*`, otherwise shells such as zsh expand it before Maven
+sees it.
 
 [[to-run-signature-tests]]
 ==== To Run the Signature Tests

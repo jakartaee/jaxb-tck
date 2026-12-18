@@ -17,7 +17,9 @@ Look at the Surefire reports in `target/surefire-reports` of the module
 that ran the test (for example `bin/tck-tests-api`). The `.txt` file of
 a test class shows the failure message and stack trace, and the
 `-output.txt` file, if present, contains what the test printed.
-Rerun only the failing class with `mvn verify -Dtest=<TestClass>`.
+Rerun only the failing class with
+`mvn verify -pl <test group> -Dtest=<TestClass>` in `bin`, for example
+`mvn verify -pl tck-tests-api -Dtest=JAXBContextTest`.
 See <<debugging-test-problems>> for more information.
 
 [[how-do-i-restart-a-crashed-test-run]]
