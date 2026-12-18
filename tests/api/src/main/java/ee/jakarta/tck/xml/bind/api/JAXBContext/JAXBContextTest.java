@@ -293,7 +293,6 @@ public class JAXBContextTest {
 
     }
 
-    // On the exclude list (tests/TCK_Excludes.md): bug 6733227 (ri_spec_bug)
     /**
      * <p>Assertion: IllegalArgumentException - if the parameter contains null (i.e., newInstance(null);)
      *                 properties - provider-specific properties. Can be null, which means the same thing as passing in an empty map.

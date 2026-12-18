@@ -22,10 +22,6 @@
 
     ee.jakarta.tck.xml.bind.api.Binder.BinderCTTest#updateXML003
 
-## 6733227, ri_spec_bug
-
-    ee.jakarta.tck.xml.bind.api.JAXBContext.JAXBContextTest#newInstance008a
-
 ## 6732214, ri_bug
 
     ee.jakarta.tck.xml.bind.schema_bind.bind_factoryMethod.factoryMethod00101m1Test
