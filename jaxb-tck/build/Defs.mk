@@ -55,23 +55,6 @@ BUILD_NAME=b11
 
 #----------------------------------------------------------------------
 
-PSR_COUNT = `/usr/sbin/psrinfo| wc -l`
-JT_MULTIVM_CONCURRENCY.sh=/usr/bin/expr $(PSR_COUNT) \* 3 / 2
-JT_MULTIVM_CONCURRENCY=$(shell $(JT_MULTIVM_CONCURRENCY.sh))
-JT_SINGLEVM_CONCURRENCY=1
-
-#----------------------------------------------------------------------
-
-PARTIAL_TESTS.runtime = \
-    test-runtime-batch-singleJVM.ok \
-    test-runtime-batch-multiJVM.ok
-
-SYSTEM_TESTS.runtime = \
-    test-runtime-batch-singleJVM.ok \
-    test-runtime-batch-multiJVM.ok
-
-#----------------------------------------------------------------------
-
 
 BUILD_ID = jaxb_tck-$(TCK.MM)-$(TCK_MILESTONE)-$(BUILD_NAME)
 
@@ -101,34 +84,34 @@ GENERAL_JAVAG = $(GENERAL_JAVAHOME)/bin/java_g
 PRECOMPILE_JAVAC = $(PRECOMPILE_JAVAHOME)/bin/javac
 PRECOMPILE_JAVA = $(PRECOMPILE_JAVAHOME)/bin/java
 PRECOMPILE_JAR = $(PRECOMPILE_JAVAHOME)/bin/jar
-JAVATEST_JAR_LOC =
-SIGTESTDEV_JAR_LOC =
+JAVATEST_JAR_LOC = $(ABSTOPDIR)/lib
+SIGTESTDEV_JAR_LOC = $(ABSTOPDIR)/lib
 #----------------------------------------------------------------------
 #
 # General Utilities
-AWK = /bin/awk
+AWK = /usr/bin/awk
 BASENAME = /usr/bin/basename
-CHMOD = /bin/chmod
-CAT = /bin/cat
-CP = /bin/cp
-DATE = /bin/date
+CHMOD = /usr/bin/chmod
+CAT = /usr/bin/cat
+CP = /usr/bin/cp
+DATE = /usr/bin/date
 DIRNAME = /usr/bin/dirname
-EGREP = /bin/egrep
-FIND = /bin/find
-GREP = /bin/grep
-KSH = /bin/ksh
-LS = /bin/ls
-MKDIR = /bin/mkdir
-MV = /bin/mv
-NAWK = /usr/local/bin/nawk
+EGREP = /usr/bin/egrep
+FIND = /usr/bin/find
+GREP = /usr/bin/grep
+KSH = /usr/bin/ksh
+LS = /usr/bin/ls
+MKDIR = /usr/bin/mkdir
+MV = /usr/bin/mv
+NAWK = /usr/bin/awk
 PRINTF = /usr/bin/printf
-PS = /bin/ps
-PWD = /bin/pwd
-RM = /bin/rm -rf
-SED = /bin/sed
+PS = /usr/bin/ps
+PWD = /usr/bin/pwd
+RM = /usr/bin/rm -rf
+SED = /usr/bin/sed
 SORT = /usr/bin/sort
 SPLIT = /usr/bin/split
-TAR = /bin/tar
+TAR = /usr/bin/tar
 TEE = /usr/bin/tee
 TEST = /usr/bin/test
 TR = /usr/bin/tr
@@ -180,9 +163,7 @@ EXCLUDE_LIST = $(shell $(EXCLUDE_LIST.sh))
 #----------------------------------------------------------------------
 #
 # Tools
-JTXCHECK = ../jtxcheck
 JAVATEST_JAR = $(TCKDIR)/lib/javatest.jar
-BUGTRAQ_SERVLET = http://javaweb.eng.sun.com/sqe/bugtraq/query
 
 #----------------------------------------------------------------------
 #
@@ -282,17 +263,6 @@ SHARED_MK = $(shell $(SHARED_MK.sh))
 
 # ABSTOPDIR of JCK for integrated XMLB-TCK or ABSTOPDIR of standalone XMLB-TCK
 SHARED_ABSTOPDIR = $(ABSTOPDIR)
-
-# variables for generating source bundle
-SRCBUNDLE_TEMPDIR = $(BUILDAREA)/tempBundle/jaxb
-# files and directories that should not be included into source bundle
-SRCBUNDLE_RMFILES = build.txt COPYRIGHT-javatest.html README-javatest.html ReleaseNotes-javatest.html testsuite.jtt
-SRCBUNDLE_RMFILES += lib linux solaris win32
-SRCBUNDLE_RMFILES += tests/testsuite.jtd doc/javatest
-# release documents that must be include into XMLB-TCK source bundle
-SRCBUNDLE_RELEASE_DOCS =
-SRCBUNDLE_DEST = $(BUILDAREA)/tempBundle
-SRCBUNDLE_ZIP = $(SRCBUNDLE_DEST)/jaxb_tck-ro-src.zip
 
 JAXB_LIBS.sh = for i in `$(LS) -1 $(JAXB_HOME)/mod/*.jar`; do JAXB_LIBS="$$JAXB_LIBS:$$i"; done; echo $$JAXB_LIBS;
 JAXB_LIBS = $(shell $(JAXB_LIBS.sh))

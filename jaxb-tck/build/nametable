@@ -2415,7 +2415,6 @@ build/html.mk
 build/common.properties
 build/default.exclude
 build/lib.mk
-build/jtxcheck.mk
 build/product.mk
 build/sigtest.ant.xml
 build/libs.mk

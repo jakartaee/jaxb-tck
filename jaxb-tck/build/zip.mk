@@ -105,14 +105,3 @@ check-files.lst: $(ZIP.files)
 
 CLEANFILES += check-files.ok check-files.lst
 
-#----------------------------------------------------------------------
-#
-# generate a convenience listing of zip file
-# (used by stats target)
-
-# tck-zip.lst: $(TCKZIP)
-#         $(UNZIP) -l $(TCKZIP) > $@
-#         @echo "+++ List of contents of $(TCKZIP): $@"
-#
-# CLEANFILES += tck-zip.lst
-

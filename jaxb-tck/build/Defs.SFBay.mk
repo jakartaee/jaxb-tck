@@ -35,7 +35,7 @@ PWD = /usr/bin/pwd
 
 
 #Location of JAXB RI that should be tested
-JAXB_HOME =
+JAXB_HOME ?= $(ABSTOPDIR)/../jaxb-ri
 
 #used for ant tasks from the build
 #JAXB_20_RI_HOME=
@@ -44,7 +44,8 @@ JAXB_HOME =
 
 #SIGTEST_WORKSPACE=../../jck-sigtest13
 #JAXB_SIGTEST_WS=../../jaxb-sigtest
-SIGTEST_DIST = 
+# relative to jaxb-tck/build: sigtest.ant.xml reads this value as is
+SIGTEST_DIST = ..
 
 #----------------------------------------------------------------------
 #
@@ -65,10 +66,10 @@ PRECOMPILE_JAVAHOME = $(GENERAL_JAVAHOME)
 #
 JAVAHOME_6 = ${JAVA_HOME}
 
-ANT_HOME =
+ANT_HOME ?= /usr/share/ant
 #location of misc. tools
 UNZIP = /usr/bin/unzip
-ZIP = /bin/zip
+ZIP = /usr/bin/zip
 PERL = /usr/bin/perl
 
 #----------------------------------------------------------------------
@@ -81,11 +82,5 @@ PERL = /usr/bin/perl
 # JAXP libraries directory
 JAXPLIBS_DIR_SCA.sh = cd /; $(PWD)
 JAXPLIBS_DIR = $(shell $(JAXPLIBS_DIR_SCA.sh))
-
-PARTIAL_TESTS.runtime = \
-	test-runtime-batch-singleJVM.ok
-
-SYSTEM_TESTS.runtime = \
-	test-runtime-batch-singleJVM.ok
 
 
