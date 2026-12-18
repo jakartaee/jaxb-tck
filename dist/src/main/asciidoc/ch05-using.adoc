@@ -70,6 +70,32 @@ mvn verify -pl tck-tests-api -Dtest={sigTestExample}
 To run one whole test group, use `-pl` alone, for example
 `mvn verify -pl tck-tests-java2schema`.
 
+[[running-excluded-tests]]
+==== To Run Excluded Tests or Use Another Exclude List
+
+The runner passes `{excludeListFileName}` to Maven Surefire as its
+excludes file. Each excluded test class or test is on a line of its
+own, indented by 4 spaces, for example
+`ee.jakarta.tck.xml.bind.api.Binder.BinderCTTest#updateXML003`. All
+other lines start with `#`.
+
+* `-Dtest` selects tests directly and ignores the exclude list.
+* `-Dsurefire.excludesFile=<absolute path>` uses another list in the
+same format. The names in it are not checked.
+* `-Dsurefire.excludesFile=<absolute path of an empty file>` runs
+without an exclude list.
+* To run only the excluded tests, use the exclude list as the includes
+file, and no excludes file:
+
+[source,subs="attributes+"]
+----
+cd <{TechnologyTCKHomeEnv}>/bin
+mvn verify -Dsurefire.includesFile=<{TechnologyTCKHomeEnv}>/{excludeListFileName} -Dsurefire.excludesFile=<absolute path of an empty file> -Dsurefire.failIfNoTests=false
+----
+
+The results of excluded tests do not count for certification, see
+<<exclude-lists>>.
+
 [[running-the-tck-against-another-compatible-implementation]]
 === Running the TCK Against Another Compatible Implementation
 

@@ -35,6 +35,7 @@ ${revisiondate}
   - [Restored and Removed Tests](#restored-and-removed-tests)
   - [Rewritten Tests (JAXB 1.0 Test Code)](#rewritten-tests-jaxb-10-test-code)
   - [Known Differences from the JavaTest Version](#known-differences-from-the-javatest-version)
+  - [Number of Tests Compared with the JavaTest Version](#number-of-tests-compared-with-the-javatest-version)
 - [Known Issues](#known-issues)
   - [Known Spec Deviations](#known-spec-deviations)
   - [Known Limitations](#known-limitations)
@@ -176,6 +177,21 @@ None of these differences changes a test result with the Eclipse Implementation 
     - The TCK compiles the generated classes itself, in the JVM of the test class.
     - So an implementation whose tool exists only as a class can no longer run it in a separate process for each call.
 - **History in Git:** for 8 of the moved files, `git log --follow` leads to another file with the same content. 2 files that are shared with tests that were not migrated are copies and start without history.
+
+### Number of Tests Compared with the JavaTest Version
+
+The JavaTest version counted a test description as one test, even when it ran several cases. JUnit counts every case as a test. Excluded tests are not counted on either side.
+
+| Test group | JavaTest version | JUnit | Why the numbers differ |
+|---|---:|---:|---|
+| api | 70 (348 cases) | 355 | One test per case. The 36 runs of the validation checker are 6 tests. `newInstance008a` is enabled again. |
+| java2schema | 666 (818 cases) | 840 | One test per case, at run time and with schemagen (411 + 411). 4 tests of `NameSpace015` that JavaTest never ran, 18 new default mapping tests. |
+| schema2java | 723 (1,138 cases) | 1,206 | One test per case; a validation check that JavaTest ran for the same document in several tests runs once (995 tests). 212 rewritten JAXB 1.0 tests, of which `GetSet006` is excluded. |
+| schema_bind | 177 (323 cases) | 177 | The same 177 tests. JavaTest counted 323 cases in them, JUnit runs these as checks inside the tests. |
+| xml_schema / xmlschema | 22,988 (33,126 cases) | 22,998 | 7 tests that the JavaTest build lost because their pages had an unescaped `&` or `<` (`mgEa008`, `mgEb008`, `mgHa008`, `mgHb008`, `notatG003`, 2 of `reG8`). 5 restored tests, of which `annotA013` and `annotA014` are excluded. A document test is one test with three checks (unmarshal, marshal, compare), not three cases. |
+| **All** | **24,624** | **25,576** | |
+
+See [Restored and Removed Tests](#restored-and-removed-tests) and [Rewritten Tests](#rewritten-tests-jaxb-10-test-code) for the single tests, and [Known Spec Deviations](#known-spec-deviations) for the excluded ones.
 
 ## Known Issues
 

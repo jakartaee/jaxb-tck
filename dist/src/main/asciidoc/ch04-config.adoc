@@ -140,6 +140,10 @@ and must be on the class path of the tests, for example in one of the
 artifacts above. Alternatively, `jakarta.xml.bind.tck.xjc` and
 `jakarta.xml.bind.tck.schemagen` give the commands that run the tools.
 
+The TCK jars are not modules. Put them, the {TechnologyShortName} API
+and the implementation on the class path of the tests, not on the
+module path. The project in `bin` does this.
+
 If the implementation isn't available from a Maven repository, use the
 `jaxb-dist` or `moxy-dist` profile as a template instead. They take the
 implementation's jars from a directory (`additionalClasspathElements`
@@ -208,3 +212,11 @@ use `-Dtest` without `-pl`, see <<running-a-subset-of-the-tests>>.
 A command is split into words at white space. A word that contains
 spaces goes in double or single quotes, for example
 `/bin/sh "/opt/My XMLB/bin/xjc.sh"`.
+
+The TCK appends the options and files of each call to the command,
+for example `-p <package> -d <directory> <schemas>` for the schema
+compiler and `-d <directory> <sources>` for the schema generator.
+Exit code 0 means that the tool succeeded, any other exit code that it
+failed: a negative test expects a failure, all other tests fail with
+it. Exit codes 126 and 127 (the command cannot be run or is not
+found) fail the test as a configuration error.
