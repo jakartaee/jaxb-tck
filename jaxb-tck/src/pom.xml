@@ -25,13 +25,13 @@
     <parent>
         <groupId>org.eclipse.ee4j</groupId>
         <artifactId>project</artifactId>
-        <version>2.0.3</version>
+        <version>2.0.6</version>
         <relativePath/>
     </parent>
 
     <groupId>jakarta.xml.bind</groupId>
     <artifactId>tck-project</artifactId>
-    <version>4.0.4</version>
+    <version>4.0.5</version>
     <packaging>pom</packaging>
     <name>XML Binding TCK Project</name>
     <description>XML Binding TCK Project</description>
@@ -77,7 +77,7 @@
         <maven.compiler.testRelease>${maven.compiler.release}</maven.compiler.testRelease>
         <vendor.name>Eclipse Foundation</vendor.name>
 
-        <asciidoctorj.maven.plugin.version>3.2.0</asciidoctorj.maven.plugin.version>
+        <asciidoctorj.maven.plugin.version>2.2.6</asciidoctorj.maven.plugin.version>
         <asciidoctorj.pdf.version>2.3.23</asciidoctorj.pdf.version>
         <jbake.maven.plugin.version>2.7.0</jbake.maven.plugin.version>
         <checkstyle.version>13.4.2</checkstyle.version>

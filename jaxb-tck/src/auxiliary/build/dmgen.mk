@@ -1,4 +1,5 @@
 #
+# Copyright (c) 2026 Contributors to the Eclipse Foundation.
 # Copyright (c) 2018, 2020 Oracle and/or its affiliates. All rights reserved.
 #
 # This program and the accompanying materials are made available under the
@@ -29,8 +30,6 @@ LIB=/set/java/re/jct-tools/3.2.2/latest/binaries/lib
 JAXB_HOME=/java/re/jaxb/2.1.2/promoted/fcs/latest/binaries
 
 CLASSPATH = ${LIB}/jtlegacy.jar:${LIB}/javatest.jar
-#JAXB_CLASSPATH.sh = (fl=`find $(JAXB_HOME)/mod -name '*.jar' -print` ; echo $$fl) | sed -e 's/ /:/g'
-#JAXB_CLASSPATH = ${JAXB_CLASSPATH.sh:sh}
 
 # target for DefaultMappingTests
 DefaultMappingTest : ${TCKROOT}/tests/java2schema/DefaultMapping/DefaultMappingTest.test.xml
