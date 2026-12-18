@@ -38,12 +38,20 @@
         <revisiondate>${maven.build.timestamp}</revisiondate>
 
 
-        <tck.ci.name>Eclipse JAXB</tck.ci.name>
+        <!-- Values for the user guide, README.md and RELEASE-NOTES.md. The tck.*Version properties come from
+             the parse-version execution, so a new project version changes the docs without editing them. -->
+        <tck.spec.version>${tck.majorVersion}.${tck.minorVersion}</tck.spec.version>
+        <tck.version>${tck.majorVersion}.${tck.minorVersion}.${tck.incrementalVersion}</tck.version>
+        <tck.spec.url>https://jakarta.ee/specifications/xml-binding/${tck.majorVersion}.${tck.minorVersion}</tck.spec.url>
+        <tck.ci.name>Eclipse Implementation of JAXB</tck.ci.name>
         <tck.ci.url>https://projects.eclipse.org/projects/ee4j.jaxb-impl</tck.ci.url>
-        <tck.ci.version>4.0.10</tck.ci.version>
+        <tck.ci.version>${jaxb-ri.version}</tck.ci.version>
+        <tck.mailing.list>jaxb-dev@eclipse.org</tck.mailing.list>
+        <tck.java.version>${maven.compiler.release}</tck.java.version>
+        <tck.maven.version>3.9.0</tck.maven.version>
+        <tck.package.name>${project.build.finalName}.zip</tck.package.name>
         <!-- EclipseLink MOXy, for the profiles moxy and moxy-dist of the runner in bin/ -->
         <moxy.version>6.0.0-M1</moxy.version>
-        <tck.spec.url>https://jakarta.ee/specifications/xml.bind/${tck.majorVersion}.${tck.minorVersion}/</tck.spec.url>
     </properties>
 
     <dependencies>
@@ -214,13 +222,22 @@
                         <sectanchors>true</sectanchors>
                         <sourceDirectory>${basedir}/src/main/asciidoc</sourceDirectory>
                         <status>${status}</status>
+                        <!-- values from the build, see the tck.* properties -->
+                        <TechnologyVersion>${tck.majorVersion}.${tck.minorVersion}</TechnologyVersion>
+                        <TechnologyTCKVersion>${project.version}</TechnologyTCKVersion>
+                        <TechnologyCI>${tck.ci.name}</TechnologyCI>
+                        <TechnologyCIURL>${tck.ci.url}</TechnologyCIURL>
+                        <SpecificationURL>https://jakarta.ee/specifications/xml-binding/${tck.majorVersion}.${tck.minorVersion}</SpecificationURL>
+                        <SpecificationInquiryList>mailto:${tck.mailing.list}[${tck.mailing.list}]</SpecificationInquiryList>
+                        <SEversion>${maven.compiler.release}</SEversion>
+                        <MavenVersion>${tck.maven.version}</MavenVersion>
+                        <JunitVersion>${junit.version}</JunitVersion>
+                        <TCKPackageName>${project.build.finalName}.zip</TCKPackageName>
                     </attributes>
                     <resources>
                         <resource>
                             <directory>${basedir}/src/main/asciidoc</directory>
                             <excludes>
-                                <exclude>**/*.inc</exclude>
-                                <exclude>README</exclude>
                                 <exclude>images/**</exclude>
                             </excludes>
                         </resource>

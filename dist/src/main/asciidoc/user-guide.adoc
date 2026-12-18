@@ -13,18 +13,21 @@ ifdef::backend-pdf[]
 :numbered:
 :title-logo-image: image:jakarta_ee_logo_schooner_color_stacked_default.png[pdfwidth=4.25in,align=right]
 endif::[]
-:xrefstyle: short
+:xrefstyle: full
 
 :TechnologyFullName: Jakarta XML Binding
 :TechnologyShortName: XML Binding
 :LegacyAcronym: JAXB
-:TechnologyVersion: 4.1
-:TechnologyRI: Eclipse Implementation of JAXB 4.0.0
-:TechnologyRIURL: https://projects.eclipse.org/projects/ee4j.jaxb-impl
-:SpecificationURL: https://jakarta.ee/specifications/xml-binding/4.1
-:TCKInquiryList: mailto:jaxb-dev@eclipse.org[jaxb-dev@eclipse.org]
-:SpecificationInquiryList: mailto:jaxb-dev@eclipse.org[jaxb-dev@eclipse.org]
 :techID: XmlBinding
+// Set by the build (dist/pom.xml, asciidoctor-maven-plugin attributes):
+// TechnologyVersion, TechnologyTCKVersion, TechnologyCI, TechnologyCIURL,
+// SpecificationURL, SpecificationInquiryList, SEversion, MavenVersion, JunitVersion, TCKPackageName
+// The environment variable used to specify the home directory of the TCK.
+:TechnologyTCKHomeEnv: TCK_HOME
+:excludeListFileName: TCK_Excludes.md
+// W3C XML Schema 1.0 recommendation, cited as [XSD Part 1][XSD Part 2] in ch02-rules.adoc
+:XSDPart1URL: https://www.w3.org/TR/xmlschema-1/
+:XSDPart2URL: https://www.w3.org/TR/xmlschema-2/
 // Define this attribute (uncomment it) if the TCK includes no API tests.  (Rare.)
 // :no-api-tests:
 // Define this attribute (uncomment it) if the TCK includes end-to-end tests.
@@ -33,25 +36,14 @@ endif::[]
 // (Common Annotations only)
 // :subset-allowed:
 //
-// The environment variable used to specify the home directory
-// for the technology.  Used in config.inc.
-:TechnologyHomeEnv: JAXB_HOME
-// Java SE version required.
-:SEversion: 17+
-:JavaTestVersion: 5.0
-:jtiSuffix: .jti
-:jteFileName: ${TS_HOME}/lib/javasoft-multiJVM.jti
-:jtxFileName: ${TS_HOME}/lib/jaxb_tck40.jtx
-:TCKPackageName: jakarta-xml-binding-tck-4.1.0-SNAPSHOT.zip
-// Directory names used in examples in using.adoc.
-:sigTestDirectoryExample: ${TS_HOME}/tests/api/signaturetest/jaxb
-:singleTestDirectoryExample: ${TS_HOME}/tests/api/jakarta_xml/bind/JAXBContext
-:subsetTestDirectoryExample: ${TS_HOME}/tests/api/jakarta_xml/bind
+// Test selections used in examples in ch05-using.adoc.
+:singleTestExample: JAXBContextTest
+:subsetTestExample: ee.jakarta.tck.xml.bind.api.JAXBContext.*
+:sigTestExample: SignatureTest
 // Define this attribute (uncomment it) if the TCK needs the rebuild appendix.
 // :rebuild:
-:JAXBContextJavaDocURL: https://javadoc.io/doc/jakarta.xml.bind/jakarta.xml.bind-api/latest/jakarta.xml.bind/jakarta/xml/bind/JAXBContext.html
 
-= Jakarta XML Binding TCK User's Guide for Technology Implementors
+= Jakarta XML Binding TCK User's Guide
 
 :sectnums!:
 include::title.adoc[]

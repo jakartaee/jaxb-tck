@@ -1,52 +1,62 @@
-[[GBFYD]]
-
-
-[[a-frequently-asked-questions]]
-A Frequently Asked Questions
-----------------------------
+[appendix]
+[[frequently-asked-questions]]
+== Frequently Asked Questions
 
 This appendix contains the following questions.
 
-* link:#GBFYQ[Where do I start to debug a test failure?]
-* link:#GBFYR[How do I restart a crashed test run?]
-* link:#GBFWU[What would cause tests be added to the exclude list?]
+* <<where-do-i-start-to-debug-a-test-failure,Where do I start to debug a test failure?>>
+* <<how-do-i-restart-a-crashed-test-run,How do I restart a crashed test run?>>
+* <<why-are-some-tests-excluded,Why are some tests excluded?>>
+* <<a-test-fails-with-a-timeout,A test fails with a timeout. What can I do?>>
+* <<where-are-temporary-files-written,Where are temporary files written?>>
 
-[[GBFYQ]][[a.1-where-do-i-start-to-debug-a-test-failure]]
+[[where-do-i-start-to-debug-a-test-failure]]
+=== Where do I start to debug a test failure?
 
-A.1 Where do I start to debug a test failure?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Look at the Surefire reports in `target/surefire-reports` of the module
+that ran the test (for example `bin/tck-tests-api`). The `.txt` file of
+a test class shows the failure message and stack trace, and the
+`-output.txt` file, if present, contains what the test printed.
+Rerun only the failing class with `mvn verify -Dtest=<TestClass>`.
+See <<debugging-test-problems>> for more information.
 
-From the JavaTest GUI, you can view recently run tests using the Test
-Results Summary, by selecting the red Failed tab or the blue Error tab.
-See link:debug.html#GBFUV[Chapter 6, "Debugging Test Problems,"] for more
-information.
+[[how-do-i-restart-a-crashed-test-run]]
+=== How do I restart a crashed test run?
 
-[[GBFYR]][[a.2-how-do-i-restart-a-crashed-test-run]]
+Each test class runs in its own JVM, so a crash ends only that class.
+Maven stops after the module with failures; to continue from that
+module run `mvn verify -rf :<artifactId>`, for example
+`-rf :jakarta.xml.bind-tck-impl-tests-java2schema`. To rerun a single
+class, use `-Dtest=<TestClass>` in its module directory. Each run
+replaces the reports in `target`, so keep a copy of earlier reports
+if you need them.
 
-A.2 How do I restart a crashed test run?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[why-are-some-tests-excluded]]
+=== Why are some tests excluded?
 
-If you need to restart a test run, you can figure out which test crashed
-the test suite by looking at the `harness.trace` file. The
-`harness.trace` file is in the report directory that you supplied to the
-JavaTest GUI or parameter file. Examine this trace file, then change the
-JavaTest GUI initial files to that location or to a directory location
-below that file, and restart. This will overwrite only `.jtr` files that
-you rerun. As long as you do not change the value of the GUI work
-directory, you can continue testing and then later compile a complete
-report to include results from all such partial runs.
+The tests listed in `{excludeListFileName}`, at the root of the TCK
+bundle, are skipped: the runner passes the file to Maven Surefire as
+its excludes file. A test is excluded when:
 
-[[GBFWU]][[a.3-what-would-cause-tests-be-added-to-the-exclude-list]]
+* an error in a compatible implementation does not allow the test to
+  execute properly,
+* an error in the specification that was used as the basis of the test
+  has been discovered,
+* an error in the test has been discovered.
 
-A.3 What would cause tests be added to the exclude list?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Tests are excluded only through the challenge process, see
+<<tck-test-appeals-steps>>. Do not edit the file to skip other tests.
+Note that `-Dtest=` selects tests directly and also runs excluded ones.
 
-The JavaTest exclude file (+{jtxFileName}+) contains all tests that are not
-required to be run. The following is a list of reasons for a test to be
-included in the Exclude List:
+[[a-test-fails-with-a-timeout]]
+=== A test fails with a timeout. What can I do?
 
-* An error in a compatible implementation that does not allow the test to
-execute properly has been discovered.
-* An error in the specification that was used as the basis of the test
-has been discovered.
-* An error in the test has been discovered.
+Each test has a default timeout of 10 minutes. On a slow machine, raise
+it with `-Dtck.timeout="<n> m"`, for example `mvn verify -Dtck.timeout="20 m"`.
+
+[[where-are-temporary-files-written]]
+=== Where are temporary files written?
+
+By default, tests write temporary files to `target/tmp` of the module
+that runs them. Run with `-Dtck.tmpdir=` to use the temporary directory
+of the system instead.

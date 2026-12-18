@@ -38,9 +38,10 @@
     <fileSets>
         <fileSet>
             <directory>${project.basedir}/src/main/resources</directory>
-            <outputDirectory>docs</outputDirectory>
+            <outputDirectory></outputDirectory>
             <includes>
                 <include>README.md</include>
+                <include>RELEASE-NOTES.md</include>
             </includes>
             <filtered>true</filtered>
         </fileSet>
