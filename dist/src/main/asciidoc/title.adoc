@@ -1,27 +1,27 @@
-Technology Compatibility Kit User's Guide for {TechnologyFullName}
+Jakarta XML Binding TCK User's Guide
 
-Release {TechnologyVersion} for Jakarta EE
+Version: {TechnologyVersion}
 
-{revdate}
+ifeval::["{status}" != ""]
+Status: {status}
+endif::[]
+ifeval::["{status}" == ""]
+Status: Final Release
+endif::[]
 
-[[sthref1]]
+Release: {revdate}
 
 '''''
 
-Technology Compatibility Kit User's Guide for {TechnologyFullName},
-Release {TechnologyVersion} for Jakarta EE
-
-Copyright © 2017, 2020 Oracle and/or its affiliates. All rights reserved.
+Copyright (c) 2017, 2026 Contributors to the Eclipse Foundation.
 
 This program and the accompanying materials are made available under
 the terms of the Eclipse Public License v. 2.0, which is available at
-http://www.eclipse.org/legal/epl-2.0.
+https://www.eclipse.org/legal/epl-2.0/.
 
 SPDX-License-Identifier: EPL-2.0
 
 Oracle and Java are registered trademarks of Oracle and/or its
 affiliates. Other names may be trademarks of their respective owners.
-
-include::title.inc[]
 
 

@@ -1,58 +1,46 @@
-[[GBFSN]]
-
-
 [[procedure-for-certification]]
-2 Procedure for Certification
------------------------------
+== Procedure for Certification
 
 This chapter describes the compatibility testing procedure and
 compatibility requirements for {TechnologyFullName}.
 This chapter contains the following sections:
 
-* link:#CJAFFDGI[Certification Overview]
-* link:#CJAFGIGG[Compatibility Requirements]
-* link:#CJAIIBDJ[Test Appeals Process]
-* link:#CJAJECIE[Specifications for {TechnologyFullName}]
-* link:#CJABAHGI[Libraries for {TechnologyFullName}]
+* <<certification-overview,Certification Overview>>
+* <<compatibility-requirements,Compatibility Requirements>>
+* <<test-appeals-process,Test Appeals Process>>
+* <<specifications-for-technology,Specifications for {TechnologyFullName}>>
+* <<libraries-for-technology,Libraries for {TechnologyFullName}>>
 
-[[CJAFFDGI]][[certification-overview]]
+[[certification-overview]]
+=== Certification Overview
 
-2.1 Certification Overview
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The certification process for {technologyShortName} {TechnologyVersion}
+The certification process for {TechnologyShortName} {TechnologyVersion}
 consists of the following activities:
 
 * Install the appropriate version of the Technology Compatibility Kit
 (TCK) and execute it in accordance with the instructions in this User's
 Guide.
 * Ensure that you meet the requirements outlined in
-link:#CJAFGIGG[Compatibility Requirements] below.
+<<compatibility-requirements,Compatibility Requirements>> below.
 * Certify to the Eclipse Foundation that you have finished
 testing and that you meet all of the compatibility requirements,
 as required by the Eclipse Foundation TCK License.
 
-[[CJAFGIGG]][[compatibility-requirements]]
-
-2.2 Compatibility Requirements
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[compatibility-requirements]]
+=== Compatibility Requirements
 
 The compatibility requirements for {TechnologyShortName}
 {TechnologyVersion} consist of meeting the requirements set forth by
 the rules and associated definitions contained in this section.
 
-[[sthref4]][[definitions]]
-
-2.2.1 Definitions
-^^^^^^^^^^^^^^^^^
+[[definitions]]
+==== Definitions
 
 These definitions are for use only with these compatibility requirements
 and are not intended for any other purpose.
 
-[[sthref5]][[sthref6]]
-
-Table 2-1 Definitions 
-
+[[definitions-table]]
+.Definitions
 [width="100%",cols="25%,75%",options="header",]
 |=======================================================================
 |Term |Definition
@@ -82,8 +70,8 @@ specification and which contains configuration information for a set of
 Java classes, archive, or other feature defined in the specification.
 
 |Conformance Tests |All tests in the Test Suite for an indicated
-Technology Under Test, as released and distributed by the 
-Eclipse Foundation, excluding those tests on the 
+Technology Under Test, as released and distributed by the
+Eclipse Foundation, excluding those tests on the
 published Exclude List for the Technology Under Test.
 
 |Container |An implementation of the associated Libraries, as specified
@@ -188,14 +176,28 @@ the Maintenance Lead as applicable to a given Version of the Technology.
 |Version |A release of the Technology, as produced through the
 Jakarta EE Specification Process (JESP).
 
-include::defns.inc[]
+|Schema Compiler |A schema compiler generates Java source files or
+compiled classes that represent XML data described by W3C XML Schema
+recommendation [link:{XSDPart1URL}[XSD Part 1]][link:{XSDPart2URL}[XSD Part 2]].
+
+|Schema Compiler Output |The output of a Schema Compiler intended to be
+run in combination with the Libraries.
+
+|Schema Generator |A software development tool that maps a set of
+existing Java sources or class files to Schema Generator Output. The
+mapping is described by program annotations. The Schema Generator can
+be invoked directly by a programmer without programming.
+
+|Schema Generator Output |The output of a Schema Generator intended to be
+a W3C XML Schema defined in the XML Schema recommendation
+[link:{XSDPart1URL}[XSD Part 1]][link:{XSDPart2URL}[XSD Part 2]]. The output of a Schema Generator that is in
+the format defined by the W3C XML Schema recommendation
+[link:{XSDPart1URL}[XSD Part 1]][link:{XSDPart2URL}[XSD Part 2]].
 |=======================================================================
 
 
-[[sthref7]][[rules-for-products]]
-
-2.2.2 Rules for {TechnologyFullName} Products
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[rules-for-products]]
+==== Rules for {TechnologyFullName} Products
 
 The following rules apply for each version of an operating system,
 software component, and hardware platform Documented as supporting the
@@ -232,14 +234,13 @@ exempted from these compatibility rules.
 testing requirements defined here, except the signature tests.
 
 *{techID}2* Some Conformance Tests may have properties that may be changed.
-Properties that can be changed are identified in the configuration
-interview. Properties that can be changed are identified in the JavaTest
-Environment (.jte) files in the Test Suite
-installation. Apart from changing such properties and other allowed
+Properties that can be changed are the properties of the Maven
+projects in the `bin` directory of the Test Suite, described in
+<<setup-and-configuration>>. Apart from changing such properties and other allowed
 modifications described in this User's Guide (if any), no source or
 binary code for a Conformance Test may be altered in any way without
 prior written permission. Any such allowed alterations to the
-Conformance Tests will be provided via the Jakarta EE Specification Project 
+Conformance Tests will be provided via the Jakarta EE Specification Project
 website and apply to all vendor compatible implementations.
 
 *{techID}3* The testing tools supplied as part of the Test Suite or as
@@ -289,12 +290,80 @@ compliance.
 *{techID}9* The functional programmatic behavior of any binary class or
 interface must be that defined by the Specifications.
 
-include::rules.inc[]
+==== Rules for Products that include Support for Software Development
 
-[[CJAIIBDJ]][[test-appeals-process]]
+The following Rules, in addition to the Rules for {TechnologyShortName}
+{TechnologyVersion} Products, apply for each version of an operating
+system, software component, and hardware platform Documented as
+supporting the Product:
 
-2.3 Test Appeals Process
-~~~~~~~~~~~~~~~~~~~~~~~~
+*{techID}SD1* For each Product Configuration that causes the Schema
+Compiler to produce Schema Compiler Output, the Product must be able to
+satisfy all applicable compatibility requirements, including passing
+all Conformance Tests, except only as specifically exempted by these
+Rules.
+
+*{techID}SD2* For each Product Configuration that causes the Schema
+Compiler to produce Schema Compiler Output, in cases where such Schema
+Compiler Output contains only value classes, that Schema Compiler
+Output, when combined with the XML Binding Compatible Implementation
+Libraries, must execute properly when run on all Java SE Reference Runtime
+versions that correspond to versions of Java SE Documented as supporting
+the Product.
+
+*{techID}SD3* The Schema Compiler must not produce Schema Compiler
+Output from schema that do not conform to the W3C XML Schema
+recommendation [link:{XSDPart1URL}[XSD Part 1]][link:{XSDPart2URL}[XSD Part 2]].
+
+*{techID}SD3.1* The Schema Compiler in non-default Product
+Configurations may produce Schema Compiler Output when an XML Schema
+contains constructs for which a binding has not been defined by the
+Specification.
+
+*{techID}SD3.2* The Schema Compiler in non-default Product
+Configurations may produce Schema Compiler Output when a custom binding
+declaration is encountered.
+
+*{techID}SD4* The Schema Compiler Output of the Schema Compiler must be
+either in class format defined by the Java Virtual Machine (JVM)
+Specifications or in source file format defined by Java Language
+Specification (JLS).
+
+*{techID}SD5* For each Product Configuration that causes the Schema
+Generator to produce Schema Generator Output, the Product must be able
+to satisfy all applicable compatibility requirements, including passing
+all Conformance Tests, except only as specifically exempted by these
+Rules.
+
+*{techID}SD6* For each Product Configuration that causes the Schema
+Generator to produce Schema Generator Output, the Output of Schema
+Generator must fully meet W3C requirements for the XML schema
+language.
+
+*{techID}SD7* The Schema Generator must not produce Schema Generator
+Output when a program element violates mapping constraints defined by
+Specifications.
+
+*{techID}SD8* The Schema Generator may produce Schema Generator Output
+when a program element contains constructs for which a mapping has not
+been defined by the Specification.
+
+*{techID}SD9* A schema produced by the Schema Generator from source
+code containing a comment or a directive, or from a class file
+containing non-standard attributes, must be equivalent to a schema
+produced by the Schema Generator from the same source code with the
+comment or directive removed, or from the class file with the
+attributes removed. Two schemas are equivalent if and only if they
+validate the same set of XML documents (any XML document is either
+valid against both schemas or invalid against both schemas).
+
+*{techID}SD10* Except for tests specifically required by this TCK to be
+modified (if any) the source for Schema Compiler and Schema Generator
+Conformance Tests supplied as part of the Test Suite or as updated by
+the Maintenance Lead must be used to certify compliance.
+
+[[test-appeals-process]]
+=== Test Appeals Process
 
 Jakarta has a well established process for managing challenges to its
 TCKs. Any implementor may submit a challenge to one or more tests in the
@@ -302,8 +371,8 @@ TCKs. Any implementor may submit a challenge to one or more tests in the
 means the entity as a whole in charge of producing the final certified release.
 *Challenges filed should represent the consensus of that entity*.
 
-2.3.1 Valid Challenges
-^^^^^^^^^^^^^^^^^^^^^^
+==== Valid Challenges
+
 Any test case (e.g., test class, @Test method), test case configuration (e.g., deployment descriptor), test beans, annotations, and other resources considered part of the TCK may be challenged.
 
 The following scenarios are considered in scope for test challenges:
@@ -313,30 +382,28 @@ The following scenarios are considered in scope for test challenges:
 * Claims that an assertion of the specification is not sufficiently implementable.
 * Claims that a test is not portable or depends on a particular implementation.
 
-2.3.2 Invalid Challenges
-^^^^^^^^^^^^^^^^^^^^^^^^
+==== Invalid Challenges
+
 The following scenarios are considered out of scope for test challenges and will be immediately closed if filed:
 
-* Challenging an implementation’s claim of passing a test.  Certification is an honor system and these issues must be raised directly with the implementation.
+* Challenging an implementation's claim of passing a test.  Certification is an honor system and these issues must be raised directly with the implementation.
 * Challenging the usefulness of a specification requirement.  The challenge process cannot be used to bypass the specification process and raise in question the need or relevance of a specification requirement.
 * Claims the TCK is inadequate or missing assertions required by the specification.  See the Improvement section, which is outside the scope of test challenges.
 * Challenges that do not represent a consensus of the implementing community will be closed until such time that the community does agree or agreement cannot be made.  The test challenge process is not the place for implementations to initiate their own internal discussions.
 * Challenges to tests that are already excluded for any reason.
-* Challenges that an excluded test should not have been excluded and should be re-added should be opened as a new enhancement request
+* Challenges that an excluded test should not have been excluded and should be re-added should be opened as a new enhancement request.
 
 Test challenges must be made in writing via the {TechnologyShortName} specification project issue tracker
-as described in link:#CJAJEAEI[Section 2.3.3, "TCK Test Appeals Steps."]
+as described in <<tck-test-appeals-steps>>.
 
 All tests found to be invalid will be placed on the Exclude List
 for that version of the {TechnologyShortName} TCK.
 
 
-[[CJAJEAEI]][[tck-test-appeals-steps]]
+[[tck-test-appeals-steps]]
+==== TCK Test Appeals Steps
 
-2.3.3 TCK Test Appeals Steps
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-1. Challenges should be filed via the {TechnologyFullName} specification project’s issue tracker using the label `challenge` and include the following information:
+1. Challenges should be filed via the {TechnologyFullName} specification project's issue tracker using the label `challenge` and include the following information:
 * The relevant specification version and section number(s)
 * The coordinates of the challenged test(s)
 * The exact TCK and exclude list versions
@@ -345,48 +412,64 @@ for that version of the {TechnologyShortName} TCK.
 * A full description of why the test is invalid and what the correct behavior is believed to be
 * Any supporting material; debug logs, test output, test logs, run scripts, etc.
 
-
-
 2. Specification project evaluates the challenge. +
 Challenges can be resolved by a specification project lead, or a project challenge triage team, after a consensus of the specification project committers is reached or attempts to gain consensus fails.
 Specification projects may exercise lazy consensus, voting or any practice that follows the principles of Eclipse Foundation Development Process.
 The expected timeframe for a response is two weeks or less.
 If consensus cannot be reached by the specification project for a prolonged period of time, the default recommendation is to exclude the tests and address the dispute in a future revision of the specification.
++
+This specification allows for lazy consensus as a resolution path for TCK test challenges as described in the Jakarta EE TCK Process Guide.
+For this specification, test challenges will be deemed accepted 14 days from the date the test challenge issue is last commented on by a specification team committer, or 14 days from the date of filing if no comments are made by a specification team committer.
+If any specification team member determines that the challenge requires review it should be marked with the tag `challenge-review` and it will be resolved under the 'Active Resolution' process as described in the Jakarta EE TCK Process guide.
+Generally, once a conversation occurs with a member of the committer team, the filer should consider that the challenge will follow the Active Resolution process.
++
+In the event a challenge is approved under lazy consensus, any vendor implementation Compatibility Certification Request (CCR) that uses this challenge must include the issue ID along with the TCK details and test reporting statistics for this specification, regardless if the CCR is filed to this specification project issue tracker, or it is filed for any other specification project issue tracker.
+Failure to include this issue reference could result in CCR approval delay.
++
+Once a TCK revision that includes the resolution of this challenge is released it is no longer necessary to include any additional reference in your CCR.
++
+This specification team tries to track issues as they are filed but feel free to reach out to us via {SpecificationInquiryList}. If that fails, you may escalate your issue to the Jakarta EE Platform Committer list jakartaee-platform-dev@eclipse.org.
 
 3.  Accepted Challenges. +
 A consensus that a test produces invalid results will result in the exclusion of that test from certification requirements, and an immediate update and release of an official distribution of the TCK including the new exclude list. The associated `challenge` issue must be closed with an `accepted` label to indicate it has been resolved.
 
 4.  Rejected Challenges and Remedy. +
-When a`challenge` issue is rejected, it must be closed with a label of `invalid` to indicate it has been rejected.
-There appeal process for challenges rejected on technical terms is outlined in Escalation Appeal.
-If, however, an implementer feels the TCK challenge process was not followed, an appeal issue should be filed with specification project’s TCK issue tracker using the label `challenge-appeal`.
+When a `challenge` issue is rejected, it must be closed with a label of `invalid` to indicate it has been rejected.
+The appeal process for challenges rejected on technical terms is outlined in Escalation Appeal.
+If, however, an implementer feels the TCK challenge process was not followed, an appeal issue should be filed with specification project's TCK issue tracker using the label `challenge-appeal`.
 A project lead should escalate the issue with the Jakarta EE Specification Committee via email (jakarta.ee-spec@eclipse.org).
 The committee will evaluate the matter purely in terms of due process.
-If the appeal is accepted, the original TCK challenge issue will be reopened and a label of `appealed-challenge` added, along with a discussion of the appeal decision, and the `challenge-appeal` issue with be closed.
-If the appeal is rejected, the `challenge-appeal` issue should closed with a label of `invalid`.
+If the appeal is accepted, the original TCK challenge issue will be reopened and a label of `appealed-challenge` added, along with a discussion of the appeal decision, and the `challenge-appeal` issue will be closed.
+If the appeal is rejected, the `challenge-appeal` issue should be closed with a label of `invalid`.
 
 5. Escalation Appeal. +
 If there is a concern that a TCK process issue has not been resolved satisfactorily, the
 https://www.eclipse.org/projects/dev_process/#6_5_Grievance_Handling[Eclipse Development Process Grievance Handling] procedure should be followed to escalate the resolution. Note that this is not a mechanism to attempt to handle implementation specific issues.
 
 
-[[CJAJECIE]][[specifications-for-technology]]
-
-2.4 Specifications for {TechnologyFullName}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[specifications-for-technology]]
+=== Specifications for {TechnologyFullName}
 
 The {TechnologyFullName} specification is available from the specification
 project web-site: {SpecificationURL}.
 
-[[CJABAHGI]][[libraries-for-technology]]
-
-2.5 Libraries for {TechnologyFullName}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[libraries-for-technology]]
+=== Libraries for {TechnologyFullName}
 
 The following is a list of the packages comprising the required class
 libraries for {TechnologyShortName} {TechnologyVersion}:
 
-include::packages.inc[]
+** `jakarta.xml.bind`
+
+** `jakarta.xml.bind.annotation`
+
+** `jakarta.xml.bind.annotation.adapters`
+
+** `jakarta.xml.bind.attachment`
+
+** `jakarta.xml.bind.helpers`
+
+** `jakarta.xml.bind.util`
 
 For the latest list of packages, also see:
 

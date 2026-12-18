@@ -79,6 +79,9 @@
         <!-- Exclude list, read by surefire -->
         <surefire.excludesFile>\${project.basedir}/../../TCK_Excludes.md</surefire.excludesFile>
 
+        <!-- A test group without tests fails the run; -Dsurefire.failIfNoTests=false allows -Dtest without -pl -->
+        <surefire.failIfNoTests>true</surefire.failIfNoTests>
+
         <!-- Groups of optional tests to leave out, separated by commas: "optional-schemagen", "optional-validation" -->
         <tck.excludedGroups></tck.excludedGroups>
 
@@ -149,7 +152,7 @@
                     <version>${maven.surefire.plugin.version}</version>
                     <configuration>
                         <trimStackTrace>false</trimStackTrace>
-                        <failIfNoTests>true</failIfNoTests>
+                        <failIfNoTests>\${surefire.failIfNoTests}</failIfNoTests>
                         <workingDirectory>\${project.build.directory}/test-out-\${surefire.forkNumber}</workingDirectory>
                         <forkCount>\${tck.forkCount}</forkCount>
                         <reuseForks>false</reuseForks>

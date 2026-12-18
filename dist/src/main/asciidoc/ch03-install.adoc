@@ -1,63 +1,70 @@
-[[GBFTP]]
-
-
 [[installation]]
-3 Installation
---------------
+== Installation
 
 This chapter explains how to install the {TechnologyFullName} TCK software.
 
 After installing the software according to the instructions in this
-chapter, proceed to link:config.html#GBFVV[Chapter 4, "Setup and
-Configuration,"] for instructions on configuring your test environment.
+chapter, proceed to <<setup-and-configuration>> for instructions on configuring your test environment.
 
-[[GBFUD]][[obtaining-the-reference-implementation]]
+[NOTE]
+=======================================================================
 
-3.1 Obtaining a Compatible Implementation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The {TechnologyShortName} {TechnologyVersion} TCK is run with
+Apache Maven {MavenVersion}+, and this guide describes only that setup.
+The test jars do not depend on Maven, so any other runner for JUnit
+Jupiter tests, such as Gradle or the JUnit Console Launcher, can be
+used as well, but it needs its own setup equivalent to `bin/pom.xml`.
+
+=======================================================================
+
+[[obtaining-a-compatible-implementation]]
+=== Obtaining a Compatible Implementation
 
 Each compatible implementation (CI) will provide instructions for obtaining
 their implementation.
-{TechnologyRI} is a compatible implementation which may be obtained
-from {TechnologyRIURL}
+{TechnologyCI} is a compatible implementation which may be obtained
+from {TechnologyCIURL}.
 
-[[GBFTS]][[installing-the-software]]
-
-3.2 Installing the Software
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[installing-the-software]]
+=== Installing the Software
 
 Before you can run the {TechnologyShortName} TCK tests, you must
 install and set up the following software components:
 
-* Java SE {SEversion}
-* A CI for {TechnologyShortName} {TechnologyVersion}, one example is {TechnologyRI}
-* {TechnologyShortName} TCK version {TechnologyVersion}
+* A Java SE {SEversion}+ JDK
+* A CI for {TechnologyShortName} {TechnologyVersion}, one example is {TechnologyCI}
 * The {TechnologyShortName} {TechnologyVersion} Vendor Implementation (VI)
+* Apache Maven {MavenVersion}+
 
 Follow these steps:
 
-.  Install the Java SE {SEversion} software, if it is not already installed. +
-Download and install the Java SE {SEversion} software from
-http://www.oracle.com/technetwork/java/javase/downloads/index.html.
+.  Install a Java SE {SEversion}+ JDK, if it is not already installed. +
+The schema compiler tests compile the generated sources, so a JDK is
+required; a JRE is not sufficient. Download and install the JDK from
+https://adoptium.net/temurin/releases.
 Refer to the installation instructions that accompany the software for
 additional information.
+
+.  Install Apache Maven {MavenVersion}+, if it is not already installed. +
+The TCK bundle contains Maven projects in its `bin` directory that run
+the tests.
+
 .  Install the {TechnologyShortName} TCK {TechnologyVersion} software.
-  a.  Copy or download the {TechnologyShortName} TCK software to your
-      local system. +
-      You can obtain the {TechnologyShortName} TCK software from the
-      Jakarta EE site {SpecificationURL}.
-  b.  Use the `unzip` command to extract the bundle in the directory of
-      your choice: +
-      +unzip {TCKPackageName}+ +
-      This creates the TCK directory. The TCK is the test suite home,
-      `<TS_HOME>`.
+a.  Copy or download the {TechnologyShortName} TCK software to your
+local system. +
+You can obtain the {TechnologyShortName} TCK software from the
+Jakarta EE site {SpecificationURL}.
+b.  Use the `unzip` command to extract the bundle in the directory of
+your choice: +
+`unzip {TCKPackageName}` +
+This creates the `jakarta-xml-bind-tck` directory, referred to as
+`<{TechnologyTCKHomeEnv}>` in this guide.
+
 .  Install a {TechnologyShortName} {TechnologyVersion} Compatible
 Implementation. +
-A Compatible Implementation is used to validate your initial
-configuration and setup of the {TechnologyShortName} TCK
-{TechnologyVersion} tests, which are explained further in
-link:config.html#GBFVV[Chapter 4, "Setup and Configuration."] +
-The Compatible Implementations for {TechnologyShortName} are listed on
-the Jakarta EE Specifications web site: {SpecificationURL}.
+The profiles in `bin/pom.xml` download the {TechnologyCI} and
+EclipseLink MOXy from Maven Central, so they need no installation. For
+any other CI, follow its installation instructions, then make it
+available to the TCK as described in <<selecting-the-implementation>>.
 .  Install the {TechnologyShortName} VI to be tested. +
 Follow the installation instructions for the particular VI under test.
